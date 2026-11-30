@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "judul": "Silogisme 3 Premis",
+    "subtes": "Penalaran Umum",
+    "nama_file": "UTBK PU - Silogisme 3 Premis",
+    "sumber": "https://docs.google.com/document/d/1PMD2_C81anHudOTwCG6VC0leNMUBKDPdnr0iF4l-Z9M/edit",
+    "id_katalog": "pu-07"
+  },
+  "peta_subtes": {
+    "judul": "UTBK-SNBT 2027",
+    "subjudul": "Peta Materi UTBK-SNBT",
+    "kartu": [
+      {
+        "judul": "Penalaran Umum",
+        "deskripsi": "Penalaran verbal dan penalaran analitis",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "PPU dan PBM",
+        "deskripsi": "Makna kata, wacana, dan penyusunan gagasan",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "PK dan PM",
+        "deskripsi": "Bilangan, aljabar, geometri, data, dan peluang",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Literasi Bahasa Indonesia",
+        "deskripsi": "Menemukan, memahami, menilai, dan merefleksi informasi",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Literasi Bahasa Inggris",
+        "deskripsi": "Memahami, menilai, dan menyintesis teks berbahasa Inggris",
+        "ikon": "globe"
+      }
+    ],
+    "aktif": 0
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Premis adalah pernyataan yang kita terima sebagai benar saat mengerjakan soal. Jika ada tiga premis, biasanya kita mulai dengan dua premis yang bisa dipakai bersama. Hasil dari pasangan pertama disebut Premis 4. Hasil sementara ini kemudian dipakai bersama premis yang tersisa untuk menarik kesimpulan."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Menggunakan",
+        "teks": "dua premis untuk memperoleh hasil sementara yang disebut Premis 4."
+      },
+      {
+        "level": "",
+        "kko": "Memilih",
+        "teks": "pasangan premis yang dapat disambung, lalu menggunakan premis yang tersisa untuk menarik kesimpulan."
+      },
+      {
+        "level": "",
+        "kko": "Memeriksa",
+        "teks": "arah hubungan dan cakupan kata “semua”, “sebagian”, serta “tidak ada” sebelum memastikan kesimpulan."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Penarikan Kesimpulan 2 Premis",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Penarikan Kesimpulan 2 Premis",
+          "blok": [
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Modus Ponens",
+                "",
+                "Modus Tollens",
+                ""
+              ],
+              "baris": [
+                [
+                  "Premis 1:",
+                  "$p→q$",
+                  "Premis 1:",
+                  "$p→q$"
+                ],
+                [
+                  "Premis 2:",
+                  "$p$",
+                  "Premis 2:",
+                  "$¬q$"
+                ],
+                [
+                  "Kesimpulan:",
+                  "$q$",
+                  "Kesimpulan:",
+                  "$¬p$"
+                ],
+                [
+                  "**Silogisme**",
+                  "",
+                  "**TDS (Tidak Dapat Disimpulkan)**",
+                  ""
+                ],
+                [
+                  "Premis 1:",
+                  "$p→q$",
+                  "Ketika premis yang tersedia tidak memenuhi syarat Modus Ponens, Tollens, Silogisme sehingga kesimpulan tidak dapat ditentukan.",
+                  ""
+                ],
+                [
+                  "Premis 2:",
+                  "$q→r$",
+                  "",
+                  ""
+                ],
+                [
+                  "Kesimpulan:",
+                  "$p→r$",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Ekuivalensi Logika",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Ekuivalensi Logika",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Rumus Utama"
+            },
+            {
+              "jenis": "sorot",
+              "teks": "$p→q≡¬p∨q≡¬q→¬p$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Penarikan Kesimpulan 3 Premis — Logika Kondisional",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Penarikan Kesimpulan 3 Premis — Logika Kondisional",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah Pengerjaan — Tiga pilihan pasangan awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-01.png",
+              "lebar": 6.17,
+              "tinggi": 1.48
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Contoh Pengerjaan — Logika Kondisional",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: Jika lampu lalu lintas berwarna merah, maka kendaraan harus berhenti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: Jika kendaraan harus berhenti, maka pejalan kaki boleh melintas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3: Saat ini lampu lalu lintas berwarna merah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pembahasan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pemisalan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$p$ = lampu lalu lintas berwarna merah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$q$ = kendaraan harus berhenti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$r$ = pejalan kaki boleh melintas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 1 (Premis 1 + Premis 2)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-02.png",
+              "lebar": 2.92,
+              "tinggi": 0.72
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1 $p→q$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2 $q→r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesimpulan (Premis 4) $p→r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan hukum Silogisme. Kedua aturan bertemu pada “kendaraan harus berhenti”. Kesimpulan sementara berbunyi “Jika lampu lalu lintas berwarna merah, maka pejalan kaki boleh melintas”."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 2 (Premis 4 + Premis 3)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-03.png",
+              "lebar": 2.92,
+              "tinggi": 0.65
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 4 $p→r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3 $p$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesimpulan $r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan Modus Ponens. Premis 3 memastikan lampu sedang merah, sehingga kita dapat mengambil hasil yang disebut pada Premis 4."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jawaban: Pejalan kaki boleh melintas.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Logika Kuantor",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Logika Kuantor",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Bentuk “Semua”, “Sebagian”, dan “Tidak Ada”",
+              "tingkat": 2
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-04.png",
+              "lebar": 6.17,
+              "tinggi": 2.11,
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Rumus Cepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "sorot",
+              "teks": "$Semua + Semua = Semua$"
+            },
+            {
+              "jenis": "sorot",
+              "teks": "$Semua + Sebagian = Sebagian$"
+            },
+            {
+              "jenis": "sorot",
+              "teks": "$Sebagian + Sebagian = Sebagian$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Penarikan Kesimpulan 3 Premis — Logika Kuantor",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Penarikan Kesimpulan 3 Premis — Logika Kuantor",
+          "blok": [
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-05.png",
+              "lebar": 2.92,
+              "tinggi": 1.4
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah Pengerjaan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 1** Premis 1 + Premis 2, periksa apakah ada hasil yang dapat dipakai sebagai Premis 4."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 2** Periksa apakah Premis 4 dapat digunakan bersama Premis 3."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Contoh Pengerjaan — Logika Kuantor",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: Semua yang buncit itu tidak sehat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: Sebagian yang tidak sehat sering berpenyakit."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3: Sebagian yang sering berpenyakit harus minum obat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pembahasan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Logika Panah — Cabang menunjukkan kemungkinan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu07_silogisme_3_premis/gambar-06.png",
+              "lebar": 6.17,
+              "tinggi": 1.12,
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 1 (Premis 1 + Premis 2)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Semua orang yang buncit berada dalam kelompok orang yang tidak sehat. Premis 2 memastikan ada orang yang tidak sehat dan sering berpenyakit. Orang-orang itu bisa berada di dalam atau di luar kelompok orang yang buncit. Jadi, belum ada Premis 4 yang memastikan bahwa orang yang buncit sering berpenyakit."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 2 (Hasil Langkah 1 + Premis 3)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3 memastikan ada orang yang sering berpenyakit dan harus minum obat. Cabang “minum obat” pada gambar menunjukkan salah satu kemungkinan bagi orang yang buncit dan sering berpenyakit. Premis belum memastikan ada orang buncit pada cabang tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan: Tidak dapat dipastikan bahwa ada orang buncit yang harus minum obat.**"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Cek dengan dua keadaan. Jika orang yang buncit juga sering berpenyakit dan harus minum obat, ketiga premis terpenuhi. Jika orang yang buncit tidak sehat tetapi tidak sering berpenyakit, sementara orang lain yang tidak sehat sering berpenyakit dan harus minum obat, ketiga premis juga terpenuhi. Karena kedua keadaan dimungkinkan, keberadaan orang buncit yang harus minum obat belum dapat dipastikan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Penarikan Kesimpulan 2 Premis",
+        "teks": ""
+      },
+      {
+        "judul": "Ekuivalensi Logika",
+        "teks": ""
+      },
+      {
+        "judul": "Penarikan Kesimpulan 3 Premis — Logika Kondisional",
+        "teks": ""
+      },
+      {
+        "judul": "Logika Kuantor",
+        "teks": ""
+      },
+      {
+        "judul": "Penarikan Kesimpulan 3 Premis — Logika Kuantor",
+        "teks": ""
+      }
+    ],
+    "pesan": "Gunakan dua premis untuk memperoleh Premis 4, lalu gabungkan hasil itu dengan premis yang tersisa. Setiap langkah harus menghasilkan pernyataan yang pasti mengikuti informasi yang tersedia."
+  }
+}

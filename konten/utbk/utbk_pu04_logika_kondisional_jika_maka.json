@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "judul": "Logika Kondisional (Jika-Maka)",
+    "subtes": "Penalaran Umum",
+    "nama_file": "UTBK PU - Logika Kondisional (Jika-Maka)",
+    "sumber": "https://docs.google.com/document/d/1L6suAU2DvA1EyDrR1JpB3oXSuUpL0jlo2lIXJ_KNjx0/edit",
+    "id_katalog": "pu-04"
+  },
+  "peta_subtes": {
+    "judul": "UTBK-SNBT 2027",
+    "subjudul": "Peta Materi UTBK-SNBT",
+    "kartu": [
+      {
+        "judul": "Penalaran Umum",
+        "deskripsi": "Penalaran verbal dan penalaran analitis",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "PPU dan PBM",
+        "deskripsi": "Makna kata, wacana, dan penyusunan gagasan",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "PK dan PM",
+        "deskripsi": "Bilangan, aljabar, geometri, data, dan peluang",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Literasi Bahasa Indonesia",
+        "deskripsi": "Menemukan, memahami, menilai, dan merefleksi informasi",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Literasi Bahasa Inggris",
+        "deskripsi": "Memahami, menilai, dan menyintesis teks berbahasa Inggris",
+        "ikon": "globe"
+      }
+    ],
+    "aktif": 0
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Aturan “Jika berkas lengkap, maka berkas diperiksa” membantu kita menarik kesimpulan dari fakta yang diberikan. Jika berkas lengkap, kita tahu berkas diperiksa. Jika hanya diketahui berkas diperiksa, kelengkapannya belum pasti."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Menemukan",
+        "teks": "bagian “jika” dan “maka”, termasuk ketika bagian “jika” ditulis di akhir kalimat."
+      },
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "Modus Ponens, Modus Tollens, Silogisme Kondisional, dan dua pola Tidak Dapat Disimpulkan."
+      },
+      {
+        "level": "",
+        "kko": "Menarik",
+        "teks": "kesimpulan yang pasti dari dua premis sambil mempertahankan kata “tidak” dan rincian penting dalam kalimat."
+      }
+    ],
+    "tambahan": [
+      {
+        "alasan": "butir daftar yang bolong",
+        "isi": "Menarik kesimpulan yang pasti dari dua premis sambil mempertahankan kata “tidak” dan rincian penting dalam kalimat."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Cara membaca aturan dan fakta",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Cara membaca aturan dan fakta",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pada “Jika berkas lengkap, maka berkas diperiksa”, p berarti “berkas lengkap” dan q berarti “berkas diperiksa”. Rumus p → q dibaca “Jika p, maka q”."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Ringkasan rumus dua premis"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Huruf p, q, dan r mewakili pernyataan yang berbeda. Tanda ¬ dibaca “tidak”. TDS berarti informasi yang ditanyakan belum dapat dipastikan."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Modus Ponens",
+                "",
+                "Modus Tollens",
+                ""
+              ],
+              "baris": [
+                [
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "p→q\np\nq",
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "p→q\n¬q\n¬p"
+                ],
+                [
+                  "**Silogisme**",
+                  "",
+                  "**TDS (Tidak Dapat Disimpulkan)**",
+                  ""
+                ],
+                [
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "p→q\nq→r\np→r",
+                  "Ketika premis yang tersedia tidak memenuhi syarat Modus Ponens, Tollens, Silogisme sehingga kesimpulan tidak dapat ditentukan.",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Modus Ponens",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Modus Ponens",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 1:** p → q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 2:** p"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan:** q"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Modus Tollens",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Modus Tollens",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 1:** p → q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 2:** ¬q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan:** ¬p"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Silogisme Kondisional",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Silogisme Kondisional",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 1:** p → q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 2:** q → r"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan:** p → r"
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu04_logika_kondisional_jika_maka/gambar-01.png",
+              "lebar": 5.91,
+              "tinggi": 2.21,
+              "keterangan": "Gambar 1. “Berkas diperiksa” adalah bagian yang menyambungkan kedua aturan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Tidak Dapat Disimpulkan (TDS)",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tidak Dapat Disimpulkan (TDS)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan TDS jika dua keadaan yang berbeda masih cocok dengan kedua premis."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bagian “maka” terjadi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 1:** p → q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 2:** q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan:** Tidak dapat disimpulkan apakah p benar."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu04_logika_kondisional_jika_maka/gambar-02.png",
+              "lebar": 5.9,
+              "tinggi": 1.94,
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bagian “jika” tidak terjadi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 1:** p → q"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Premis 2:** ¬p"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kesimpulan:** Tidak dapat disimpulkan apakah q benar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Langkah cepat membaca soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Langkah cepat membaca soal",
+          "blok": [
+            {
+              "jenis": "poin",
+              "butir": [
+                "Tentukan bagian “jika” dan “maka”. Catat arti p dan q jika perlu.",
+                "Cocokkan premis kedua. Jika berupa fakta, lihat bagian yang disebut. Jika berupa aturan, cari bagian yang sama.",
+                "Periksa apakah informasi yang ditanyakan pasti atau masih memiliki dua kemungkinan."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Cara membaca aturan dan fakta",
+        "teks": ""
+      },
+      {
+        "judul": "Modus Ponens",
+        "teks": ""
+      },
+      {
+        "judul": "Modus Tollens",
+        "teks": ""
+      },
+      {
+        "judul": "Silogisme Kondisional",
+        "teks": ""
+      },
+      {
+        "judul": "Tidak Dapat Disimpulkan (TDS)",
+        "teks": ""
+      },
+      {
+        "judul": "Langkah cepat membaca soal",
+        "teks": ""
+      }
+    ],
+    "pesan": "Modus Ponens dimulai dari bagian “jika” yang benar. Modus Tollens dimulai dari bagian “maka” yang salah. Silogisme menyambungkan dua aturan. TDS berlaku jika jawabannya belum pasti."
+  }
+}

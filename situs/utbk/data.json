@@ -2,7 +2,7 @@
  "judul": "Materi UTBK-SNBT 2027",
  "merek": "Cerebrum · Materi UTBK",
  "sumber_sheet": "https://docs.google.com/spreadsheets/d/1rKwRfwduufwXi8tU5nb8PBMWd9OKy9uNtXa8v0oVmM0/edit",
- "dibuat": "2026-11-27",
+ "dibuat": "2026-11-30",
  "palet": "cerebrum",
  "tema": [
   {
@@ -274,6 +274,215 @@
      "sampul": "sampul/general/utbk-pu02-2-contoh-soal.jpg",
      "ukuran_pptx": 815583,
      "ukuran_pdf": 1407701
+    }
+   }
+  },
+  {
+   "id": "pu-03",
+   "kelompok": "PU",
+   "bab": "Pengenalan Operator Logika",
+   "judul": "Pengenalan Operator Logika",
+   "dokumen": "https://docs.google.com/document/d/15L2cTMfPHj88IYbSkPVlwZxSsN6HVqkKUFwS9WHlJZk/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 13,
+     "nama": "UTBK PU - Pengenalan Operator Logika",
+     "pptx": "unduh/general/utbk-pu03-pengenalan-operator-logika.pptx",
+     "pdf": "unduh/general/utbk-pu03-pengenalan-operator-logika.pdf",
+     "sampul": "sampul/general/utbk-pu03-pengenalan-operator-logika.jpg",
+     "ukuran_pptx": 973062,
+     "ukuran_pdf": 1479220
+    }
+   }
+  },
+  {
+   "id": "pu-04",
+   "kelompok": "PU",
+   "bab": "Logika Kondisional (Jika-Maka)",
+   "judul": "Logika Kondisional (Jika-Maka)",
+   "dokumen": "https://docs.google.com/document/d/1L6suAU2DvA1EyDrR1JpB3oXSuUpL0jlo2lIXJ_KNjx0/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 12,
+     "nama": "UTBK PU - Logika Kondisional (Jika-Maka)",
+     "pptx": "unduh/general/utbk-pu04-logika-kondisional-jika-maka.pptx",
+     "pdf": "unduh/general/utbk-pu04-logika-kondisional-jika-maka.pdf",
+     "sampul": "sampul/general/utbk-pu04-logika-kondisional-jika-maka.jpg",
+     "ukuran_pptx": 966019,
+     "ukuran_pdf": 1485256
+    }
+   }
+  },
+  {
+   "id": "pu-04-soal",
+   "kelompok": "PU",
+   "bab": "Contoh Soal Logika Kondisional (Jika-Maka)",
+   "judul": "Contoh Soal Logika Kondisional (Jika-Maka)",
+   "dokumen": "https://docs.google.com/document/d/1L6suAU2DvA1EyDrR1JpB3oXSuUpL0jlo2lIXJ_KNjx0/edit",
+   "jenis": "soal",
+   "tema": {
+    "general": {
+     "slide": 11,
+     "nama": "UTBK PU - Contoh Soal Logika Kondisional (Jika-Maka)",
+     "pptx": "unduh/general/utbk-pu04-contoh-soal.pptx",
+     "pdf": "unduh/general/utbk-pu04-contoh-soal.pdf",
+     "sampul": "sampul/general/utbk-pu04-contoh-soal.jpg",
+     "ukuran_pptx": 796742,
+     "ukuran_pdf": 1355442
+    }
+   }
+  },
+  {
+   "id": "pu-05",
+   "kelompok": "PU",
+   "bab": "Ekuivalensi Logika",
+   "judul": "Ekuivalensi Logika",
+   "dokumen": "https://docs.google.com/document/d/1NcmSI3eaQQqEUSEcFhh-Tq3aRPj61pVDWxAQcKrZ21Y/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 10,
+     "nama": "UTBK PU - Ekuivalensi Logika",
+     "pptx": "unduh/general/utbk-pu05-ekuivalensi-logika.pptx",
+     "pdf": "unduh/general/utbk-pu05-ekuivalensi-logika.pdf",
+     "sampul": "sampul/general/utbk-pu05-ekuivalensi-logika.jpg",
+     "ukuran_pptx": 862687,
+     "ukuran_pdf": 1371139
+    }
+   }
+  },
+  {
+   "id": "pu-05-soal",
+   "kelompok": "PU",
+   "bab": "Contoh Soal Ekuivalensi Logika",
+   "judul": "Contoh Soal Ekuivalensi Logika",
+   "dokumen": "https://docs.google.com/document/d/1NcmSI3eaQQqEUSEcFhh-Tq3aRPj61pVDWxAQcKrZ21Y/edit",
+   "jenis": "soal",
+   "tema": {
+    "general": {
+     "slide": 13,
+     "nama": "UTBK PU - Contoh Soal Ekuivalensi Logika",
+     "pptx": "unduh/general/utbk-pu05-contoh-soal.pptx",
+     "pdf": "unduh/general/utbk-pu05-contoh-soal.pdf",
+     "sampul": "sampul/general/utbk-pu05-contoh-soal.jpg",
+     "ukuran_pptx": 804527,
+     "ukuran_pdf": 1380775
+    }
+   }
+  },
+  {
+   "id": "pu-06",
+   "kelompok": "PU",
+   "bab": "Logika Kuantor",
+   "judul": "Logika Kuantor",
+   "dokumen": "https://docs.google.com/document/d/1bWg3axv0l1F8EHyv2Z0XEOuM2KBo2iBjs6a-eTqq4IA/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 19,
+     "nama": "UTBK PU - Logika Kuantor",
+     "pptx": "unduh/general/utbk-pu06-logika-kuantor.pptx",
+     "pdf": "unduh/general/utbk-pu06-logika-kuantor.pdf",
+     "sampul": "sampul/general/utbk-pu06-logika-kuantor.jpg",
+     "ukuran_pptx": 2044501,
+     "ukuran_pdf": 1665920
+    }
+   }
+  },
+  {
+   "id": "pu-06-soal",
+   "kelompok": "PU",
+   "bab": "Contoh Soal Logika Kuantor",
+   "judul": "Contoh Soal Logika Kuantor",
+   "dokumen": "https://docs.google.com/document/d/1bWg3axv0l1F8EHyv2Z0XEOuM2KBo2iBjs6a-eTqq4IA/edit",
+   "jenis": "soal",
+   "tema": {
+    "general": {
+     "slide": 20,
+     "nama": "UTBK PU - Contoh Soal Logika Kuantor",
+     "pptx": "unduh/general/utbk-pu06-contoh-soal.pptx",
+     "pdf": "unduh/general/utbk-pu06-contoh-soal.pdf",
+     "sampul": "sampul/general/utbk-pu06-contoh-soal.jpg",
+     "ukuran_pptx": 930809,
+     "ukuran_pdf": 1521872
+    }
+   }
+  },
+  {
+   "id": "pu-07",
+   "kelompok": "PU",
+   "bab": "Silogisme 3 Premis",
+   "judul": "Silogisme 3 Premis",
+   "dokumen": "https://docs.google.com/document/d/1PMD2_C81anHudOTwCG6VC0leNMUBKDPdnr0iF4l-Z9M/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 15,
+     "nama": "UTBK PU - Silogisme 3 Premis",
+     "pptx": "unduh/general/utbk-pu07-silogisme-3-premis.pptx",
+     "pdf": "unduh/general/utbk-pu07-silogisme-3-premis.pdf",
+     "sampul": "sampul/general/utbk-pu07-silogisme-3-premis.jpg",
+     "ukuran_pptx": 1044032,
+     "ukuran_pdf": 1519202
+    }
+   }
+  },
+  {
+   "id": "pu-07-soal",
+   "kelompok": "PU",
+   "bab": "Contoh Soal Silogisme 3 Premis",
+   "judul": "Contoh Soal Silogisme 3 Premis",
+   "dokumen": "https://docs.google.com/document/d/1PMD2_C81anHudOTwCG6VC0leNMUBKDPdnr0iF4l-Z9M/edit",
+   "jenis": "soal",
+   "tema": {
+    "general": {
+     "slide": 12,
+     "nama": "UTBK PU - Contoh Soal Silogisme 3 Premis",
+     "pptx": "unduh/general/utbk-pu07-contoh-soal.pptx",
+     "pdf": "unduh/general/utbk-pu07-contoh-soal.pdf",
+     "sampul": "sampul/general/utbk-pu07-contoh-soal.jpg",
+     "ukuran_pptx": 799995,
+     "ukuran_pdf": 1365553
+    }
+   }
+  },
+  {
+   "id": "pu-08",
+   "kelompok": "PU",
+   "bab": "Silogisme Bentuk Narasi",
+   "judul": "Silogisme Bentuk Narasi",
+   "dokumen": "https://docs.google.com/document/d/1vXNIMj35wxJ2uHemIxE4E9Hak4WRn81CTquNbfEokFg/edit",
+   "jenis": "materi",
+   "tema": {
+    "general": {
+     "slide": 18,
+     "nama": "UTBK PU - Silogisme Bentuk Narasi",
+     "pptx": "unduh/general/utbk-pu08-silogisme-bentuk-narasi.pptx",
+     "pdf": "unduh/general/utbk-pu08-silogisme-bentuk-narasi.pdf",
+     "sampul": "sampul/general/utbk-pu08-silogisme-bentuk-narasi.jpg",
+     "ukuran_pptx": 904811,
+     "ukuran_pdf": 1472679
+    }
+   }
+  },
+  {
+   "id": "pu-08-soal",
+   "kelompok": "PU",
+   "bab": "Contoh Soal Silogisme Bentuk Narasi",
+   "judul": "Contoh Soal Silogisme Bentuk Narasi",
+   "dokumen": "https://docs.google.com/document/d/1vXNIMj35wxJ2uHemIxE4E9Hak4WRn81CTquNbfEokFg/edit",
+   "jenis": "soal",
+   "tema": {
+    "general": {
+     "slide": 17,
+     "nama": "UTBK PU - Contoh Soal Silogisme Bentuk Narasi",
+     "pptx": "unduh/general/utbk-pu08-contoh-soal.pptx",
+     "pdf": "unduh/general/utbk-pu08-contoh-soal.pdf",
+     "sampul": "sampul/general/utbk-pu08-contoh-soal.jpg",
+     "ukuran_pptx": 819116,
+     "ukuran_pdf": 1427301
     }
    }
   },

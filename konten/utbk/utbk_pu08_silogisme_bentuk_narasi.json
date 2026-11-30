@@ -1,0 +1,536 @@
+{
+  "meta": {
+    "judul": "Silogisme Bentuk Narasi",
+    "subtes": "Penalaran Umum",
+    "nama_file": "UTBK PU - Silogisme Bentuk Narasi",
+    "sumber": "https://docs.google.com/document/d/1vXNIMj35wxJ2uHemIxE4E9Hak4WRn81CTquNbfEokFg/edit",
+    "id_katalog": "pu-08"
+  },
+  "peta_subtes": {
+    "judul": "UTBK-SNBT 2027",
+    "subjudul": "Peta Materi UTBK-SNBT",
+    "kartu": [
+      {
+        "judul": "Penalaran Umum",
+        "deskripsi": "Penalaran verbal dan penalaran analitis",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "PPU dan PBM",
+        "deskripsi": "Makna kata, wacana, dan penyusunan gagasan",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "PK dan PM",
+        "deskripsi": "Bilangan, aljabar, geometri, data, dan peluang",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Literasi Bahasa Indonesia",
+        "deskripsi": "Menemukan, memahami, menilai, dan merefleksi informasi",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Literasi Bahasa Inggris",
+        "deskripsi": "Memahami, menilai, dan menyintesis teks berbahasa Inggris",
+        "ikon": "globe"
+      }
+    ],
+    "aktif": 0
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Silogisme bentuk narasi menyajikan premis dalam bacaan. Cara menarik kesimpulannya tetap menggunakan materi dua premis dan tiga premis. Tantangannya adalah menemukan inti pernyataan dan hubungan di balik kalimat yang panjang."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Mengenali",
+        "teks": "premis narasi, mengubahnya menjadi premis sederhana tanpa mengubah makna, serta menarik kesimpulan dengan pola dua atau tiga premis."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Review Materi Sebelumnya",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Dua Premis",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Satu huruf mewakili satu pernyataan lengkap. Pada ringkasan berikut, p, q, dan r mewakili pernyataan; ¬ berarti “tidak”, ∨ berarti “atau”, dan → berarti “jika–maka”."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Modus Ponens",
+                "",
+                "Modus Tollens",
+                ""
+              ],
+              "baris": [
+                [
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "$p→q$\n$p$\n$q$",
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "$p→q$\n$¬q$\n$¬p$"
+                ],
+                [
+                  "**Silogisme**",
+                  "",
+                  "**TDS (Tidak Dapat Disimpulkan)**",
+                  ""
+                ],
+                [
+                  "Premis I:\nPremis II:\nKesimpulan:",
+                  "$p→q$\n$q→r$\n$p→r$",
+                  "Ketika premis yang tersedia tidak memenuhi syarat Modus Ponens, Tollens, Silogisme sehingga kesimpulan tidak dapat ditentukan.",
+                  ""
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak dapat disimpulkan (TDS) digunakan ketika pernyataan yang ditanyakan belum bisa dipastikan benar atau salah. Mengetahui bagian “maka” terjadi tidak otomatis membuktikan bagian “jika”; mengetahui bagian “jika” tidak terjadi juga tidak otomatis menyangkal bagian “maka”."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ekuivalensi Logika",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Ekuivalensi logika adalah kesetaraan makna antara dua bentuk pernyataan. Bentuk kalimatnya dapat berbeda, tetapi ketentuan yang dinyatakan tetap sama. Simbol ≡ dibaca “setara dengan”."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Rumus Utama"
+              ],
+              "baris": [
+                [
+                  "$p→q≡¬p∨q≡¬q→¬p$"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Tiga Premis",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pilih dua premis yang dapat digunakan bersama. Tulis hasilnya sebagai Premis 4, lalu gunakan Premis 4 bersama premis yang tersisa untuk mendapatkan kesimpulan akhir."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu08_silogisme_bentuk_narasi/gambar-01.png",
+              "lebar": 6.25,
+              "tinggi": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Pengertian Premis Narasi",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian Premis Narasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Premis adalah informasi yang dijadikan dasar untuk menarik kesimpulan. Premis narasi menyampaikan informasi itu dalam kalimat atau paragraf yang lebih panjang, sehingga inti pernyataannya perlu ditemukan terlebih dahulu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ada tiga bentuk informasi yang perlu dikenali: aturan yang menghubungkan dua keadaan, fakta yang menyatakan satu keadaan, dan pilihan “atau” yang menyatakan setidaknya satu dari dua keadaan berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Memahami Hubungan Sebab–Akibat",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Memahami Hubungan Sebab–Akibat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Untuk membaca aturan dalam narasi, tanyakan: keadaan apa yang membuat ketentuan lain berlaku? Tulis keadaan itu pada bagian “jika”, lalu tulis ketentuan yang mengikutinya pada bagian “maka”."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Menentukan Bagian Jika dan Maka",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Narasi: “Pemegang kartu yang sudah aktif memiliki hak memesan ruang.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis sederhana: “Jika kartu pemegang sudah aktif, maka pemegang kartu berhak memesan ruang.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Narasi: “Hak memesan ruang melekat pada pemegang kartu yang sudah aktif.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis sederhana: “Jika kartu pemegang sudah aktif, maka pemegang kartu berhak memesan ruang.”"
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Menjaga Arah dan Batas Makna",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Jangan membalik arah aturan. Dari “Jika kartu aktif, maka pemegang berhak memesan ruang”, fakta bahwa pemegang berhak memesan ruang belum memastikan kartunya aktif. Narasi mungkin tidak menjelaskan semua cara memperoleh hak tersebut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Mengubah Narasi Menjadi Premis Sederhana",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Mengubah Narasi Menjadi Premis Sederhana",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Menyederhanakan premis berarti menuliskan kembali inti informasi dengan kalimat yang lebih singkat, tetapi maknanya tetap sama. Pertahankan siapa atau apa yang dibahas, hubungan antarkeadaan, serta kata seperti “tidak”, “berhak”, dan “memerlukan”."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Cara 1: Mulai dari Hubungan Sebab–Akibat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan cara ini ketika Anda lebih mudah mengenali keadaan yang membuat ketentuan lain berlaku. Cari bagian “jika” dan bagian “maka”, lalu periksa informasi lain yang berhubungan dengan aturan itu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Narasi asli",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dimas dengan kartu keanggotaan peminjaman alat yang **tidak memerlukan pembaruan data** tercakup dalam pemilik **hak mengajukan peminjaman melalui layanan daring**. Kartu keanggotaan peminjaman alat milik Dimas pada pengajuan yang sedang ditinjau **tidak memerlukan pembaruan data** dalam layanan tersebut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 1. Temukan keadaan dan ketentuan yang mengikutinya",
+              "tingkat": 2
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Peran",
+                "Kata kunci dalam narasi",
+                "Ditulis sederhana"
+              ],
+              "baris": [
+                [
+                  "Bagian “jika”",
+                  "tidak memerlukan pembaruan data",
+                  "Kartu Dimas tidak memerlukan pembaruan data."
+                ],
+                [
+                  "Bagian “maka”",
+                  "hak mengajukan peminjaman melalui layanan daring",
+                  "Dimas berhak mengajukan peminjaman melalui layanan daring."
+                ]
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 2. Pisahkan aturan dari fakta",
+              "tingkat": 2
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hasil penyederhanaan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: Jika kartu keanggotaan peminjaman alat Dimas tidak memerlukan pembaruan data, maka Dimas berhak mengajukan peminjaman melalui layanan daring."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: Kartu keanggotaan peminjaman alat Dimas tidak memerlukan pembaruan data."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 3. Periksa kembali maknanya",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$p$: Kartu keanggotaan peminjaman alat Dimas memerlukan pembaruan data."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$q$: Dimas berhak mengajukan peminjaman alat melalui layanan daring."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: $¬p→q$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: $¬p$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan Modus Ponens."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesimpulan: $q$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2 memastikan bagian “jika” pada Premis 1. Dengan Modus Ponens, kesimpulannya: Dimas berhak mengajukan peminjaman alat melalui layanan daring."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Cara 2: Mulai dari Premis Satu Variabel",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan cara ini ketika salah satu kalimat memberi fakta yang jelas, sedangkan aturan lainnya panjang. Mulailah dari fakta tersebut, lalu cari hubungan yang memuat fakta yang sama atau kebalikannya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Narasi asli",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rekaman pertunjukan milik Manda **dengan persetujuan publikasi berada di luar kelompok rekaman yang memerlukan penyuntingan ulang** untuk publikasi pertunjukan yang dibahas tersebut. Dalam pedoman peninjauan publikasi rekaman pertunjukan milik Manda **tanpa persetujuan publikasi tercakup dalam daftar peninjauan lanjutan** untuk publikasi pertunjukan tersebut. Hasil pemeriksaan rekaman pertunjukan milik Manda untuk publikasi yang sama menyatakan rekaman tersebut **memerlukan penyuntingan ulang** pada proses penyiapan publikasinya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 1. Cari kalimat yang langsung menyatakan fakta",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Fakta yang ditemukan: rekaman Manda **memerlukan penyuntingan ulang**."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 2. Cari fakta itu atau kebalikannya pada aturan lain",
+              "tingkat": 2
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Letak",
+                "Kata kunci dalam narasi",
+                "Maknanya"
+              ],
+              "baris": [
+                [
+                  "Kalimat 3: fakta awal",
+                  "memerlukan penyuntingan ulang",
+                  "Penyuntingan ulang diperlukan."
+                ],
+                [
+                  "Kalimat 1: aturan terkait",
+                  "berada di luar kelompok rekaman yang memerlukan penyuntingan ulang",
+                  "Penyuntingan ulang tidak diperlukan."
+                ],
+                [
+                  "Kalimat 2: penghubung berikutnya",
+                  "tanpa persetujuan publikasi",
+                  "Tidak memperoleh persetujuan publikasi."
+                ]
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hasil penyederhanaan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: Jika rekaman Manda memperoleh persetujuan publikasi, maka rekaman Manda tidak memerlukan penyuntingan ulang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: Jika rekaman Manda tidak memperoleh persetujuan publikasi, maka rekaman Manda masuk daftar peninjauan lanjutan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3: Rekaman Manda memerlukan penyuntingan ulang."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 3. Gunakan fakta sebagai titik awal penalaran",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$p$: Rekaman Manda memperoleh persetujuan publikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$q$: Rekaman Manda memerlukan penyuntingan ulang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "$r$: Rekaman Manda tercantum dalam daftar peninjauan lanjutan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 1 (Premis 1 + 3)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 1: $p→¬q$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 3: $q$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan Modus Tollens."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesimpulan (Premis 4): $¬p$"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah 2 (Premis 2 + 4)",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 2: $¬p→r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 4: $¬p$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan Modus Ponens."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesimpulan: $r$"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Premis 4 lalu memenuhi bagian “jika” pada Premis 2. Dengan Modus Ponens, kesimpulannya: rekaman Manda masuk daftar peninjauan lanjutan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Memilih cara yang lebih mudah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Aturan lebih mudah dikenali: mulai dari hubungan jika–maka. Fakta lebih mudah dikenali: mulai dari premis satu variabel. Kedua cara tetap harus menghasilkan premis sederhana yang mempertahankan makna narasi."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Mempertahankan Kata Tidak dan Atau",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat “Lala mengikuti kelas fotografi atau tidak menggunakan tripod” harus tetap menyatakan dua pilihan tersebut. Jika fakta menyatakan Lala tidak mengikuti kelas fotografi, pilihan yang tersisa adalah Lala tidak menggunakan tripod."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Tips dan Trik",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips dan Trik",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Baca yang ditanyakan, lalu tandai inti informasi pada tiap premis. Dahulukan fakta satu variabel jika tersedia; jika tidak, cari dua aturan yang bisa disambungkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pertahankan arah jika–maka, kata “tidak”, dan perbedaan antara hak, kewajiban, status, serta tindakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada tiga premis, tulis kesimpulan sementara sebagai Premis 4. Gunakan hasil itu dengan premis yang tersisa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Periksa kelima opsi terhadap hasil penalaran. Bedakan opsi yang pasti benar, bertentangan, dan belum dapat dipastikan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Review Materi Sebelumnya",
+        "teks": ""
+      },
+      {
+        "judul": "Pengertian Premis Narasi",
+        "teks": ""
+      },
+      {
+        "judul": "Memahami Hubungan Sebab–Akibat",
+        "teks": ""
+      },
+      {
+        "judul": "Mengubah Narasi Menjadi Premis Sederhana",
+        "teks": ""
+      },
+      {
+        "judul": "Tips dan Trik",
+        "teks": ""
+      }
+    ],
+    "pesan": "Temukan pernyataan utuh di balik narasi, pilih pola yang sesuai, lalu uji setiap opsi. Kesimpulan yang pasti harus berlaku setiap kali seluruh premis benar."
+  }
+}

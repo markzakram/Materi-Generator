@@ -85,7 +85,7 @@ def main(argv=None):
         elemen = E.baca_docx(path, miring=bool(m.get("miring")), penanda=m.get("penanda", ""), coret=bool(m.get("coret")),
                              rumus_gambar=m.get("rumus_gambar"), ganti_baris=katalog.get("kerangka") == "utbk")
         elemen = E.koreksi(elemen, perbaikan.get(m["id"], []))
-        if katalog.get("kerangka") == "utbk":
+        if katalog.get("kerangka") == "utbk" and m.get("rapikan", True):  # false: dokumen berkerangka TIU (Silogisme)
             elemen = R.rapikan(elemen)
         naskah = E.susun(elemen, folder, slug, url_dokumen(m["doc_id"]), aktif,
                          f"{m.get('awalan', awalan)} - {m['bab']}".replace("/", "-"),

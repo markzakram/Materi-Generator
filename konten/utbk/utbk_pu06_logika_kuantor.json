@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "judul": "Logika Kuantor",
+    "subtes": "Penalaran Umum",
+    "nama_file": "UTBK PU - Logika Kuantor",
+    "sumber": "https://docs.google.com/document/d/1bWg3axv0l1F8EHyv2Z0XEOuM2KBo2iBjs6a-eTqq4IA/edit",
+    "id_katalog": "pu-06"
+  },
+  "peta_subtes": {
+    "judul": "UTBK-SNBT 2027",
+    "subjudul": "Peta Materi UTBK-SNBT",
+    "kartu": [
+      {
+        "judul": "Penalaran Umum",
+        "deskripsi": "Penalaran verbal dan penalaran analitis",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "PPU dan PBM",
+        "deskripsi": "Makna kata, wacana, dan penyusunan gagasan",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "PK dan PM",
+        "deskripsi": "Bilangan, aljabar, geometri, data, dan peluang",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Literasi Bahasa Indonesia",
+        "deskripsi": "Menemukan, memahami, menilai, dan merefleksi informasi",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Literasi Bahasa Inggris",
+        "deskripsi": "Memahami, menilai, dan menyintesis teks berbahasa Inggris",
+        "ikon": "globe"
+      }
+    ],
+    "aktif": 0
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "“Semua peserta membawa kartu” berbeda dengan “Sebagian peserta membawa kartu”. Kalimat pertama berlaku untuk seluruh peserta. Kalimat kedua hanya memberi kepastian bahwa ada peserta yang membawa kartu. Perbedaan cakupan itu menentukan kesimpulan yang bisa diambil."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "cakupan “semua”, “sebagian”, dan “tidak ada”."
+      },
+      {
+        "level": "",
+        "kko": "Memetakan",
+        "teks": "hubungan kelompok dan menelusuri anggota yang sama pada dua premis."
+      },
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "simpulan yang pasti dari simpulan yang sekadar mungkin."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Semua, Sebagian, dan Tidak Ada",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Semua, Sebagian, dan Tidak Ada",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Semua A adalah B berarti setiap anggota A termasuk B. Sebagian A adalah B berarti ada setidaknya satu anggota A yang juga termasuk B. Tidak ada A yang B berarti kedua kelompok tidak memiliki anggota yang sama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bentuk Operator Kuantor"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nama",
+                "Bentuk",
+                "Operator",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "Kuantor universal",
+                  "Semua, setiap, seluruh",
+                  "∀",
+                  "Semua karyawan Cerebrum sehat."
+                ],
+                [
+                  "Kuantor eksistensial",
+                  "Sebagian, beberapa, ada, terdapat",
+                  "∃",
+                  "Sebagian karyawan Cerebrum sehat."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Logika Panah",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Logika Panah",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "A → B berarti setiap anggota A termasuk B. Panah dibaca dari kelompok yang dibicarakan menuju kelompok yang mencakupnya. Pada “Semua teknisi adalah pegawai lapangan”, panah berjalan dari teknisi ke pegawai lapangan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Notasi Kuantor"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Bentuk pernyataan",
+                "Notasi",
+                "Cara membaca"
+              ],
+              "baris": [
+                [
+                  "Semua P adalah Q",
+                  "P → Q",
+                  "Setiap P termasuk Q."
+                ],
+                [
+                  "Sebagian P adalah Q",
+                  "P → Q / ¬Q",
+                  "Setidaknya ada satu P yang termasuk Q. Cabang ¬Q dapat diuji sebagai kemungkinan."
+                ]
+              ]
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-01.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 1. Panah “semua” berlaku untuk setiap anggota kelompok awal."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-02.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 2. Cabang “sebagian” memetakan kemungkinan. Premis hanya menjamin cabang yang disebutkan."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-03.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 3. “Tidak ada A yang B” dapat dibaca “Semua A bukan B”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Pola Dua Premis",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pola Dua Premis",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Rumus Cepat"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Rumus cepat",
+                "Cara menguji hasilnya"
+              ],
+              "baris": [
+                [
+                  "Semua + Semua = Semua",
+                  "Berlaku jika kelompok tengah sama dan kedua panah searah."
+                ],
+                [
+                  "Semua + Sebagian = Sebagian",
+                  "Periksa apakah anggota yang disebut pada premis “sebagian” berada di kelompok yang tepat. Jika hanya diketahui berada di kelompok tengah, hasilnya belum pasti."
+                ],
+                [
+                  "Sebagian + Sebagian = Sebagian",
+                  "Periksa apakah dua premis merujuk pada anggota yang sama. Tanpa hubungan itu, simpulan hanya mungkin."
+                ]
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Simpulan pada Empat Pola"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Pola dua premis",
+                "Bacaan simpulan"
+              ],
+              "baris": [
+                [
+                  "Pola 1 · Semua P → Q. Semua Q → R.",
+                  "Pasti: semua P termasuk R."
+                ],
+                [
+                  "Pola 2 · Semua P → Q. Sebagian Q → R.",
+                  "Keanggotaan P di R belum pasti. Uji apakah anggota Q yang termasuk R juga anggota P."
+                ],
+                [
+                  "Pola 3 · Semua P → Q. Sebagian P → R.",
+                  "Pasti: sebagian Q termasuk R. Anggota P yang termasuk R juga merupakan anggota Q."
+                ],
+                [
+                  "Pola 4 · Sebagian P → Q. Sebagian Q → R.",
+                  "Hubungan P dengan R belum pasti. Kedua premis dapat merujuk pada anggota Q yang berbeda."
+                ]
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Semua dan Semua"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika semua A termasuk B dan semua B termasuk C, semua A termasuk C. Jalurnya A → B → C."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-04.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 4. Dua panah “semua” dapat disambung dari P melalui Q ke R."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-05.png",
+              "lebar": 5.89,
+              "tinggi": 3.5,
+              "keterangan": "Gambar 5. Aturan bagi seluruh pegawai lapangan berlaku juga untuk teknisi.",
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                },
+                {
+                  "alasan": "keterangan gambar",
+                  "isi": "Gambar 5. Aturan bagi seluruh pegawai lapangan berlaku juga untuk teknisi."
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Semua dan Sebagian pada Kelompok Tengah"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika semua A termasuk B dan sebagian B termasuk C, belum tentu ada anggota A yang termasuk C."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-06.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 6. Cabang pada Q membantu menguji kemungkinan. Sebagian Q yang termasuk R belum tentu berasal dari P."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-07.png",
+              "lebar": 5.89,
+              "tinggi": 3.31,
+              "keterangan": "Gambar 7. Orang yang sering berpenyakit bisa berada di luar kelompok orang buncit. Gambar menunjukkan kemungkinan, sementara simpulan pasti memerlukan premis tambahan.",
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                },
+                {
+                  "alasan": "keterangan gambar",
+                  "isi": "Gambar 7. Orang yang sering berpenyakit bisa berada di luar kelompok orang buncit. Gambar menunjukkan kemungkinan, sementara simpulan pasti memerlukan premis tambahan."
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Semua dan Sebagian pada Kelompok Awal"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika semua A termasuk B dan sebagian A termasuk C, sebagian B termasuk C."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-08.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 8. Pada pola kelompok awal, premis “sebagian” memilih anggota P. Diagram cabang saja belum menunjukkan anggota yang sama.",
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                },
+                {
+                  "alasan": "keterangan gambar",
+                  "isi": "Gambar 8. Pada pola kelompok awal, premis “sebagian” memilih anggota P. Diagram cabang saja belum menunjukkan anggota yang sama."
+                }
+              ]
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-09.png",
+              "lebar": 5.89,
+              "tinggi": 3.31,
+              "keterangan": "Gambar 9. Ikuti peserta klub bahasa yang ikut lomba. Orang tersebut juga siswa aktif. Cabang yang tidak ikut lomba menunjukkan kemungkinan.",
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                },
+                {
+                  "alasan": "keterangan gambar",
+                  "isi": "Gambar 9. Ikuti peserta klub bahasa yang ikut lomba. Orang tersebut juga siswa aktif. Cabang yang tidak ikut lomba menunjukkan kemungkinan."
+                }
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Sebagian dan Sebagian"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika sebagian A termasuk B dan sebagian B termasuk C, anggota B pada kedua premis bisa berbeda. Hubungan A dan C belum pasti."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-10.png",
+              "lebar": 4.97,
+              "tinggi": 2.09,
+              "keterangan": "Gambar 10. Cabang pada P dan Q membantu menguji apakah kedua premis membicarakan anggota yang sama."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/utbk_pu06_logika_kuantor/gambar-11.png",
+              "lebar": 5.89,
+              "tinggi": 3.31,
+              "keterangan": "Gambar 11. Relawan yang bekerja sebagai pegawai bisa berbeda dari relawan yang ikut pelatihan. Diagram ini memetakan kemungkinan.",
+              "tambahan": [
+                {
+                  "alasan": "gambar di subbab yang masuk",
+                  "isi": "Gambar"
+                },
+                {
+                  "alasan": "keterangan gambar",
+                  "isi": "Gambar 11. Relawan yang bekerja sebagai pegawai bisa berbeda dari relawan yang ikut pelatihan. Diagram ini memetakan kemungkinan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Langkah Mengerjakan",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Langkah Mengerjakan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Tentukan kelompok yang dibicarakan. Gambar panah untuk “semua”, tandai anggota yang sama untuk “sebagian”, dan pisahkan kelompok untuk “tidak ada”."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rumus cepat membantu mengenali pola. Kepastian simpulan tetap ditentukan oleh arah panah dan anggota yang dapat ditelusuri dari kedua premis."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Semua, Sebagian, dan Tidak Ada",
+        "teks": ""
+      },
+      {
+        "judul": "Logika Panah",
+        "teks": ""
+      },
+      {
+        "judul": "Pola Dua Premis",
+        "teks": ""
+      },
+      {
+        "judul": "Langkah Mengerjakan",
+        "teks": ""
+      }
+    ],
+    "pesan": "Telusuri kelompok untuk “semua” dan anggota yang sama untuk “sebagian”. Jika dua keadaan yang berbeda masih memenuhi kedua premis, kesimpulan yang membedakan keduanya belum pasti."
+  }
+}

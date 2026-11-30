@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "judul": "Ekuivalensi Logika",
+    "subtes": "Penalaran Umum",
+    "nama_file": "UTBK PU - Ekuivalensi Logika",
+    "sumber": "https://docs.google.com/document/d/1NcmSI3eaQQqEUSEcFhh-Tq3aRPj61pVDWxAQcKrZ21Y/edit",
+    "id_katalog": "pu-05"
+  },
+  "peta_subtes": {
+    "judul": "UTBK-SNBT 2027",
+    "subjudul": "Peta Materi UTBK-SNBT",
+    "kartu": [
+      {
+        "judul": "Penalaran Umum",
+        "deskripsi": "Penalaran verbal dan penalaran analitis",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "PPU dan PBM",
+        "deskripsi": "Makna kata, wacana, dan penyusunan gagasan",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "PK dan PM",
+        "deskripsi": "Bilangan, aljabar, geometri, data, dan peluang",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Literasi Bahasa Indonesia",
+        "deskripsi": "Menemukan, memahami, menilai, dan merefleksi informasi",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Literasi Bahasa Inggris",
+        "deskripsi": "Memahami, menilai, dan menyintesis teks berbahasa Inggris",
+        "ikon": "globe"
+      }
+    ],
+    "aktif": 0
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "“Jika berkas lengkap, maka berkas diperiksa” setara dengan “Berkas tidak lengkap atau berkas diperiksa”. Keduanya hanya salah ketika berkas lengkap tetapi tidak diperiksa."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "makna ekuivalensi dengan membandingkan dua bentuk kalimat pada keadaan yang sama."
+      },
+      {
+        "level": "",
+        "kko": "Mengubah",
+        "teks": "kalimat “jika … maka …” menjadi bentuk “atau” atau kontraposisi dan mengubahnya kembali jika diperlukan."
+      },
+      {
+        "level": "",
+        "kko": "Menentukan",
+        "teks": "kapan perlu mengubah bentuk premis atau kesimpulan pada soal dua premis."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Pengertian Ekuivalensi",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian Ekuivalensi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dua pernyataan ekuivalen jika keduanya selalu memiliki nilai benar atau salah yang sama. Tanda ≡ dibaca “setara dengan”."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Misalkan p berarti “berkas lengkap” dan q berarti “berkas diperiksa”. Simbol ¬ berarti “tidak”, ∨ berarti “atau”, dan → berarti “jika … maka …”."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Rumus Utama"
+              ],
+              "baris": [
+                [
+                  "p → q ≡ ¬p ∨ q ≡ ¬q → ¬p"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Hukum Implikasi",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Hukum Implikasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Hukum implikasi menyatakan bahwa bentuk p → q setara dengan ¬p ∨ q."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Misalkan p berarti “berkas lengkap” dan q berarti “berkas diperiksa”. Mulai dari “Jika berkas lengkap, maka berkas diperiksa”. Balik p menjadi “berkas tidak lengkap”, gunakan “atau”, dan biarkan q tetap. Hasilnya “Berkas tidak lengkap atau berkas diperiksa”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kontraposisi",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Kontraposisi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kontraposisi diperoleh dengan menukar posisi p dan q, lalu membalik keduanya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Contoh. “Jika berkas lengkap, maka berkas diperiksa” menjadi “Jika berkas tidak diperiksa, maka berkas tidak lengkap”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Penerapan pada Soal",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Penerapan pada Soal",
+          "blok": [
+            {
+              "jenis": "poin",
+              "butir": [
+                "Ubah premis jika bentuknya perlu disesuaikan agar bisa dipadukan dengan premis lain.",
+                "Jika hasil penalaran belum tampak pada opsi, tulis kesimpulan sementara, lalu cari bentuk yang setara."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Pengertian Ekuivalensi",
+        "teks": ""
+      },
+      {
+        "judul": "Hukum Implikasi",
+        "teks": ""
+      },
+      {
+        "judul": "Kontraposisi",
+        "teks": ""
+      },
+      {
+        "judul": "Penerapan pada Soal",
+        "teks": ""
+      }
+    ],
+    "pesan": "Hukum implikasi menulis p → q sebagai ¬p ∨ q. Kontraposisi menulisnya sebagai ¬q → ¬p. Gunakan bentuk yang membantu menghubungkan premis atau mencocokkan kesimpulan dengan opsi.",
+    "tambahan": [
+      {
+        "alasan": "pesan penutup kosong",
+        "isi": "Hukum implikasi menulis p → q sebagai ¬p ∨ q. Kontraposisi menulisnya sebagai ¬q → ¬p. Gunakan bentuk yang membantu menghubungkan premis atau mencocokkan kesimpulan dengan opsi."
+      }
+    ]
+  }
+}
