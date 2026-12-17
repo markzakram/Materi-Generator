@@ -92,6 +92,8 @@ def main(argv=None):
         elemen = E.koreksi(elemen, perbaikan.get(m["id"], []))
         if katalog.get("kerangka") == "utbk" and m.get("rapikan", True):  # false: dokumen berkerangka TIU (Silogisme)
             elemen = R.rapikan(elemen)
+        if m.get("bagian_bank"):  # bank soal beberapa kelompok: satu deck per kelompok
+            elemen = RS.bagian_bank(elemen, m["bagian_bank"])
         if skd:
             elemen = RS.rapikan(elemen, skd, m.get("bagian") == "soal")
         naskah = E.susun(elemen, folder, slug, url_dokumen(m["doc_id"]), aktif,
@@ -103,6 +105,7 @@ def main(argv=None):
                          isi_kosong=katalog.get("kerangka") == "utbk" or bool(skd))
         if skd:
             RS.buang_slide_judul(naskah)
+            RS.lengkapi_penutup(naskah)
         if skd and m.get("bagian") == "soal":
             for x in RS.lengkapi_soal(naskah, m.get("subtes") == "TKP"):
                 print(f"  PERIKSA {m['id']} {x}")

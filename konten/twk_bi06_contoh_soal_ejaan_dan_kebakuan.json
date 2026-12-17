@@ -1,0 +1,801 @@
+{
+  "meta": {
+    "judul": "Contoh Soal Ejaan dan Kebakuan",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK - Contoh Soal Ejaan dan Kebakuan",
+    "sumber": "https://docs.google.com/document/d/19wREO0L8nuxELE_fVh-s3N-mvz-03MAS1XJ_DNYvvDI/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "twk-bi06"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 4
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Tips Pengerjaan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips Pengerjaan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pahami tugas pertanyaan. Bedakan soal kata baku, teks rumpang, pemilihan ejaan, dan penyuntingan kalimat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Periksa bentuk kata berdasarkan lema, kelas kata, peluluhan, serta pengecualiannya. Pola serapan membantu mengingat, tetapi tidak berlaku mutlak."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Periksa fungsi unsur. Kapital, huruf miring, tanda baca, imbuhan, kata depan, partikel, angka, dan singkatan mengikuti kaidah yang berbeda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pertahankan informasi awal. Perbaikan ejaan tidak boleh mengubah pelaku, tindakan, jumlah, waktu, atau isi perincian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Cara Cepat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Kata Baku dan Pembentukan Kata",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "1. Temukan kata dasar dan periksa bentuk baku yang sesuai konteks."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. Periksa semua kata pada opsi. Satu kesalahan cukup untuk menggugurkan pilihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. Bedakan peluluhan KPTS dari pengecualian gugus konsonan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ejaan dan Penyuntingan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "1. Tandai kategori kesalahan yang diuji, misalnya kapital, tanda baca, atau penulisan kata."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. Uji setiap pilihan berdasarkan fungsi unsur, bukan kemiripan bentuk."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. Untuk penyuntingan terpadu, periksa seluruh kesalahan dan pastikan informasi awal tetap utuh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 1",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Panitia menyusun jadwal kegiatan. (2) Peserta diminta mengisi formulir. (3) Petugas mencatat frekwensi kunjungan. (4) Laporan disampaikan kepada pimpinan. (5) Semua berkas diperiksa kembali."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat yang mengandung kata tidak baku terdapat pada nomor ..."
+            }
+          ],
+          "opsi": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)",
+            "E": "(5)"
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kata baku dan penyesuaian kata serapan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Frekwensi, frekuensi, ragam resmi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban C tepat. Kalimat (3) menggunakan bentuk frekwensi yang tidak baku. Bentuk bakunya ialah frekuensi. Rangkaian kw pada kata tersebut disesuaikan menjadi ku."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Jadwal merupakan bentuk baku, bukan jadual."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Formulir merupakan bentuk baku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Laporan dan pimpinan merupakan bentuk baku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Berkas dan diperiksa ditulis sesuai kaidah."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa kosakata yang sering memiliki variasi ejaan, khususnya serapan. Cocokkan setiap kalimat dengan bentuk baku."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 2",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokter menetapkan ... pasien setelah pemeriksaan. Pasien kemudian menebus obat yang diresepkan di ... setempat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pasangan kata baku yang tepat untuk mengisi bagian rumpang adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "diagnosa, apotik",
+            "B": "diagnosis, apotek",
+            "C": "diagnosis, apotik",
+            "D": "diagnosa, apotek",
+            "E": "diaknosis, apotiek"
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kata baku dalam konteks, kata serapan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Penentuan penyakit, tempat menebus obat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Diagnosis merupakan bentuk baku untuk hasil penentuan penyakit. Apotek adalah bentuk baku untuk tempat pelayanan kefarmasian. Kedua kata sesuai dengan konteks dan kelas kata yang diperlukan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Diagnosa dan apotik tidak baku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Diagnosis tepat, tetapi apotik harus ditulis apotek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Apotek tepat, tetapi diagnosa harus ditulis diagnosis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Diaknosis dan apotiek bukan bentuk baku."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Gunakan keluarga kata apoteker untuk mengingat apotek. Pastikan kedua isian benar, bukan hanya salah satunya."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 3",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Perhatikan kosakata yang digunakan dalam laporan resmi kegiatan pelayanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kelompok kata yang seluruhnya baku adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "aktivitas, efektifitas, risiko",
+            "B": "jadwal, praktek, analisis",
+            "C": "kualitas, frekwensi, apotek",
+            "D": "aktivitas, efektivitas, risiko",
+            "E": "aktifitas, efektivitas, resiko"
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kebakuan lema, pola -vitas"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Aktivitas, efektivitas, risiko"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Aktivitas dan efektivitas mengikuti bentuk nomina serapan berakhiran -vitas. Risiko menggunakan vokal i pada suku kata pertama. Ketiga kata merupakan bentuk baku."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Efektifitas seharusnya efektivitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Praktek seharusnya praktik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Frekwensi seharusnya frekuensi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Aktifitas dan resiko seharusnya aktivitas dan risiko."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa setiap kata pada satu kelompok. Satu bentuk tidak baku cukup untuk menggugurkan opsi."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 4",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kantor kecamatan menyusun laporan mengenai pelaksanaan pelayanan masyarakat. Dalam laporan tersebut, petugas mencatat jadual pelayanan, frekwensi kunjungan, dan hasil analisa pengaduan warga. Laporan itu akan disampaikan kepada pimpinan pada akhir bulan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan ketiga kata tidak baku dalam paragraf tersebut secara berurutan adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "jadual, frekuensi, analisis.",
+            "B": "jadwal, frekwensi, analisis.",
+            "C": "jadwal, frekuensi, analisis.",
+            "D": "jadwal, frekuensi, analisa.",
+            "E": "jadwal, frekuensi, dan menganalisis seluruh pengaduan warga."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kebakuan kata serapan dan ketepatan kelas kata"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Jadual, frekwensi, analisa"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban C tepat. Jadual diperbaiki menjadi jadwal; frekwensi menjadi frekuensi; analisa menjadi analisis. Kata analisis merupakan nomina yang sesuai setelah kata hasil. Ketiga perbaikan tidak mengubah informasi bacaan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Jadual belum diperbaiki menjadi jadwal."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Frekwensi belum diperbaiki menjadi frekuensi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Analisa belum diperbaiki menjadi analisis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Menganalisis adalah verba dan tidak tepat menggantikan nomina setelah hasil."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Identifikasi bentuk kata yang salah dan kelas kata yang dibutuhkan. Eliminasi pilihan yang masih mengandung bentuk tidak baku."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 5",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam kegiatan peningkatan mutu pelayanan, tim evaluasi menelaah laporan pengaduan warga. Anggota tim diminta mengkritik rancangan prosedur, menyaring masukan yang relevan, dan memroduksi video panduan untuk petugas baru. Hasil kegiatan akan digunakan sebagai bahan pelatihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan pembentukan kata yang tepat pada paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "memroduksi menjadi memproduksi.",
+            "B": "mengkritik menjadi mengritik.",
+            "C": "menyaring menjadi mensaring.",
+            "D": "mengkritik menjadi menkritik.",
+            "E": "mengkritik menjadi mengritik dan memroduksi tetap dipertahankan karena keduanya mengikuti peluluhan konsonan awal."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Peluluhan KPTS, pengecualian gugus konsonan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Produksi, kritik, saring"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Gugus pr pada produksi tidak mengalami peluluhan sehingga bentuk berimbuhannya adalah memproduksi. Gugus kr pada mengkritik juga dipertahankan, sedangkan s pada saring luluh menjadi menyaring."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Mengkritik sudah baku karena gugus kr dipertahankan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Menyaring sudah tepat karena s pada saring luluh."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Menkritik bukan bentuk imbuhan yang tepat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Gugus kr dan pr tidak mengikuti pola peluluhan konsonan tunggal KPTS."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Temukan kata dasar. Bedakan konsonan awal yang diikuti vokal dengan gugus konsonan seperti kr dan pr."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 6",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebuah pusat kesehatan masyarakat bekerja sama dengan Badan Kepegawaian Negara untuk menyelenggarakan pemeriksaan kesehatan. Dalam laporan kegiatan, penyusun menuliskan singkatan nama lembaga, akronim pusat kesehatan masyarakat, dan singkatan kartu tanda penduduk yang harus dibawa peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penulisan ketiga bentuk pemendekan tersebut secara berurutan yang tepat dalam isi kalimat adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "B.K.N., puskesmas, KTP.",
+            "B": "BKN, puskesmas, KTP.",
+            "C": "BKN, Puskesmas, K.T.P.",
+            "D": "Bkn, puskesmas, KTP.",
+            "E": "B.K.N., Puskesmas, dan K.T.P. karena seluruh singkatan lembaga serta dokumen harus menggunakan huruf kapital dan tanda titik pada setiap huruf."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Singkatan dan akronim"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Badan Kepegawaian Negara, pusat kesehatan masyarakat, kartu tanda penduduk"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. BKN dan KTP merupakan singkatan huruf awal yang ditulis dengan huruf kapital tanpa tanda titik. Puskesmas adalah akronim bukan nama diri sehingga ditulis puskesmas di tengah kalimat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: B.K.N. seharusnya BKN tanpa tanda titik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Puskesmas dalam konteks umum harus ditulis kecil; K.T.P. seharusnya KTP."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Seluruh huruf dalam BKN harus kapital."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: BKN dan KTP tidak memerlukan titik; puskesmas bukan nama diri dalam konteks tersebut."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Tentukan jenis pemendekan dan status nama diri. Singkatan huruf awal ditulis kapital tanpa titik; akronim umum ditulis kecil."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 7",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia kegiatan literasi menyiapkan berita untuk laman sekolah. Berita tersebut memuat informasi bahwa pada hari rabu, seorang kepala sekolah bersama peserta didik mengunjungi danau toba. Kegiatan itu bertujuan memperkenalkan kekayaan alam kepada siswa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penulisan huruf kapital yang tepat untuk kalimat kedua adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Berita tersebut memuat informasi bahwa pada hari Rabu, seorang Kepala Sekolah bersama peserta didik mengunjungi Danau Toba.",
+            "B": "Berita tersebut memuat informasi bahwa pada Hari Rabu, seorang kepala sekolah bersama peserta didik mengunjungi danau Toba.",
+            "C": "Berita tersebut memuat informasi bahwa pada hari Rabu, seorang kepala Sekolah bersama peserta didik mengunjungi Danau Toba untuk mengenal kekayaan alam di wilayah tersebut.",
+            "D": "Berita tersebut memuat informasi bahwa pada hari Rabu, seorang kepala sekolah bersama peserta didik mengunjungi Danau Toba.",
+            "E": "Berita tersebut memuat informasi bahwa pada hari rabu, seorang kepala sekolah bersama peserta didik mengunjungi Danau Toba."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Huruf kapital pada nama hari, jabatan, dan geografi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Rabu, kepala sekolah, Danau Toba"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Rabu adalah nama hari; Danau Toba adalah nama geografi sehingga kedua unsurnya kapital. Kepala sekolah didahului seorang dan tidak menunjuk nama jabatan tertentu sehingga ditulis kecil."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Kepala Sekolah merupakan jabatan generik, bukan nama diri."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Hari tidak perlu kapital, sedangkan Danau merupakan unsur nama Danau Toba."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Sekolah tidak perlu kapital dan opsi menambahkan informasi pada kalimat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Rabu harus diawali huruf kapital."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pisahkan nama diri dari kata umum. Periksa nama hari, jabatan yang tidak disertai nama, dan unsur nama geografi."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 8",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam kegiatan diskusi, siswa membaca buku Laskar Pelangi dan membahas artikel “Pendidikan untuk Semua”. Guru juga memperkenalkan istilah machine learning dalam pembahasan mengenai pemanfaatan komputer untuk pendidikan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bagian yang harus dicetak miring dalam paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Laskar Pelangi dan Pendidikan untuk Semua.",
+            "B": "Laskar Pelangi dan machine learning.",
+            "C": "machine learning dan komputer.",
+            "D": "Pendidikan untuk Semua dan komputer.",
+            "E": "Laskar Pelangi, Pendidikan untuk Semua, machine learning, serta seluruh kata serapan yang berasal dari bahasa asing seperti komputer."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Huruf miring pada judul buku dan istilah asing"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Laskar Pelangi, artikel, machine learning"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Judul buku Laskar Pelangi dan istilah asing machine learning dicetak miring. Judul artikel di dalam kalimat diapit tanda petik, sedangkan komputer merupakan kata serapan baku yang tidak perlu dimiringkan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Judul artikel memakai tanda petik, bukan huruf miring dalam konteks ini."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Komputer tidak perlu dimiringkan; judul buku justru belum dipilih."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Judul artikel dan komputer tidak memerlukan huruf miring."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Kata serapan baku tidak otomatis dicetak miring."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Kenali kategori unsur terlebih dahulu: judul buku, judul artikel, istilah asing, atau kata serapan baku."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 9",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas gudang menerima perlengkapan kegiatan pada pagi hari. (1) Barang yang baru tiba di catat oleh petugas dilokasi penerimaan. (2) Setelah diperiksa, barang tersebut dibawa ke ruang penyimpanan. (3) Daftar perlengkapan kemudian diserahkan kepada koordinator kegiatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan penulisan kata depan dan imbuhan pada kalimat (1) adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Barang yang baru tiba dicatat oleh petugas di lokasi penerimaan.",
+            "B": "Barang yang baru tiba di catat oleh petugas di lokasi penerimaan.",
+            "C": "Barang yang baru tiba dicatat oleh petugas dilokasi penerimaan.",
+            "D": "Barang yang baru tiba di catat oleh petugas dilokasi penerimaan.",
+            "E": "Barang yang baru tiba di catat oleh petugas di lokasi penerimaan sebelum seluruh perlengkapan dibawa keruang penyimpanan."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kata depan di dan imbuhan di-"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Di catat, dilokasi, verba pasif, tempat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Dicatat merupakan verba pasif yang dapat dipasangkan dengan mencatat sehingga di- ditulis serangkai. Di lokasi menyatakan tempat sehingga kata depan di ditulis terpisah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Di catat masih salah karena di- merupakan imbuhan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Dilokasi harus ditulis di lokasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Kedua kesalahan belum diperbaiki."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Di catat dan keruang salah; opsi juga menambahkan keterangan di luar kalimat awal."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Uji pasangan aktif dengan meN- untuk membedakan imbuhan dari kata depan. Jika menyatakan tempat atau arah, tulis terpisah."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 10",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas perpustakaan sedang menjelaskan ketentuan peminjaman buku kepada anggota baru. (1) Jika kartu anggota masih berlaku peminjam dapat membawa buku pulang. (2) Anggota wajib menjaga buku, mengembalikannya tepat waktu, dan melaporkan kerusakan. (3) Namun, peminjaman dapat ditangguhkan apabila anggota belum menyelesaikan kewajibannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan tanda baca pada kalimat (1) yang tepat adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Jika, kartu anggota masih berlaku peminjam dapat membawa buku pulang.",
+            "B": "Jika kartu anggota masih berlaku peminjam, dapat membawa buku pulang.",
+            "C": "Jika kartu anggota, masih berlaku, peminjam dapat membawa buku pulang.",
+            "D": "Jika kartu anggota masih berlaku; peminjam dapat membawa buku pulang sesuai ketentuan peminjaman yang telah dijelaskan oleh petugas perpustakaan.",
+            "E": "Jika kartu anggota masih berlaku, peminjam dapat membawa buku pulang."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Tanda koma antara anak kalimat dan induk kalimat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Jika, kartu anggota masih berlaku, peminjam"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban E tepat. Anak kalimat syarat Jika kartu anggota masih berlaku mendahului induk kalimat peminjam dapat membawa buku pulang. Koma harus ditempatkan pada batas kedua klausa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Koma setelah jika memisahkan konjungsi dari klausa yang diperkenalkannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Koma setelah peminjam memisahkan subjek dari predikat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Koma setelah anggota memisahkan subjek anak kalimat dari predikatnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Titik koma tidak tepat untuk memisahkan anak kalimat syarat dari induk kalimat."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Tentukan batas anak kalimat. Jika anak kalimat mendahului induk kalimat, tempatkan koma tepat pada batas tersebut."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

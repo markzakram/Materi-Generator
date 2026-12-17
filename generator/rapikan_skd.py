@@ -39,7 +39,8 @@ def _tanpa_rujukan(elemen):
                 buang = t
         if not buang:
             if t and re.match(r"^[A-H]\.\d+\s", el.get("polos", "")):  # 'C.1 Mohammad Hatta'
-                el = _judul(el, el["jenis"], re.sub(r"^[A-H]\.\d+\s+", "", el["polos"]))
+                el = _judul(el, el["jenis"], re.sub(r"^[A-H]\.(\d+)\s+(?=[A-H]\.\s)|^[A-H]\.\d+\s+",  # 'C.8 H. Agus Salim': nomornya dibuang _bersih
+                                                        lambda m: f"{m.group(1)}. " if m.group(1) else "", el["polos"]))
             hasil.append(el)
     return hasil
 
@@ -85,6 +86,13 @@ def _konsensus(elemen):
 
 def _bahasa(elemen):
     hasil, lewati = [], False
+    bab = {m.group(1): E._bersih(m.group(2)) for e in elemen if e["jenis"] == "h1"
+           and (m := re.match(r"^BAB\s+(\d+)\.\s*(.+)$", e["polos"]))}
+    # 'dibahas lebih rinci pada Bab 8' -> 'pada bagian “Gabungan Kata”': nomor Bab tidak tampil di slide
+    rapi = lambda t: re.sub(r"\bpada Bab (\d+)\b(?!\.\d)", lambda m: f"pada bagian “{E._rapikan_kapital(bab[m.group(1)])}”"  # noqa: E731
+                            if m.group(1) in bab else m.group(0), t)
+    elemen = [e if e["jenis"] != "paragraf" else dict(e, **{k: rapi(e[k]) for k in ("teks", "polos", "sorot")
+              if isinstance(e.get(k), str)}) for e in elemen]
     for el in elemen:
         j, polos = el["jenis"], el.get("polos", "")
         if j in ("h1", "h2"):
@@ -98,6 +106,9 @@ def _bahasa(elemen):
         elif j == "h2" and re.match(r"^(tujuan pembelajaran|peta konsep|landasan (awal|dasar))\b", polos, re.I):
             el = _judul(el, "h1")
         if lewati:
+            if j == "paragraf" and str(el.get("sorot") or "").strip():  # capaian yang di-highlight wajib masuk deck
+                isi = f"**Capaian pembelajaran:** {el['teks']}"
+                hasil.append(dict(el, teks=isi, polos=E._polos(isi), sorot=isi))
             continue
         if hasil and hasil[-1]["jenis"] == "h1" and hasil[-1]["polos"].lower() == "tujuan pembelajaran" and ";" in polos:
             for x in polos.rstrip(".").split(";"):  # 'Peserta dapat membedakan …; menganalisis …; dan menyunting …'
@@ -109,7 +120,27 @@ def _bahasa(elemen):
     return hasil
 
 
+def _nomor_pernyataan(elemen):
+    """Pernyataan soal kombinasi yang dinomori otomatis oleh Word (nomornya tidak ada di teks): '1) …', '2) …', sebab
+    opsinya menyebut 'nomor 1, 3, dan 5'. Tanpa ini pernyataan tampil sebagai bulatan dan soalnya tidak bisa dijawab."""
+    hasil, urut = [], 0
+    for e in elemen:
+        if e["jenis"] == "paragraf" and e.get("daftar") and e.get("fmt") == "decimal" and e["polos"].strip():
+            urut += 1
+            e = dict(e, daftar=False, fmt="", **{k: f"{urut}) {e[k]}" for k in ("teks", "polos", "sorot") if str(e.get(k) or "").strip()})
+        else:
+            urut = 0
+        hasil.append(e)
+    return hasil
+
+
 def _soal(elemen):
+    elemen = _nomor_pernyataan(elemen)
+    h1 = next((k for k, e in enumerate(elemen) if e["jenis"] == "h1"), 0)
+    awal = next((k for k in range(h1) if elemen[k]["jenis"] == "paragraf" and elemen[k]["polos"].strip()), None)
+    if awal is not None and not elemen[h1]["polos"].lower().startswith("contoh soal dan"):
+        # 'Latihan ini memuat delapan soal …' di bawah judul dokumen: slide Pendahuluan
+        elemen = [*elemen[:awal], _judul(elemen[h1], "h1", "Pendahuluan"), *elemen[awal:]]
     hasil, kepala, dibahas = [], None, True
     for el in elemen:
         j, polos = el["jenis"], el.get("polos", "").strip()
@@ -188,6 +219,19 @@ def _pisah_ganti_baris(elemen):
     return hasil
 
 
+def bagian_bank(elemen, nama):
+    """Bank soal beberapa kelompok dalam satu dokumen ('NASIONALISME' > 'Soal 1' …): ambil satu kelompok saja,
+    sampai judul kelompok berikutnya atau 'Daftar Kunci Jawaban'."""
+    judul = [k for k, e in enumerate(elemen) if e["jenis"] == "paragraf" and e.get("tebal")
+             and (e["polos"].isupper() or e["polos"].startswith("Daftar Kunci"))]
+    awal = next(k for k in judul if elemen[k]["polos"] == nama)
+    akhir = next((k for k in judul if k > awal), len(elemen))
+    hasil = [_judul(elemen[awal], "h1", "Contoh Soal dan Pembahasan")]
+    for e in elemen[awal + 1:akhir]:
+        hasil.append(_judul(e, "h2") if e.get("tebal") and re.match(r"^Soal \d+$", e["polos"]) else e)
+    return hasil
+
+
 def rapikan(elemen, kerangka, soal=False):
     elemen = _rujukan_subbab(_tanpa_rujukan(_pisah_ganti_baris(elemen)))
     if soal:
@@ -213,6 +257,13 @@ def buang_slide_judul(naskah):
         if not sub["slide"]:
             naskah["materi"].remove(sub)
             naskah["penutup"]["ringkasan"] = [r for r in naskah["penutup"]["ringkasan"] if kunci(r["judul"]) != kunci(sub["subbab"])]
+
+
+def lengkapi_penutup(naskah):
+    """Daftar di slide penutup memuat semua subbab (bawaannya hanya 10 pertama)."""
+    if len(naskah["penutup"]["ringkasan"]) == 10:
+        naskah["penutup"]["ringkasan"] = [{"judul": s["subbab"], "teks": ""} for s in naskah["materi"]
+                                          if s["subbab"] not in ("Contoh Soal", "Rangkuman")]
 
 
 def lengkapi_soal(naskah, tkp=False):

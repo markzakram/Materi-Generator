@@ -1,0 +1,759 @@
+{
+  "meta": {
+    "judul": "Contoh Soal Integritas - Paket 2",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK - Contoh Soal Integritas - Paket 2",
+    "sumber": "https://docs.google.com/document/d/1IbZwQVjwxwIbHWdGeqnjWraEtEuKg3hL/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "twk-in06"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 1
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 11",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Unit pelayanan menetapkan antrean menurut waktu berkas dinyatakan lengkap. Pengecualian hanya diberikan kepada pemohon yang keadaan daruratnya telah diverifikasi. Atasan meminta petugas mendahulukan seorang pemohon karena pemohon itu pengurus tim pemenangan calon kepala daerah yang didukung atasan. Pemohon tersebut juga mengaku sedang dalam keadaan darurat, tetapi belum menyerahkan bukti. Petugas harus menjaga kelancaran layanan dan netralitas. Tindakan yang paling tepat dilakukan petugas adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Mendahulukan pemohon untuk sementara dan meminta bukti darurat setelah layanan selesai.",
+            "B": "Mempertahankan antrean dan menyerahkan penilaian keadaan darurat kepada atasan tersebut.",
+            "C": "Memeriksa bukti darurat melalui prosedur baku dan mendokumentasikan arahan atasan.",
+            "D": "Mendahulukan pemohon setelah atasan memberikan arahan tertulis dan mencatat arahan itu.",
+            "E": "Memproses pemohon menurut antrean biasa tanpa menilai pengakuan keadaan daruratnya."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Netralitas dan akuntabilitas ASN dalam memberikan layanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: tim pemenangan calon yang didukung atasan, mengaku darurat, belum menyerahkan bukti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ada dua alasan yang diajukan untuk mendahulukan pemohon. Kedudukan dalam tim pemenangan tidak boleh memengaruhi layanan karena ASN wajib netral. Sebaliknya, keadaan darurat merupakan alasan prioritas yang sah jika dapat dibuktikan. Pilihan C memeriksa alasan yang sah melalui prosedur baku. Pencatatan arahan atasan juga membantu pertanggungjawaban kedinasan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Prioritas sudah diberikan sebelum keadaan darurat terbukti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Atasan yang memberi arahan karena kepentingan politik tidak tepat menjadi penilai keadaan darurat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Arahan tertulis membuat tanggung jawab tercatat, tetapi alasan prioritasnya tetap kedudukan politik pemohon, bukan keadaan darurat yang terbukti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Pengakuan darurat diabaikan, padahal pemohon mungkin berhak atas pengecualian yang sah."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pisahkan alasan prioritas yang sah dari tekanan yang tidak berkaitan dengan layanan."
+            }
+          ],
+          "label": "Sulit"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 12",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Seorang pegawai lalai saat menggunakan proyektor inventaris kantor sehingga alat itu rusak. Proyektor diperlukan lagi untuk kegiatan besok. Prosedur kantor mewajibkan pemeriksaan penyebab kerusakan sebelum tanggung jawab dan cara perbaikan ditentukan. Unit lain memiliki proyektor cadangan yang dapat dipinjam. Langkah pegawai tersebut yang paling mencerminkan tanggung jawab adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Melaporkan penyebab kerusakan, mengikuti pemeriksaan, dan mengajukan pinjaman proyektor cadangan.",
+            "B": "Membayar perbaikan di bengkel pilihan sendiri dan melaporkan hasilnya setelah kegiatan.",
+            "C": "Mengajukan pemeliharaan rutin, meminjam proyektor cadangan, lalu menunggu hasil pemeriksaan.",
+            "D": "Meminjam proyektor cadangan dan menyampaikan penyebab kerusakan setelah kegiatan selesai.",
+            "E": "Menanggung biaya perbaikan sesuai taksiran petugas teknis sebelum pemeriksaan dilakukan."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Tanggung jawab berarti mengakui akibat perbuatan sendiri dan menyelesaikannya melalui prosedur yang berlaku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: kelalaian pegawai, pemeriksaan wajib sebelum perbaikan, kegiatan besok, proyektor cadangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pegawai mengetahui bahwa kerusakan terjadi karena kelalaiannya. Pilihan A membuka penyebab itu kepada kantor dan mengikuti pemeriksaan yang diwajibkan sebelum perbaikan. Pinjaman proyektor cadangan menjaga kegiatan besok tetap berjalan tanpa mendahului hasil pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Perbaikan dilakukan sebelum pemeriksaan yang diwajibkan prosedur."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Kerusakan diajukan sebagai pemeliharaan rutin, sehingga kelalaian yang menjadi penyebabnya tidak dilaporkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Penyebab baru disampaikan setelah kegiatan, sehingga pemeriksaan yang wajib dilakukan lebih dahulu ikut tertunda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Kesediaan menanggung biaya patut dihargai, tetapi tanggung jawab dan cara perbaikan baru dapat ditentukan setelah pemeriksaan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa urutan langkah yang diwajibkan prosedur sebelum menilai niat baik suatu tindakan."
+            }
+          ],
+          "label": "Mudah"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 13",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Mohammad Hatta dikenal hidup sederhana, antara lain melalui kisah sepatu Bally yang tidak sempat dibelinya. Di sebuah kantor pemerintah, kursi kerja pejabat masih layak pakai, tetapi ia ditawari model baru yang lebih nyaman. Pada saat yang sama, beberapa kursi di ruang pelayanan rusak. Dana hanya cukup untuk satu pengadaan lengkap. Keputusan yang sejalan dengan keteladanan Hatta adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Mengganti kursi pejabat dengan model standar dan menjadwalkan penggantian kursi pelayanan pada tahun berikutnya.",
+            "B": "Mengusulkan kursi baru bagi pejabat dan memperbaiki kursi pelayanan dengan sisa anggaran.",
+            "C": "Membeli kursi pejabat model diskon dan memindahkan kursi lamanya ke ruang pelayanan.",
+            "D": "Membagi anggaran secara merata untuk kursi ruang pejabat dan kursi ruang pelayanan.",
+            "E": "Mempertahankan kursi pejabat yang masih layak dan memakai anggaran untuk mengganti kursi pelayanan."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Kesederhanaan dalam jabatan berarti memakai fasilitas sesuai kebutuhan, bukan menurut keinginan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: kursi masih layak, tidak menambah fungsi, beberapa kursi pelayanan rusak, anggaran hanya cukup untuk satu pengadaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kursi pejabat masih memenuhi standar, sehingga penggantiannya hanya menambah kenyamanan. Sementara itu, kursi pelayanan yang rusak merupakan kebutuhan nyata, dan anggaran hanya cukup untuk satu pengadaan. Pilihan E menunda keinginan pribadi demi kebutuhan pelayanan, seperti Hatta mendahulukan kebutuhan lain daripada sepatu yang diinginkannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Model standar lebih hemat, tetapi kursi pejabat belum perlu diganti, sedangkan kursi pelayanan yang rusak justru ditunda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Anggaran hanya cukup untuk satu pengadaan, sehingga sisa untuk memperbaiki kursi pelayanan tidak dapat diandalkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Harga diskon tidak membuktikan perlunya kursi baru, dan satu kursi lama tidak mengganti beberapa kursi pelayanan yang rusak."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Pembagian merata tetap memakai anggaran untuk kursi pejabat yang belum perlu diganti."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Bedakan kebutuhan pelayanan yang nyata dari tambahan kenyamanan jabatan."
+            }
+          ],
+          "label": "Sulit"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 14",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam pemeriksaan permohonan izin, seorang ASN ditawari voucher belanja oleh pemohon. Ia menolak, tetapi pemohon kemudian mengirim voucher elektronik ke akun pribadinya. Voucher itu tidak dapat dibatalkan oleh penerima. Instansinya memiliki unit pengendalian gratifikasi dan mekanisme penggantian pemeriksa bila terdapat konflik kepentingan. Langkah lanjutan ASN tersebut yang paling tepat adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Meminta pemohon menarik kembali voucher dan mencatat kejadian itu setelah pemeriksaan selesai.",
+            "B": "Meneruskan bukti kepada atasan dan menunggu keputusan izin sebelum melaporkan pemberian itu.",
+            "C": "Tidak memakai voucher dan menyimpan bukti penolakan sebagai arsip pribadi.",
+            "D": "Tidak memakai voucher, melapor ke unit gratifikasi, dan mengungkapkan potensi konflik kepada atasan.",
+            "E": "Meminta penggantian pemeriksa dan mengembalikan voucher kepada pemohon secara informal."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Penanganan gratifikasi yang tidak dapat ditolak dan pengelolaan konflik kepentingan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: sudah menolak, voucher terkirim ke akun pribadi, tidak dapat dibatalkan, unit pengendalian gratifikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penolakan awal belum menyelesaikan masalah karena voucher sudah masuk ke akun ASN. Pilihan D memastikan voucher tidak dimanfaatkan dan pemberian itu ditangani melalui unit yang berwenang. Penyampaian potensi konflik kepada atasan memungkinkan instansi memutuskan perlu tidaknya penggantian pemeriksa tanpa menghentikan layanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Penarikan oleh pemohon belum tentu terjadi, sedangkan pencatatan ditunda hingga pemeriksaan selesai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Pelaporan pemberian tidak perlu menunggu keputusan izin."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Voucher memang tidak dipakai, tetapi pemberian itu tidak dilaporkan dan tidak ditangani melalui mekanisme resmi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Pengembalian informal tidak tercatat, sehingga penanganan voucher belum tuntas meskipun pemeriksa diganti."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Bedakan penolakan awal, penanganan pemberian yang sudah diterima, dan pengelolaan konflik kepentingan."
+            }
+          ],
+          "label": "Sedang"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 15",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam sembilan nilai antikorupsi KPK, perilaku pegawai yang paling mencerminkan disiplin adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Pegawai menyelesaikan pemeriksaan berkas tanpa bantuan rekan meskipun jumlah berkas meningkat.",
+            "B": "Pegawai menaati tahapan, daftar periksa, dan jadwal kerja meskipun tidak diawasi.",
+            "C": "Pegawai bekerja hingga malam agar seluruh berkas selesai lebih cepat dari target.",
+            "D": "Pegawai mengakui kesalahan input data dan memperbaikinya sebelum berkas diteruskan.",
+            "E": "Pegawai menolak permintaan pemohon untuk mendahulukan berkasnya di luar antrean."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Dalam sembilan nilai antikorupsi KPK, disiplin berarti taat pada waktu, aturan, dan prosedur kerja secara konsisten."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: setiap tahap pemeriksaan, daftar periksa, sesuai jadwal, tidak diawasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kelima catatan menggambarkan perilaku yang baik, tetapi masing-masing menjadi bukti nilai yang berbeda. Catatan B memperlihatkan ketaatan pada tahapan, daftar periksa, dan jadwal. Keterangan “meskipun tidak diawasi” menunjukkan bahwa ketaatan itu konsisten. Karena itu, B paling tepat dijadikan bukti nilai disiplin."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Bekerja tanpa bergantung pada rekan lebih tepat menjadi bukti nilai mandiri."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Bekerja hingga malam demi menyelesaikan target lebih tepat menjadi bukti nilai kerja keras."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Mengakui dan memperbaiki kesalahan sendiri lebih tepat menjadi bukti nilai tanggung jawab."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Menolak perlakuan istimewa memang sejalan dengan aturan antrean, tetapi lebih menonjolkan nilai adil dalam memperlakukan pemohon."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari catatan yang menyebut waktu, aturan, atau prosedur yang ditaati, bukan sekadar hasil kerja yang baik."
+            }
+          ],
+          "label": "Mudah"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 16",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Skor Indeks Persepsi Korupsi (CPI) Indonesia tahun 2025 turun dari 37 menjadi 34. Indeks tersebut mengukur persepsi korupsi sektor publik, bukan jumlah kasus yang terbukti. Dalam upaya memperbaiki tata kelola, sebuah instansi mempertimbangkan beberapa kebijakan berikut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1) Menerbitkan statistik tindak lanjut pengaduan tanpa membuka identitas pelapor."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2) Mewajibkan pengungkapan konflik kepentingan sebelum penilaian dan menilai risiko keterlibatan pegawai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3) Mengukur keberhasilan antikorupsi dari penurunan jumlah pengaduan yang diterima."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4) Menyimpan riwayat perubahan data beserta alasan dan pihak yang menyetujui koreksi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5) Mengizinkan pegawai yang telah mengungkapkan konflik tetap mengambil keputusan berdasarkan pernyataan objektivitas pribadi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebijakan yang memperkuat akuntabilitas dan pencegahan konflik kepentingan ditunjukkan oleh nomor ...."
+            }
+          ],
+          "opsi": {
+            "A": "1, 2, dan 3",
+            "B": "1, 2, dan 4",
+            "C": "1, 4, dan 5",
+            "D": "2, 3, dan 5",
+            "E": "3, 4, dan 5"
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Transparansi, pengelolaan konflik kepentingan, dan jejak audit dalam tata kelola antikorupsi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: transparansi pengaduan, konflik kepentingan, jejak audit."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penilaian per poin"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1) Tepat. Statistik tindak lanjut membantu masyarakat menilai penanganan pengaduan secara umum tanpa membuka identitas pelapor."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2) Tepat. Pengungkapan sebelum penilaian membuat konflik kepentingan diketahui dan ditangani sebelum keputusan diambil."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3) Gugur. Turunnya jumlah pengaduan dapat pula terjadi karena warga enggan atau sulit melapor, sehingga tidak menunjukkan perbaikan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4) Tepat. Riwayat perubahan beserta alasan dan penyetujunya membuat koreksi data dapat ditelusuri."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5) Gugur. Konflik yang sudah diungkapkan tetap harus ditangani sesuai risikonya, bukan diselesaikan dengan keyakinan pribadi pegawai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Eliminasi kombinasi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "A. Gugur. Nomor 3 keliru, dan nomor 4 tidak dimasukkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "B. Tepat. Nomor 1, 2, dan 4 memperkuat transparansi, pengendalian konflik kepentingan, dan keterlacakan data."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "C. Gugur. Nomor 5 keliru, dan nomor 2 tidak dimasukkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "D. Gugur. Nomor 3 dan 5 keliru."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "E. Gugur. Nomor 3 dan 5 keliru, sedangkan nomor 4 saja yang tepat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban yang tepat: B. 1, 2, dan 4."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Bedakan kebijakan yang memperbaiki pengawasan dari ukuran yang hanya menunjukkan jumlah laporan."
+            }
+          ],
+          "label": "Sedang"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 17",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia pengadaan peralatan kantor menerima tiga penawaran. Penyedia dengan harga terendah telah menyerahkan dokumen tepat waktu, tetapi satu istilah dalam spesifikasi teknis masih perlu diperjelas. Penyedia meminta klarifikasi dilakukan setelah penetapan pemenang. Pedoman pengadaan memperbolehkan klarifikasi sebelum penetapan selama tidak mengubah substansi penawaran. Tindakan panitia yang mencerminkan integritas adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Melaksanakan klarifikasi sesuai pedoman sebelum menetapkan hasil evaluasi akhir.",
+            "B": "Menetapkan penyedia termurah dengan syarat bukti teknis diserahkan sebelum kontrak.",
+            "C": "Mengutamakan penyedia dengan dokumen lengkap tanpa menggunakan masa klarifikasi.",
+            "D": "Memperpanjang masa pembuktian khusus bagi penyedia dengan harga paling rendah.",
+            "E": "Menunda seluruh pengadaan dan meminta penawaran baru dari ketiga penyedia."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Integritas dalam pengadaan: objektivitas, kesetaraan prosedur, dan akuntabilitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: dokumen sudah disampaikan, klarifikasi sebelum penetapan, substansi penawaran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "A menggunakan klarifikasi untuk memperjelas bukti yang sudah ada, bukan menambahkan bukti substantif baru atau mengubah penawaran. Harga rendah baru dapat dipertimbangkan setelah syarat wajib dinilai sesuai pedoman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Penetapan mendahului pembuktian syarat yang diwajibkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Langkah ini mengabaikan kesempatan klarifikasi yang tersedia menurut pedoman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Perpanjangan khusus tidak memberi kesempatan setara kepada peserta lain."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Pengulangan pengadaan belum diperlukan karena masih ada mekanisme klarifikasi."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa urutan dan kesetaraan prosedur sebelum mempertimbangkan efisiensi biaya."
+            }
+          ],
+          "label": "Sulit"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 18",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Di sebuah instansi, pengaduan warga dianggap selesai begitu petugas menutup tiket pada sistem. Sebagian besar tiket ditutup sebelum batas lima hari, tetapi warga masih berulang kali melaporkan masalah yang sama. Agar laporan kinerja tidak sekadar menunjukkan kepatuhan administratif, indikator yang sebaiknya digunakan adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Mengukur jumlah tiket yang ditutup dan menambah target penyelesaian setiap bulan.",
+            "B": "Mengukur penyelesaian berdasarkan bukti perbaikan serta memantau pengaduan berulang.",
+            "C": "Mengukur kecepatan respons awal dan menilai petugas dari jumlah tanggapan harian.",
+            "D": "Mengukur kepuasan warga terhadap kesopanan petugas saat pengaduan diterima.",
+            "E": "Mengukur jumlah pengaduan baru dan membandingkannya dengan periode sebelumnya."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Akuntabilitas menuntut pertanggungjawaban atas hasil nyata, bukan sekadar angka administratif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: tiket ditutup, masalah kembali dilaporkan, bukti perbaikan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "B menghubungkan status penyelesaian dengan hasil perbaikan yang dapat diperiksa. Pemantauan pengaduan berulang membantu menemukan masalah yang belum tuntas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Jumlah tiket tertutup masih dapat meningkat tanpa perbaikan nyata."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Kecepatan respons mengukur awal proses, bukan penyelesaian masalah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Kesopanan merupakan aspek layanan, tetapi tidak menunjukkan masalah telah ditangani."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Jumlah laporan baru dipengaruhi banyak faktor dan tidak membuktikan keberhasilan perbaikan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Bedakan indikator aktivitas petugas dari indikator hasil yang diterima masyarakat."
+            }
+          ],
+          "label": "Sulit"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 19",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam pendidikan antikorupsi KPK, terdapat nilai yang menekankan keteguhan mempertahankan kebenaran meskipun seseorang menghadapi tekanan dan risiko penolakan. Nilai yang dimaksud adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Jujur",
+            "B": "Peduli",
+            "C": "Berani",
+            "D": "Mandiri",
+            "E": "Adil"
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Sembilan nilai antikorupsi KPK."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: menyampaikan kebenaran, menghadapi tekanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "C merupakan nilai berani, yaitu keteguhan bertindak sesuai kebenaran meskipun menghadapi tekanan. Fokus pertanyaan adalah kesediaan menghadapi tekanan, bukan sekadar menyampaikan fakta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Alasan opsi salah:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Jujur menekankan kesesuaian ucapan dan tindakan dengan fakta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Peduli menekankan perhatian terhadap kebutuhan dan kepentingan orang lain."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Mandiri menekankan kemampuan bertindak tanpa ketergantungan yang tidak perlu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Adil menekankan perlakuan yang proporsional dan tidak memihak."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Fokus pada unsur tekanan atau risiko dalam mempertahankan kebenaran."
+            }
+          ],
+          "label": "Mudah"
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 20",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Saat memeriksa pengadaan barang, tim menemukan selisih antara jumlah barang dalam catatan dan jumlah yang diterima. Pemasok meminta agar catatan segera disesuaikan dengan faktur. Tim harus memastikan koreksi dapat dipertanggungjawabkan dan tidak disetujui sendiri oleh pemeriksa. Perhatikan tindakan berikut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1) Mencocokkan catatan penerimaan dengan hasil pemeriksaan fisik bersama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2) Mengoreksi catatan menurut faktur pemasok sebelum pemeriksaan fisik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3) Menyimpan catatan awal beserta bukti dan alasan koreksi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4) Meminta pejabat lain yang berwenang menyetujui koreksi hasil pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5) Menyerahkan persetujuan koreksi kepada pemeriksa agar proses lebih cepat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tindakan yang mencerminkan akuntabilitas dalam pengelolaan anggaran ditunjukkan oleh nomor ...."
+            }
+          ],
+          "opsi": {
+            "A": "1, 2, dan 3",
+            "B": "2, 3, dan 4",
+            "C": "1, 4, dan 5",
+            "D": "1, 3, dan 5",
+            "E": "1, 3, dan 4"
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "Konsep: Akuntabilitas melalui verifikasi, jejak audit, dan pemisahan fungsi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci: selisih barang, bukti penerimaan, koreksi yang dapat ditelusuri."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penilaian per poin"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1) Tepat. Pemeriksaan bersama memastikan selisih didukung bukti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2) Gugur. Faktur saja belum membuktikan barang benar-benar diterima."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3) Tepat. Catatan awal dan bukti koreksi menjaga jejak audit."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4) Tepat. Persetujuan terpisah menjaga independensi pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5) Gugur. Pemeriksa tidak boleh sekaligus menyetujui koreksinya sendiri menurut prosedur."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Eliminasi kombinasi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "A. Gugur. Memasukkan nomor 2 yang mendahului verifikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "B. Gugur. Memasukkan nomor 2 dan tidak mencakup nomor 1."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "C. Gugur. Memasukkan nomor 5 yang mengabaikan pemisahan fungsi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "D. Gugur. Memasukkan nomor 5 dan tidak mencakup nomor 4."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "E. Tepat. 1, 3, dan 4 seluruhnya sesuai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban yang tepat: E. 1, 3, dan 4."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa bukti, riwayat koreksi, dan independensi persetujuan."
+            }
+          ],
+          "label": "Sulit"
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

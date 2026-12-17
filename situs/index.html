@@ -305,6 +305,7 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
     if (app !== a.id) return;  // program lain sudah dipilih selama memuat
     D = data;
     tema = D.tema.some((t) => t.id === baca("situs.tema." + app)) ? baca("situs.tema." + app) : D.tema[0].id;
+    D.materi = D.materi.filter((m) => !m.sembunyi); // dokumennya belum final (katalog: "sembunyi")
     topik = susunTopik(D.materi);
     bagian = [...new Map(topik.map((t) => [kunciBagian(t.deck), { k: kunciBagian(t.deck), rumpun: t.deck.rumpun, nama: t.deck.kelompok }])).values()];
     bagian.sort((x, y) => bagian.findIndex((b) => b.rumpun === x.rumpun) - bagian.findIndex((b) => b.rumpun === y.rumpun));

@@ -725,9 +725,13 @@ class Pembangun:
             ringkasan, pesan = p.get("ringkasan", []), p.get("pesan")
             # pesan yang panjang dipindah ke slide penutup kedua supaya semua butir ringkasan tetap tampil
             muat = not (ringkasan and pesan) or D._KAIT.susun_penutup(ringkasan, pesan)
-            for r, ps in [(ringkasan, pesan)] if muat else [(ringkasan, None), ([], pesan)]:
+            bagi = -(-len(ringkasan) // 12) or 1  # lebih dari 12 butir: bagi rata ke beberapa slide
+            per, awal = -(-len(ringkasan) // bagi), 0
+            potong = [(ringkasan[i:i + per], None) for i in range(0, len(ringkasan), max(per, 1))]
+            for r, ps in [(ringkasan, pesan)] if muat else potong + ([([], pesan)] if pesan else []):
                 s = self.baru("Penutup", hias=False, bingkai=True)
-                self.cek_batas(D._KAIT.penutup(s, r, ps), "Penutup")
+                self.cek_batas(D._KAIT.penutup(s, r, ps, awal), "Penutup")
+                awal += len(r)
             return
         s = self.baru("Penutup")
         y = D.kerangka_isi(s, "Penutup", p.get("ikon_chip", "roket"), p.get("judul", "Yang Perlu Diingat"))

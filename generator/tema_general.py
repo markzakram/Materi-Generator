@@ -451,7 +451,7 @@ class TemaGeneral:
                     return kolom, baris, pp, hp
         return None
 
-    def penutup(self, slide, ringkasan, pesan):
+    def penutup(self, slide, ringkasan, pesan, awal=0):
         self.salin_slide("penutup", slide, lambda el: _navbar_template(el) or self._teks_contoh(el, "LOREM"))
         u = self.PENUTUP
         x, w, y, d, celah = u["x"], u["w"], u["y"], u["d"], u["celah"]
@@ -461,7 +461,7 @@ class TemaGeneral:
             n -= 1  # hanya bila butirnya sendiri lebih tinggi dari satu halaman
         kolom, baris, pp, hp = susunan or (1, [], None, 0)
         lw = (w - celah * (kolom - 1)) / kolom
-        i = 0
+        i = awal  # daftar yang dibagi ke beberapa slide: nomornya berlanjut
         for h, isi in baris:
             for j, p in enumerate(isi):
                 i += 1

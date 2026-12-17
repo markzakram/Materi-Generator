@@ -4,7 +4,6 @@
     "subtes": "Tes Wawasan Kebangsaan",
     "nama_file": "SKD - TWK Bahasa Indonesia - Ejaan dan Kebakuan",
     "sumber": "https://docs.google.com/document/d/1Y7sng32LNua2_uKGQ7gZrO7MFRzRn72aSmSMEttPme0/edit",
-    "lewati_kosong": true,
     "id_katalog": "twk-bi05"
   },
   "peta_subtes": {
@@ -40,7 +39,10 @@
     "aktif": 4
   },
   "pendahuluan": {
-    "paragraf": [],
+    "paragraf": [
+      "Ketepatan bahasa tulis diperlukan agar informasi dapat disampaikan secara jelas, konsisten, dan tidak menimbulkan salah pengertian. Dalam komunikasi resmi, penggunaan kata baku dan penerapan ejaan menjadi bagian penting dari keterampilan berbahasa Indonesia. Kesalahan yang tampak sederhana, seperti pemisahan imbuhan di- atau penempatan koma, dapat memengaruhi struktur dan bahkan makna kalimat. Modul ini mengembangkan pemahaman dari pengenalan bentuk kata hingga penerapan kaidah dalam teks, sehingga peserta dapat memahami alasan di balik penulisan yang tepat, bukan sekadar menghafal daftar bentuk yang benar dan salah.",
+      "**Capaian pembelajaran:** Peserta mampu menggunakan kata dan ejaan bahasa Indonesia sesuai konteks formal, mengenali jenis kesalahan, menjelaskan dasar perbaikannya, dan menyunting teks tanpa mengubah informasi yang dimaksud."
+    ],
     "pemantik": "",
     "ikon": "presenter"
   },
@@ -77,32 +79,6 @@
         "kko": "Memeriksa",
         "teks": "kesalahan secara terpadu."
       }
-    ],
-    "tambahan": [
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Membedakan kata baku dan variasi nonbaku."
-      },
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Menganalisis kata dasar dan kata turunan."
-      },
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Menerapkan tanda baca, huruf kapital, dan huruf miring."
-      },
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Membedakan kata depan dari imbuhan."
-      },
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Menulis partikel, gabungan kata, bentuk terikat, angka, bilangan, singkatan, serta akronim dengan tepat."
-      },
-      {
-        "alasan": "tujuan pembelajaran kosong",
-        "isi": "Memeriksa kesalahan secara terpadu."
-      }
     ]
   },
   "materi": [
@@ -116,7 +92,62 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Kata baku adalah bentuk kata yang diterima dalam ragam standar bahasa Indonesia."
+              "teks": "Kata baku adalah bentuk kata yang diterima dalam ragam standar bahasa Indonesia. Bentuk baku digunakan terutama dalam komunikasi resmi, pendidikan, karya ilmiah, dan administrasi. Kata tidak baku dapat muncul sebagai hasil kebiasaan pengucapan, pengaruh dialek, penyerapan yang belum sesuai, atau kekeliruan penulisan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebakuan tidak dapat ditentukan hanya dari frekuensi pemakaian. Kata yang sering muncul di media sosial belum tentu merupakan bentuk yang dianjurkan dalam dokumen resmi. Sebaliknya, bentuk baku tertentu mungkin terasa asing karena kurang biasa digunakan dalam percakapan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1 – Administrasi",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Pemohon harus mendapatkan ijin."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Pemohon harus mendapatkan izin."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk izin digunakan untuk menyatakan persetujuan atau perkenan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Kesehatan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Pasien membeli obat di apotik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Pasien membeli obat di apotek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk apotek digunakan untuk menyebut tempat pelayanan kefarmasian."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Pendidikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Peserta mengikuti praktek kerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Peserta mengikuti praktik kerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Praktik merupakan bentuk nomina yang digunakan dalam konteks pelaksanaan suatu kegiatan."
             }
           ]
         },
@@ -125,9 +156,46 @@
           "judul": "Pola kata serapan",
           "blok": [
             {
+              "jenis": "paragraf",
+              "teks": "Bentuk berakhiran -itas sering dijumpai dalam kosakata serapan yang menyatakan kualitas atau keadaan. Contohnya aktivitas, kreativitas, dan produktivitas. Bentuk efektif dan produktif tetap menggunakan f karena masing-masing merupakan kata yang berbeda dari efektivitas dan produktivitas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Efektif → efektivitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Produktif → produktivitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kreatif → kreativitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perubahan f menjadi v pada contoh ini merupakan karakteristik bentuk serapan tersebut. Tidak tepat membentuk setiap nomina dari kata yang berakhiran f dengan menambahkan -vitas secara otomatis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata serapan lain memiliki bentuk yang perlu dipelajari secara individual, misalnya analisis, diagnosis, dan hipotesis. Bentuk analisa tidak otomatis menghasilkan verba yang tepat; gunakan menganalisis untuk menyatakan kegiatan melakukan analisis."
+            },
+            {
               "jenis": "subjudul",
               "teks": "Penerapan",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim menganalisis data, dokter menyampaikan diagnosis, dan peneliti menguji hipotesis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketiga kata memiliki fungsi berbeda dalam kalimat. Penyeragaman akhir kata tanpa memperhatikan lema dapat menimbulkan bentuk yang keliru."
             },
             {
               "jenis": "paragraf",
@@ -190,7 +258,108 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Kata dasar merupakan bentuk yang menjadi landasan pembentukan kata."
+              "teks": "Kata dasar merupakan bentuk yang menjadi landasan pembentukan kata. Kata turunan dapat terbentuk melalui pengimbuhan, pengulangan, atau penggabungan. Imbuhan dapat mengubah makna, kelas kata, atau fungsi kata dalam kalimat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1 – Awalan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "baca → membaca; tulis → menulis; kerja → bekerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Awalan melekat sebelum kata dasar dan dapat membentuk verba."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Akhiran",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "baca → bacaan; tulis → tulisan; lapor → laporan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Akhiran -an membentuk nomina dalam contoh-contoh tersebut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Sisipan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "gigi → gerigi; tunjuk → telunjuk; getar → gemetar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sisipan berada di dalam bentuk dasar. Pembentukan dengan sisipan tidak seproduktif pengimbuhan awalan dalam bahasa Indonesia modern."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 4 – Gabungan awalan dan akhiran",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "bersih → kebersihan; adil → keadilan; ajar → pengajaran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Awalan dan akhiran mengapit bentuk dasar. Bentuk yang digunakan bergantung pada fungsi dan makna yang hendak dinyatakan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Bentuk awalan meN- dan peN-",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Huruf N pada notasi meN- dan peN- melambangkan unsur nasal yang bentuknya dapat berubah mengikuti bunyi awal kata dasar. Bentuk me-, mem-, men-, meny-, meng-, dan menge- merupakan variasi awalan pembentuk kata. Awalan peN- memiliki variasi sepadan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "baca → membaca → pembaca."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bunyi b tetap dipertahankan setelah mem- atau pem-."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "dengar → mendengar → pendengar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bunyi d tetap dipertahankan setelah men- atau pen-."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "gambar → menggambar → penggambar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bunyi g tetap dipertahankan setelah meng- atau peng-."
             }
           ]
         },
@@ -200,12 +369,91 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Dalam banyak pembentukan kata dengan meN- dan peN-, konsonan awal k, p, t, atau s pada kata dasar luluh jika diikuti vokal."
+              "teks": "Dalam banyak pembentukan kata dengan meN- dan peN-, konsonan awal k, p, t, atau s pada kata dasar luluh jika diikuti vokal. Pola ini sering disebut peluluhan KPTS. Perhatikan kata dasar, bukan sekadar huruf pertama bentuk yang sudah berimbuhan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Konsonan K",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kirim → mengirim → pengirim."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kunci → mengunci → pengunci."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kaji → mengaji atau mengkaji, sesuai makna dan bentuk yang digunakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kirim dan kunci menunjukkan pola peluluhan. Kaji memperlihatkan bahwa bentuk leksikal tertentu tidak dapat ditentukan semata-mata melalui satu rumus."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Konsonan P",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "pakai → memakai → pemakai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "pilih → memilih → pemilih."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "potong → memotong → pemotong."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "P luluh dan bentuk awalan menyesuaikan menjadi mem- atau pem-."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Konsonan T",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tulis → menulis → penulis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tanam → menanam → penanam."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tarik → menarik → penarik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "T luluh dengan awalan men- atau pen-."
             },
             {
               "jenis": "subjudul",
               "teks": "Konsonan S",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "sapu → menyapu → penyapu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "susun → menyusun → penyusun."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "saring → menyaring → penyaring."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "S luluh dengan awalan meny- atau peny-."
             },
             {
               "jenis": "paragraf",
@@ -227,11 +475,108 @@
         },
         {
           "tipe": "blok",
+          "judul": "Gugus konsonan dan bentuk khusus",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Jika kata dasar diawali gugus konsonan, konsonan awal sering dipertahankan. Hal ini terlihat pada kata serapan yang memiliki kelompok bunyi seperti kr, pr, tr, dan st. Akan tetapi, keberadaan gugus konsonan bukan dasar untuk memprediksi semua bentuk tanpa pemeriksaan lema."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kritik → mengkritik; produksi → memproduksi; transfer → mentransfer; stabil → menstabilkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Konsonan awal dipertahankan dalam bentuk tersebut. Bentuk mengritik dan memroduksi tidak digunakan sebagai perbaikan mekanis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata dasar bersuku satu lazim menerima bentuk menge- atau penge- dalam sejumlah konstruksi. Contohnya mengecat, mengebor, dan mengetik? Bentuk mengetik berasal dari ketik yang bersuku dua, sehingga bukan contoh kaidah suku tunggal. Bentuk mengepel berasal dari pel. Bedakan jumlah suku kata dasar sebelum menentukan pola."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh kata bersuku satu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "cat → mengecat; bor → mengebor; pel → mengepel."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk awalan membantu membentuk kata yang dapat dilafalkan secara wajar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk memper- berbeda dari sekadar meN- diikuti kata dasar yang diawali p. Contohnya memperbesar, memperjelas, dan mempertanyakan. Jangan menghapus p dalam bentuk memper- dengan menerapkan peluluhan KPTS secara langsung. Bentuk memperhatikan juga tidak boleh otomatis dianggap salah hanya karena memiliki p."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
           "judul": "Penulisan bentuk ulang dan imbuhan",
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda hubung menandai bentuk ulang."
+              "teks": "Imbuhan ditulis menyatu dengan kata yang diimbuhinya. Bentuk ulang menggunakan tanda hubung di antara bagian yang diulang. Jika gabungan kata diulang, biasanya unsur pertama yang mengalami pengulangan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "berjalan; kesehatan; diperbaiki."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "anak-anak; berulang-ulang; buku-buku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "surat-surat kabar; rumah-rumah sakit; meja-meja kerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tanda hubung menandai bentuk ulang. Penulisan gabungan kata yang mendapat imbuhan dibahas lebih rinci pada bagian “Gabungan Kata”."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Analisis kesalahan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim pengrusak fasilitas telah ditangani oleh petugas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perusak fasilitas telah ditangani oleh petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk perusak digunakan untuk menyebut pelaku yang merusak. Penghilangan tim hanya tepat jika informasi tentang kelompok tidak penting; apabila kelompok merupakan bagian maksud, gunakan “Tim perusak fasilitas telah ditangani oleh petugas.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Strategi: kenali kata dasar, identifikasi imbuhan, periksa bunyi awal dan gugus konsonan, lalu pastikan hasil pembentukan sesuai makna. Jangan menyamakan semua kata berawalan k, p, t, dan s.**"
             }
           ]
         }
@@ -243,11 +588,97 @@
       "slide": [
         {
           "tipe": "blok",
+          "judul": "Fungsi tanda baca",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Tanda baca membantu pembaca mengenali batas kalimat, hubungan bagian kalimat, pengutipan, perincian, dan informasi tambahan. Tanda baca bukan sekadar petunjuk jeda ketika berbicara. Pemakaiannya mengikuti struktur dan tujuan penulisan. Bagian berikut menguraikan lima belas tanda baca dengan contoh baru yang disusun untuk pembelajaran berdasarkan EYD V."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
           "judul": "Tanda titik (.)",
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda titik lazim mengakhiri kalimat berita."
+              "teks": "Tanda titik lazim mengakhiri kalimat berita. Tanda ini juga digunakan pada penomoran tertentu, pemisahan jam, menit, dan detik dalam penulisan waktu, serta pemisahan ribuan yang menyatakan jumlah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Akhir kalimat pernyataan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rapat dimulai pagi ini."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa seluruh berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Layanan daring dapat diakses kembali."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat berita diakhiri titik; kalimat tanya dan seru menggunakan tanda sesuai fungsinya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penomoran dan waktu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1. Persiapan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. Pelaksanaan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "pukul 08.15.30"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik mengikuti angka atau huruf dalam pola daftar tertentu. Pada penomoran bertingkat seperti 1.2.3, tidak diperlukan titik tambahan di belakang angka terakhir. Angka berkurung seperti (1) atau 1) juga tidak memerlukan titik tambahan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pemisah ribuan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2.500 peserta; 15.000 lembar; 1.250.000 rupiah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik memisahkan kelompok tiga angka dalam bilangan yang menyatakan jumlah. Nomor identifikasi, tahun, dan halaman tidak menggunakan pemisah ribuan: tahun 2027, halaman 1250, NIP sesuai format resmi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik tidak diletakkan pada akhir judul atau subjudul yang berdiri sendiri, akhir alamat penerima surat, serta tanggal surat. Titik juga tidak ditambahkan pada akhir judul tabel atau gambar."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kurang tepat: Laporan Kegiatan Tahunan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat sebagai judul: Laporan Kegiatan Tahunan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Judul yang berdiri sendiri tidak memerlukan titik akhir. Jika frasa judul merupakan bagian kalimat berita, titik tetap dapat diperlukan sebagai penutup kalimat."
             }
           ]
         },
@@ -266,43 +697,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Petugas membawa formulir, map, dan alat tulis.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Petugas membawa formulir, map, dan alat tulis."
-                }
-              ]
+              "teks": "Petugas membawa formulir, map, dan alat tulis."
             },
             {
               "jenis": "paragraf",
-              "teks": "Peserta harus datang tepat waktu, berpakaian rapi, dan membawa kartu ujian.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Peserta harus datang tepat waktu, berpakaian rapi, dan membawa kartu ujian."
-                }
-              ]
+              "teks": "Peserta harus datang tepat waktu, berpakaian rapi, dan membawa kartu ujian."
             },
             {
               "jenis": "paragraf",
-              "teks": "Nomor 4, 7, dan 9 telah diperiksa.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Nomor 4, 7, dan 9 telah diperiksa."
-                }
-              ]
+              "teks": "Nomor 4, 7, dan 9 telah diperiksa."
             },
             {
               "jenis": "paragraf",
-              "teks": "Tiga unsur atau lebih dipisahkan dengan koma, termasuk sebelum konjungsi terakhir pada contoh tersebut. Untuk dua unsur yang dihubungkan dan atau atau, umumnya tidak diperlukan koma: buku dan pensil.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Tiga unsur atau lebih dipisahkan dengan koma, termasuk sebelum konjungsi terakhir pada contoh tersebut. Untuk dua unsur yang dihubungkan dan atau atau, umumnya tidak diperlukan koma: buku dan pensil."
-                }
-              ]
+              "teks": "Tiga unsur atau lebih dipisahkan dengan koma, termasuk sebelum konjungsi terakhir pada contoh tersebut. Untuk dua unsur yang dihubungkan dan atau atau, umumnya tidak diperlukan koma: buku dan pensil."
             },
             {
               "jenis": "subjudul",
@@ -311,43 +718,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Pendaftaran telah ditutup, tetapi layanan informasi masih tersedia.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Pendaftaran telah ditutup, tetapi layanan informasi masih tersedia."
-                }
-              ]
+              "teks": "Pendaftaran telah ditutup, tetapi layanan informasi masih tersedia."
             },
             {
               "jenis": "paragraf",
-              "teks": "Ia tidak membawa salinan, melainkan dokumen asli.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Ia tidak membawa salinan, melainkan dokumen asli."
-                }
-              ]
+              "teks": "Ia tidak membawa salinan, melainkan dokumen asli."
             },
             {
               "jenis": "paragraf",
-              "teks": "Rina memeriksa berkas, sedangkan Sari mencatat hasilnya.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Rina memeriksa berkas, sedangkan Sari mencatat hasilnya."
-                }
-              ]
+              "teks": "Rina memeriksa berkas, sedangkan Sari mencatat hasilnya."
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma mendahului tetapi, melainkan, dan sedangkan dalam hubungan pertentangan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma mendahului tetapi, melainkan, dan sedangkan dalam hubungan pertentangan."
-                }
-              ]
+              "teks": "Koma mendahului tetapi, melainkan, dan sedangkan dalam hubungan pertentangan."
             },
             {
               "jenis": "subjudul",
@@ -356,43 +739,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Jika dokumen lengkap, petugas akan memproses permohonan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Jika dokumen lengkap, petugas akan memproses permohonan."
-                }
-              ]
+              "teks": "Jika dokumen lengkap, petugas akan memproses permohonan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Karena hujan deras, kegiatan ditunda.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Karena hujan deras, kegiatan ditunda."
-                }
-              ]
+              "teks": "Karena hujan deras, kegiatan ditunda."
             },
             {
               "jenis": "paragraf",
-              "teks": "Setelah rapat selesai, peserta mengisi daftar hadir.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Setelah rapat selesai, peserta mengisi daftar hadir."
-                }
-              ]
+              "teks": "Setelah rapat selesai, peserta mengisi daftar hadir."
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma memperjelas batas anak kalimat dan induk kalimat.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma memperjelas batas anak kalimat dan induk kalimat."
-                }
-              ]
+              "teks": "Koma memperjelas batas anak kalimat dan induk kalimat."
             },
             {
               "jenis": "subjudul",
@@ -401,43 +760,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Petugas akan memproses permohonan jika dokumen lengkap.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Petugas akan memproses permohonan jika dokumen lengkap."
-                }
-              ]
+              "teks": "Petugas akan memproses permohonan jika dokumen lengkap."
             },
             {
               "jenis": "paragraf",
-              "teks": "Kegiatan ditunda karena hujan deras.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Kegiatan ditunda karena hujan deras."
-                }
-              ]
+              "teks": "Kegiatan ditunda karena hujan deras."
             },
             {
               "jenis": "paragraf",
-              "teks": "Peserta mengisi daftar hadir setelah rapat selesai.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Peserta mengisi daftar hadir setelah rapat selesai."
-                }
-              ]
+              "teks": "Peserta mengisi daftar hadir setelah rapat selesai."
             },
             {
               "jenis": "paragraf",
-              "teks": "Pada susunan ini koma tidak diperlukan untuk memisahkan kedua klausa.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Pada susunan ini koma tidak diperlukan untuk memisahkan kedua klausa."
-                }
-              ]
+              "teks": "Pada susunan ini koma tidak diperlukan untuk memisahkan kedua klausa."
             },
             {
               "jenis": "subjudul",
@@ -446,43 +781,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Oleh karena itu, warga diminta mengikuti petunjuk.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Oleh karena itu, warga diminta mengikuti petunjuk."
-                }
-              ]
+              "teks": "Oleh karena itu, warga diminta mengikuti petunjuk."
             },
             {
               "jenis": "paragraf",
-              "teks": "Dengan demikian, pemeriksaan dapat dilanjutkan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dengan demikian, pemeriksaan dapat dilanjutkan."
-                }
-              ]
+              "teks": "Dengan demikian, pemeriksaan dapat dilanjutkan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Meskipun demikian, petugas tetap bersiaga.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Meskipun demikian, petugas tetap bersiaga."
-                }
-              ]
+              "teks": "Meskipun demikian, petugas tetap bersiaga."
             },
             {
               "jenis": "paragraf",
-              "teks": "Ungkapan penghubung yang berada pada awal kalimat diikuti koma. Bedakan dengan penghubung intrakalimat seperti karena dan sehingga.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Ungkapan penghubung yang berada pada awal kalimat diikuti koma. Bedakan dengan penghubung intrakalimat seperti karena dan sehingga."
-                }
-              ]
+              "teks": "Ungkapan penghubung yang berada pada awal kalimat diikuti koma. Bedakan dengan penghubung intrakalimat seperti karena dan sehingga."
             },
             {
               "jenis": "subjudul",
@@ -491,43 +802,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Ibu, silakan mengisi formulir ini.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Ibu, silakan mengisi formulir ini."
-                }
-              ]
+              "teks": "Ibu, silakan mengisi formulir ini."
             },
             {
               "jenis": "paragraf",
-              "teks": "Terima kasih, Pak, atas bantuan Anda.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Terima kasih, Pak, atas bantuan Anda."
-                }
-              ]
+              "teks": "Terima kasih, Pak, atas bantuan Anda."
             },
             {
               "jenis": "paragraf",
-              "teks": "Wah, ruang ini sangat bersih!",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Wah, ruang ini sangat bersih!"
-                }
-              ]
+              "teks": "Wah, ruang ini sangat bersih!"
             },
             {
               "jenis": "paragraf",
-              "teks": "Sapaan atau kata seru dipisahkan dari bagian lain dengan koma.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Sapaan atau kata seru dipisahkan dari bagian lain dengan koma."
-                }
-              ]
+              "teks": "Sapaan atau kata seru dipisahkan dari bagian lain dengan koma."
             },
             {
               "jenis": "subjudul",
@@ -536,43 +823,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Petugas berkata, “Silakan masuk.”",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Petugas berkata, “Silakan masuk.”"
-                }
-              ]
+              "teks": "Petugas berkata, “Silakan masuk.”"
             },
             {
               "jenis": "paragraf",
-              "teks": "“Berkas sudah lengkap,” kata Rina.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "“Berkas sudah lengkap,” kata Rina."
-                }
-              ]
+              "teks": "“Berkas sudah lengkap,” kata Rina."
             },
             {
               "jenis": "paragraf",
-              "teks": "“Besok,” ujar panitia, “pendaftaran akan dibuka kembali.”",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "“Besok,” ujar panitia, “pendaftaran akan dibuka kembali.”"
-                }
-              ]
+              "teks": "“Besok,” ujar panitia, “pendaftaran akan dibuka kembali.”"
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma menandai hubungan antara petikan langsung dan pengiringnya.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma menandai hubungan antara petikan langsung dan pengiringnya."
-                }
-              ]
+              "teks": "Koma menandai hubungan antara petikan langsung dan pengiringnya."
             },
             {
               "jenis": "subjudul",
@@ -581,43 +844,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "“Kapan rapat dimulai?” tanya peserta.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "“Kapan rapat dimulai?” tanya peserta."
-                }
-              ]
+              "teks": "“Kapan rapat dimulai?” tanya peserta."
             },
             {
               "jenis": "paragraf",
-              "teks": "“Tunggu di sini!” seru petugas.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "“Tunggu di sini!” seru petugas."
-                }
-              ]
+              "teks": "“Tunggu di sini!” seru petugas."
             },
             {
               "jenis": "paragraf",
-              "teks": "“Apakah berkas ini lengkap?” tanya pemohon.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "“Apakah berkas ini lengkap?” tanya pemohon."
-                }
-              ]
+              "teks": "“Apakah berkas ini lengkap?” tanya pemohon."
             },
             {
               "jenis": "paragraf",
-              "teks": "Jangan menambahkan koma setelah tanda tanya atau tanda seru pada petikan sebelum pengiring.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Jangan menambahkan koma setelah tanda tanya atau tanda seru pada petikan sebelum pengiring."
-                }
-              ]
+              "teks": "Jangan menambahkan koma setelah tanda tanya atau tanda seru pada petikan sebelum pengiring."
             },
             {
               "jenis": "subjudul",
@@ -626,43 +865,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Rina Pratama, Jalan Melati 8, Bandung.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Rina Pratama, Jalan Melati 8, Bandung."
-                }
-              ]
+              "teks": "Rina Pratama, Jalan Melati 8, Bandung."
             },
             {
               "jenis": "paragraf",
-              "teks": "Bandung, 10 Desember 2026",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Bandung, 10 Desember 2026"
-                }
-              ]
+              "teks": "Bandung, 10 Desember 2026"
             },
             {
               "jenis": "paragraf",
-              "teks": "Kecamatan Coblong, Kota Bandung, Jawa Barat.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Kecamatan Coblong, Kota Bandung, Jawa Barat."
-                }
-              ]
+              "teks": "Kecamatan Coblong, Kota Bandung, Jawa Barat."
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma memisahkan komponen alamat dan unsur wilayah atau tempat dan tanggal yang berurutan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma memisahkan komponen alamat dan unsur wilayah atau tempat dan tanggal yang berurutan."
-                }
-              ]
+              "teks": "Koma memisahkan komponen alamat dan unsur wilayah atau tempat dan tanggal yang berurutan."
             },
             {
               "jenis": "subjudul",
@@ -671,43 +886,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Dengan hormat,",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dengan hormat,"
-                }
-              ]
+              "teks": "Dengan hormat,"
             },
             {
               "jenis": "paragraf",
-              "teks": "Hormat kami,",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Hormat kami,"
-                }
-              ]
+              "teks": "Hormat kami,"
             },
             {
               "jenis": "paragraf",
-              "teks": "Kepala Bagian Administrasi,",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Kepala Bagian Administrasi,"
-                }
-              ]
+              "teks": "Kepala Bagian Administrasi,"
             },
             {
               "jenis": "paragraf",
-              "teks": "Dalam susunan surat, koma digunakan setelah salam pembuka, salam penutup, dan nama jabatan penanda tangan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dalam susunan surat, koma digunakan setelah salam pembuka, salam penutup, dan nama jabatan penanda tangan."
-                }
-              ]
+              "teks": "Dalam susunan surat, koma digunakan setelah salam pembuka, salam penutup, dan nama jabatan penanda tangan."
             },
             {
               "jenis": "subjudul",
@@ -716,43 +907,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Rina Pratama, S.Pd.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Rina Pratama, S.Pd."
-                }
-              ]
+              "teks": "Rina Pratama, S.Pd."
             },
             {
               "jenis": "paragraf",
-              "teks": "Dimas Putra, S.H., M.H.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dimas Putra, S.H., M.H."
-                }
-              ]
+              "teks": "Dimas Putra, S.H., M.H."
             },
             {
               "jenis": "paragraf",
-              "teks": "Nadia Lestari, S.E., M.M.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Nadia Lestari, S.E., M.M."
-                }
-              ]
+              "teks": "Nadia Lestari, S.E., M.M."
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma memisahkan nama dari gelar akademik yang mengikutinya serta memisahkan beberapa gelar.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma memisahkan nama dari gelar akademik yang mengikutinya serta memisahkan beberapa gelar."
-                }
-              ]
+              "teks": "Koma memisahkan nama dari gelar akademik yang mengikutinya serta memisahkan beberapa gelar."
             },
             {
               "jenis": "subjudul",
@@ -761,23 +928,11 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "2,5 liter; 0,75 kilogram; Rp12.500,50.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "2,5 liter; 0,75 kilogram; Rp12.500,50."
-                }
-              ]
+              "teks": "2,5 liter; 0,75 kilogram; Rp12.500,50."
             },
             {
               "jenis": "paragraf",
-              "teks": "Dalam konvensi penulisan Indonesia, koma menandai bagian desimal, sedangkan titik memisahkan ribuan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dalam konvensi penulisan Indonesia, koma menandai bagian desimal, sedangkan titik memisahkan ribuan."
-                }
-              ]
+              "teks": "Dalam konvensi penulisan Indonesia, koma menandai bagian desimal, sedangkan titik memisahkan ribuan."
             },
             {
               "jenis": "subjudul",
@@ -786,43 +941,19 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Rina, ketua panitia, membuka kegiatan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Rina, ketua panitia, membuka kegiatan."
-                }
-              ]
+              "teks": "Rina, ketua panitia, membuka kegiatan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Gedung itu, yang dibangun tahun lalu, telah digunakan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Gedung itu, yang dibangun tahun lalu, telah digunakan."
-                }
-              ]
+              "teks": "Gedung itu, yang dibangun tahun lalu, telah digunakan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Pak Dimas, pembimbing kelompok kami, menyampaikan arahan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Pak Dimas, pembimbing kelompok kami, menyampaikan arahan."
-                }
-              ]
+              "teks": "Pak Dimas, pembimbing kelompok kami, menyampaikan arahan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Informasi tambahan diapit koma. Jika informasi digunakan untuk membatasi identitas, koma tidak dipakai: peserta yang telah mendaftar boleh masuk.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Informasi tambahan diapit koma. Jika informasi digunakan untuk membatasi identitas, koma tidak dipakai: peserta yang telah mendaftar boleh masuk."
-                }
-              ]
+              "teks": "Informasi tambahan diapit koma. Jika informasi digunakan untuk membatasi identitas, koma tidak dipakai: peserta yang telah mendaftar boleh masuk."
             },
             {
               "jenis": "subjudul",
@@ -831,43 +962,36 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Dalam rapat itu, ketua panitia menyampaikan laporan.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Dalam rapat itu, ketua panitia menyampaikan laporan."
-                }
-              ]
+              "teks": "Dalam rapat itu, ketua panitia menyampaikan laporan."
             },
             {
               "jenis": "paragraf",
-              "teks": "Atas perhatian Saudara, kami mengucapkan terima kasih.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Atas perhatian Saudara, kami mengucapkan terima kasih."
-                }
-              ]
+              "teks": "Atas perhatian Saudara, kami mengucapkan terima kasih."
             },
             {
               "jenis": "paragraf",
-              "teks": "Menurut petugas, dokumen itu belum lengkap.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Menurut petugas, dokumen itu belum lengkap."
-                }
-              ]
+              "teks": "Menurut petugas, dokumen itu belum lengkap."
             },
             {
               "jenis": "paragraf",
-              "teks": "Koma dapat digunakan sesudah keterangan awal apabila membantu kejelasan. Tidak setiap keterangan awal wajib diikuti koma.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Koma dapat digunakan sesudah keterangan awal apabila membantu kejelasan. Tidak setiap keterangan awal wajib diikuti koma."
-                }
-              ]
+              "teks": "Koma dapat digunakan sesudah keterangan awal apabila membantu kejelasan. Tidak setiap keterangan awal wajib diikuti koma."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kesalahan yang perlu dihindari",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Seluruh peserta yang telah mendaftar, wajib hadir."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Seluruh peserta yang telah mendaftar wajib hadir."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Koma tidak boleh memisahkan subjek dan predikat tanpa alasan struktur yang sah. Klausa pewatas merupakan bagian dari subjek."
             }
           ]
         },
@@ -878,6 +1002,48 @@
             {
               "jenis": "paragraf",
               "teks": "Titik koma dapat memisahkan klausa setara yang berkaitan tanpa konjungsi. Tanda ini juga berguna dalam perincian yang unsur-unsurnya telah memuat koma, dan pada rincian berupa frasa verbal."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Klausa setara",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ruang pertama telah dibersihkan; ruang kedua masih digunakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pendaftaran berakhir hari ini; verifikasi dimulai besok."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rina menyiapkan laporan; Sari memeriksa data."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik koma menunjukkan pemisahan yang lebih kuat daripada koma, tetapi masih memperlihatkan hubungan erat dalam satu kalimat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perincian kompleks",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kegiatan berlangsung di Bandung, Jawa Barat; Semarang, Jawa Tengah; dan Denpasar, Bali."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen meliputi kartu identitas, asli dan salinan; surat keterangan, bertanggal terbaru; serta formulir pendaftaran, lengkap dengan tanda tangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tugas panitia adalah menyiapkan ruang; memeriksa perlengkapan; dan mengatur kedatangan peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik koma memperjelas batas kelompok informasi. Pada daftar sederhana yang tidak mengandung kerumitan, koma biasanya cukup."
             }
           ]
         },
@@ -888,6 +1054,65 @@
             {
               "jenis": "paragraf",
               "teks": "Titik dua memperkenalkan perincian atau penjelasan yang mengikuti pernyataan lengkap. Tanda ini juga digunakan sesudah label pemerian, nama pelaku dalam naskah drama, pemisah unsur tertentu dalam rujukan, serta rasio."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Sesudah pernyataan lengkap",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta membawa tiga perlengkapan: pensil, penghapus, dan kartu ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia menyiapkan dua ruangan: aula dan ruang rapat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kami membutuhkan satu dokumen tambahan: surat keterangan domisili."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bagian sebelum titik dua sudah menyampaikan pernyataan yang lengkap."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perincian yang merupakan bagian langsung dari kalimat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Peserta membawa: pensil, penghapus, dan kartu ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Peserta membawa pensil, penghapus, dan kartu ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Predikat membawa masih membutuhkan objek dalam konstruksi ini. Jangan memisahkannya dengan titik dua."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pemerian dan format khusus",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nama: Rina Pratama"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas: “Silakan menunggu.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbandingan air dan bahan adalah 2:1."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Titik dua digunakan sesuai fungsi khusus tersebut. Dalam rujukan kitab suci atau halaman, titik dua juga dapat memisahkan unsur penunjuk menurut konvensi yang digunakan."
             }
           ]
         },
@@ -897,12 +1122,24 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda hubung digunakan untuk bentuk ulang, pemenggalan kata pada pergantian baris, perangkaian unsur tertentu yang berbeda jenis, dan penulisan hubungan unsur yang berpotensi disalahpahami."
+              "teks": "Tanda hubung digunakan untuk bentuk ulang, pemenggalan kata pada pergantian baris, perangkaian unsur tertentu yang berbeda jenis, dan penulisan hubungan unsur yang berpotensi disalahpahami. Tanda ini berbeda dari tanda pisah."
             },
             {
               "jenis": "subjudul",
               "teks": "Bentuk ulang dan perangkaian",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "anak-anak; bolak-balik; berulang-ulang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "ke-3; 1990-an; se-Indonesia."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "KTP-nya; ber-KTP; anti-AS."
             },
             {
               "jenis": "paragraf",
@@ -915,11 +1152,15 @@
             },
             {
               "jenis": "paragraf",
+              "teks": "buku-sejarah baru; buku sejarah-baru."
+            },
+            {
+              "jenis": "paragraf",
               "teks": "Tanda hubung dapat membantu memperlihatkan unsur yang dikelompokkan, meskipun penulisan ulang frasa menjadi bentuk lebih jelas biasanya lebih baik."
             },
             {
               "jenis": "paragraf",
-              "teks": "Tanda hubung juga digunakan dalam penulisan tanggal dengan angka tertentu (10-12-2026), pengejaan huruf satu per satu (m-e-j-a), atau untuk menandai imbuhan dan bentuk terikat yang sedang dibahas (di-, -kan, antar-)."
+              "teks": "Tanda hubung juga digunakan dalam penulisan tanggal dengan angka tertentu (10-12-2026), pengejaan huruf satu per satu (m-e-j-a), atau untuk menandai imbuhan dan bentuk terikat yang sedang dibahas (di-, -kan, antar-). Bentuk terikat yang diikuti kata asing bercetak miring dirangkaikan dengan tanda hubung."
             }
           ]
         },
@@ -929,7 +1170,7 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda pisah dapat mengapit keterangan sisipan yang menegaskan atau menerangkan unsur lain."
+              "teks": "Tanda pisah dapat mengapit keterangan sisipan yang menegaskan atau menerangkan unsur lain. Tanda pisah juga menyatakan rentang dengan arti sampai dengan atau sampai ke."
             },
             {
               "jenis": "subjudul",
@@ -938,12 +1179,28 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Tanda pisah menonjolkan sisipan."
+              "teks": "Keputusan itu—setelah dibahas bersama—akhirnya disetujui."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga petugas—Rina, Dimas, dan Sari—bertugas di loket."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Program ini—menurut hasil evaluasi awal—masih perlu diperbaiki."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tanda pisah menonjolkan sisipan. Jika sisipan biasa dan tidak membutuhkan penekanan, koma atau kurung dapat lebih sesuai."
             },
             {
               "jenis": "subjudul",
               "teks": "Rentang",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2025—2027; halaman 15—20; Bandung—Jakarta."
             },
             {
               "jenis": "paragraf",
@@ -957,12 +1214,37 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda tanya mengakhiri kalimat pertanyaan langsung."
+              "teks": "Tanda tanya mengakhiri kalimat pertanyaan langsung. Tanda ini juga dapat digunakan dalam kurung untuk menandai informasi yang diragukan atau belum terbukti."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kapan pendaftaran dibuka?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Apakah dokumen asli harus dibawa?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Siapa yang bertugas hari ini?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pertanyaan tidak langsung tidak menggunakan tanda tanya: Petugas menanyakan kapan pendaftaran dibuka."
             },
             {
               "jenis": "subjudul",
               "teks": "Keraguan",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Catatan tersebut dibuat pada tahun 1920 (?)."
             },
             {
               "jenis": "paragraf",
@@ -976,7 +1258,28 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Tanda seru dapat mengakhiri ungkapan perintah, seruan, atau pernyataan yang menunjukkan emosi kuat."
+              "teks": "Tanda seru dapat mengakhiri ungkapan perintah, seruan, atau pernyataan yang menunjukkan emosi kuat. Penggunaan berulang tidak diperlukan dalam tulisan formal."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Hentikan kegiatan itu!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Awas, lantai licin!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Betapa indahnya taman ini!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak setiap instruksi membutuhkan tanda seru; perintah netral dalam petunjuk dapat diakhiri titik, bergantung pada bentuk dan tujuan."
             }
           ]
         },
@@ -987,6 +1290,27 @@
             {
               "jenis": "paragraf",
               "teks": "Elipsis menandai bagian yang tidak dicantumkan, ujaran yang belum selesai, atau jeda panjang. Apabila elipsis berada di akhir kalimat, tanda akhir yang sesuai tetap digunakan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam laporan itu disebutkan bahwa … kegiatan akan dilanjutkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Saya sebenarnya ingin …,” ujar peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Apakah kita akan …?”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Elipsis tidak menggantikan seluruh fungsi tanda akhir. Gunakan spasi sesuai posisinya; jangan menambahkan sejumlah titik secara sembarangan."
             }
           ]
         },
@@ -997,6 +1321,48 @@
             {
               "jenis": "paragraf",
               "teks": "Tanda petik mengapit petikan langsung, judul bagian karya seperti artikel atau puisi yang disebut dalam kalimat, dan istilah yang diberi makna khusus."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Petikan langsung",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas berkata, “Mohon menunggu.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Kami siap,” ujar peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Apakah dokumen lengkap?” tanya petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perhatikan penempatan tanda akhir dan koma pada pengiring petikan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Judul bagian karya dan makna khusus",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Siswa membahas artikel “Bahasa dan Pelayanan Publik”."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Guru membacakan puisi “Pagi di Desa”."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Istilah “pintu masuk” dalam sistem itu merujuk pada halaman awal."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Judul artikel atau puisi dalam kalimat dibedakan dari judul buku atau film yang umumnya dicetak miring."
             }
           ]
         },
@@ -1007,6 +1373,27 @@
             {
               "jenis": "paragraf",
               "teks": "Tanda petik tunggal digunakan untuk petikan di dalam petikan serta untuk mengapit makna, padanan, atau penjelasan kata dan ungkapan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Ia berkata, ‘Saya akan hadir besok,’ sebelum meninggalkan ruangan.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata lokakarya berarti ‘pertemuan untuk membahas dan memecahkan suatu masalah’."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Istilah preventif berarti ‘bersifat mencegah’."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petik tunggal tidak menggantikan tanda petik ganda untuk petikan langsung biasa."
             }
           ]
         },
@@ -1017,6 +1404,27 @@
             {
               "jenis": "paragraf",
               "teks": "Kurung mengapit penjelasan tambahan, singkatan, unsur yang boleh dimunculkan atau dihilangkan, serta huruf atau angka dalam perincian."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Badan Kepegawaian Negara (BKN) menyediakan informasi kepegawaian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kegiatan akan dilaksanakan di Bandung (lokasi dapat berubah)."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta wajib membawa (1) kartu identitas, (2) kartu ujian, dan (3) alat tulis."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi utama tetap dapat dipahami tanpa penjelasan tambahan dalam kurung. Gunakan kurung untuk memperkenalkan singkatan setelah nama lengkap."
             }
           ]
         },
@@ -1027,6 +1435,27 @@
             {
               "jenis": "paragraf",
               "teks": "Kurung siku digunakan untuk menandai tambahan atau koreksi penyunting pada kutipan dan mengapit keterangan di dalam bagian yang sudah berkurung."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Mereka [para peserta] diminta hadir lebih awal.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "“Pemerintah akan memper[b]aiki fasilitas itu.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kegiatan dilanjutkan (lihat catatan pelaksanaan [bagian kedua])."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tambahan dalam kutipan harus dapat dibedakan dari kata asli penulis. Jangan menggunakan kurung siku untuk menyembunyikan perubahan makna kutipan."
             }
           ]
         },
@@ -1037,6 +1466,27 @@
             {
               "jenis": "paragraf",
               "teks": "Garis miring digunakan pada nomor surat, nomor alamat, dan penulisan periode yang mencakup dua tahun. Tanda ini juga dapat menggantikan kata dan, atau, serta per dalam konteks tertentu, dan dapat menandai koreksi atau pengurangan unsur dalam naskah kutipan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nomor 12/ADM/XII/2026."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tahun ajaran 2026/2027."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kecepatan 60 km/jam; pilihan peserta/wali; Jalan Melati II/4."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan garis miring hanya jika hubungannya jelas. Dalam prosa formal, kata dan atau atau sering lebih mudah dipahami dibandingkan simbol."
             }
           ]
         },
@@ -1047,6 +1497,55 @@
             {
               "jenis": "paragraf",
               "teks": "Apostrof dapat menandai penghilangan sebagian unsur kata atau angka tahun dalam konteks tertentu. Penggunaan ini terbatas; dalam laporan formal, bentuk lengkap umumnya lebih tepat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "'kan untuk bentuk akan dalam penggalan ujaran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "'lah untuk bentuk telah dalam penggalan ujaran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Angkatan '98 sebagai bentuk pemendekan tahun 1998."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Apostrof bukan tanda petik tunggal. Jangan menambahkannya pada kata serapan yang telah memiliki ejaan baku, misalnya Jumat."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Analisis tanda baca dalam paragraf",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Paragraf yang perlu disunting",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika berkas telah lengkap petugas akan memeriksa kartu identitas, formulir dan surat keterangan. Namun pemohon harus menunggu apabila sistem mengalami gangguan. “Apakah prosesnya lama?”, tanya seorang warga."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hasil penyuntingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika berkas telah lengkap, petugas akan memeriksa kartu identitas, formulir, dan surat keterangan. Namun, pemohon harus menunggu apabila sistem mengalami gangguan. “Apakah prosesnya lama?” tanya seorang warga."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Koma ditambahkan setelah anak kalimat yang berada di awal, sebelum dan dalam perincian, serta setelah penghubung Namun. Koma setelah petikan yang berakhir dengan tanda tanya dihapus. Koma tidak ditambahkan sebelum apabila karena induk kalimat mendahuluinya."
             }
           ]
         }
@@ -1062,7 +1561,59 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Huruf kapital menandai awal kalimat dan unsur tertentu yang berstatus nama."
+              "teks": "Huruf kapital menandai awal kalimat dan unsur tertentu yang berstatus nama. Huruf kapital tidak digunakan untuk memberi tekanan secara sembarangan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa dokumen. Pemohon menunggu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rina Pratama, Ki Hajar Dewantara, dan Si Pitung."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas berkata, “Berkas Anda sudah lengkap.”"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Awal kalimat, nama orang atau julukan, dan awal kalimat dalam petikan langsung ditulis dengan kapital."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nama orang yang menjadi nama jenis atau satuan ditulis dengan huruf kecil pada unsur yang telah berfungsi sebagai nama jenis atau satuan: mesin diesel, 10 watt, 5 ampere. Sebaliknya, nama orang dalam penamaan teori atau hukum tetap kapital: hukum Newton, teori Darwin, rumus Pythagoras. Unsur bin, binti, boru, dan van umumnya tidak dikapitalisasi ketika bukan awal nama."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Agama, kitab suci, dan Tuhan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Islam, Kristen, Hindu, dan Buddha."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Al-Qur'an, Alkitab, dan Weda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tuhan Yang Maha Esa, Allah, dan rahmat-Nya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nama agama, kitab suci, Tuhan, serta kata ganti yang mengacu kepada Tuhan menggunakan kapital sesuai kaidah. Kata tuhan dalam pembahasan konsep umum dapat memerlukan perlakuan berbeda menurut konteks; bedakan nama atau sebutan khusus dari penggunaan generik."
             }
           ]
         },
@@ -1077,12 +1628,40 @@
             },
             {
               "jenis": "paragraf",
+              "teks": "Doktor Rina Pratama; Haji Ahmad; Profesor Dimas Putra."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Presiden Soekarno; Jenderal Sudirman; Gubernur Jawa Barat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rina Pratama, S.Pd."
+            },
+            {
+              "jenis": "paragraf",
               "teks": "Gelar dan jabatan yang melekat pada nama atau menggantikan nama tertentu menggunakan kapital. Jabatan generik tetap kecil: seorang gubernur, beberapa kepala dinas, dan para dokter."
             },
             {
               "jenis": "subjudul",
               "teks": "Sapaan langsung",
               "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Selamat pagi, Dokter."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Silakan masuk, Pak."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Apakah Ibu sudah menerima surat itu?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sapaan ditulis kapital. Pada “ibu saya sedang bekerja”, kata ibu menunjukkan hubungan kekerabatan biasa sehingga ditulis kecil. Kata Anda ditulis dengan kapital."
             },
             {
               "jenis": "paragraf",
@@ -1109,6 +1688,23 @@
           "judul": "Hari, bulan, tahun, hari besar, dan sejarah",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Senin, Desember, tahun Hijriah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Idulfitri, Natal, dan Tahun Baru Imlek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Proklamasi Kemerdekaan Indonesia; Sumpah Pemuda; Perang Diponegoro."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Nama waktu atau peristiwa tertentu ditulis kapital pada unsur nama. Dalam penggunaan umum, tulis hari libur, peristiwa kemerdekaan, dan perang antarkerajaan dengan huruf kecil apabila bukan nama peristiwa tertentu."
             },
@@ -1129,6 +1725,122 @@
             {
               "jenis": "paragraf",
               "teks": "Nama diri geografis ditulis kapital. Unsur geografis yang bersifat umum tidak dikapitalisasi. Nama wilayah yang menunjukkan asal produk tetap kapital, tetapi nama jenis yang telah terbentuk dari nama geografi dapat menggunakan huruf kecil."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Nama diri dan unsur umum",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gunung Merapi; Sungai Musi; Danau Toba."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "mendaki gunung; menyusuri sungai; berenang di danau."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kapital digunakan pada unsur nama geografis lengkap, bukan semua kata gunung, sungai, atau danau."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Asal daerah dan nama jenis",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "batik Pekalongan; kopi Gayo; satai Madura."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "jeruk bali; kacang bogor; gula jawa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Asal daerah menunjukkan tempat asal, sedangkan nama jenis dapat telah menjadi bagian nama umum. Periksa konteks dan lema jika meragukan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Nama lembaga, negara, organisasi, dan dokumen",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Republik Indonesia; Badan Kepegawaian Negara; Dewan Perwakilan Rakyat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kementerian Pendidikan Dasar dan Menengah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Unsur nama resmi menggunakan kapital kecuali kata tugas yang tidak menjadi awal nama. Dalam penggunaan generik, tulis kementerian, badan pemerintah, dan undang-undang dengan huruf kecil."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Judul karya",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bahasa Indonesia untuk Pelayanan Publik"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peran Warga dalam Menjaga Lingkungan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dari Desa ke Kota"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Huruf awal kata dalam judul menggunakan kapital, kecuali kata tugas yang bukan unsur pertama judul. Kata dari pada judul ketiga menggunakan kapital karena berada di awal."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Analisis penggunaan kapital",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada hari senin, kepala Dinas mengunjungi sungai citarum bersama warga jawa barat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada hari Senin, kepala dinas mengunjungi Sungai Citarum bersama warga Jawa Barat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Senin, Sungai Citarum, dan Jawa Barat merupakan nama. Kepala dinas dalam kalimat ini digunakan secara generik, bukan jabatan yang menggantikan nama tertentu."
             }
           ]
         }
@@ -1144,7 +1856,50 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Huruf miring digunakan untuk judul buku, film, album, acara televisi, siniar, lakon, dan nama media massa yang disebut dalam tulisan."
+              "teks": "Huruf miring digunakan untuk judul buku, film, album, acara televisi, siniar, lakon, dan nama media massa yang disebut dalam tulisan. Judul artikel, puisi, atau bab yang dikutip dalam kalimat menggunakan tanda petik sesuai ketentuan tanda baca."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ia membaca buku <i>Laskar Pelangi</i>."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Mereka menonton film <i>Petualangan Sherina</i>."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Artikel tersebut dimuat dalam surat kabar <i>Kompas</i>."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bagian yang dicetak miring merupakan judul karya atau nama media. Kata buku, film, dan surat kabar tidak ikut dimiringkan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Penegasan bagian kata",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Huruf terakhir kata abad ialah <i>d</i>."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Awalan <i>di-</i> pada diperiksa membentuk verba pasif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ungkapan <i>lepas tangan</i> memiliki makna kiasan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Cetak miring membedakan unsur bahasa yang sedang dibahas dari kalimat penjelasannya."
             }
           ]
         },
@@ -1153,8 +1908,47 @@
           "judul": "Bahasa asing dan daerah",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta mempelajari konsep <i>machine learning</i>."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia menggunakan sistem <i>check-in</i> pada loket."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nama ilmiah padi ialah <i>Oryza sativa</i>."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Kata atau ungkapan asing yang belum diserap dan nama ilmiah ditulis miring. Pada nama ilmiah binomial, huruf awal genus kapital, sedangkan epitet spesies kecil."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Nama diri asing, termasuk nama orang, lembaga, dan merek, tidak dimiringkan hanya karena berasal dari bahasa lain. Kata serapan baku, seperti komputer, internet, dan digital, tidak perlu dicetak miring dalam pemakaian biasa."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Perbandingan penerapan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Petugas menggunakan <i>komputer</i> untuk memeriksa dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Petugas menggunakan komputer untuk memeriksa dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Komputer merupakan kata serapan yang digunakan dalam bahasa Indonesia. Cetak miring diperlukan apabila kata tersebut sengaja dijadikan objek pembahasan, bukan karena asalnya dari bahasa asing."
             }
           ]
         }
@@ -1170,7 +1964,46 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Kata depan menyatakan hubungan, antara lain tempat, arah, dan asal."
+              "teks": "Kata depan menyatakan hubungan, antara lain tempat, arah, dan asal. Kata depan ditulis terpisah dari unsur yang mengikutinya. Imbuhan merupakan bagian pembentukan kata dan ditulis serangkai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tempat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "di kantor; di dalam lemari; di antara peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Di menyatakan lokasi. Kata setelah di bukan verba pasif."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Arah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "ke sekolah; ke luar ruangan; ke atas meja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ke menyatakan arah atau tujuan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Asal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "dari rumah; dari Bandung; dari awal kegiatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dari ditulis terpisah sebagai kata depan."
             }
           ]
         },
@@ -1179,8 +2012,34 @@
           "judul": "Imbuhan di-",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "diperiksa; dibaca; disimpan."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Di- membentuk verba pasif. Uji dengan pasangan aktif: diperiksa–memeriksa, dibaca–membaca, disimpan–menyimpan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak tepat: Berkas di periksa diloket."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Berkas diperiksa di loket."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Di- pada diperiksa merupakan imbuhan; di pada di loket merupakan kata depan."
             }
           ]
         },
@@ -1189,8 +2048,70 @@
           "judul": "Imbuhan ke- dan gabungannya",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kedua; ketiga; kesepuluh."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kebaikan; kesehatan; kebersihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "keluar; kehujanan; ketahuan."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Ke- dan gabungan ke-...-an melekat pada bentuk dasar apabila berfungsi sebagai unsur pembentuk kata. Keluar merupakan kata yang berbeda dari frasa ke luar."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta keluar dari ruangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta berjalan ke luar ruangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keluar menyatakan tindakan meninggalkan tempat, sedangkan ke luar menyatakan arah."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pengujian dalam paragraf",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas diambil dikantor, kemudian di serahkan kepetugas. Pemohon menunggu di luar ruangan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas diambil di kantor, kemudian diserahkan ke petugas. Pemohon menunggu di luar ruangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Diambil dan diserahkan merupakan verba pasif. Di kantor dan di luar ruangan merupakan keterangan tempat. Ke petugas menyatakan arah penyerahan; dalam komunikasi resmi, kepada petugas dapat menjadi pilihan diksi yang lebih jelas."
             }
           ]
         }
@@ -1206,7 +2127,28 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Ketiga partikel ditulis menyatu dengan kata yang mendahuluinya."
+              "teks": "Ketiga partikel ditulis menyatu dengan kata yang mendahuluinya. Partikel -lah dapat memberikan penegasan atau membentuk perintah; -kah menandai pertanyaan; -tah digunakan dalam ragam tertentu, terutama ungkapan retoris yang bernuansa sastra."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah petunjuk itu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sudahkah berkas diperiksa?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Apatah daya jika kesempatan itu telah berlalu?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk baca lah, sudah kah, dan apa tah tidak sesuai dengan pola perangkaian partikel tersebut."
             }
           ]
         },
@@ -1216,7 +2158,49 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Pun ditulis terpisah ketika menambahkan arti juga, bahkan, atau penegasan tertentu."
+              "teks": "Pun ditulis terpisah ketika menambahkan arti juga, bahkan, atau penegasan tertentu. Dalam sejumlah kata penghubung yang telah padu, pun ditulis serangkai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh terpisah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Siapa pun dapat membaca pengumuman itu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Satu pun dokumen tidak boleh hilang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas pun segera memeriksa berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pun merupakan partikel yang berdiri terpisah dari unsur sebelumnya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh serangkai",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun hujan turun, kegiatan tetap berjalan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Walaupun lelah, ia menyelesaikan laporan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Adapun jadwal kegiatan akan diumumkan besok."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk padu yang perlu dikenali antara lain adapun, andaipun, ataupun, bagaimanapun, biarpun, kalaupun, kendatipun, maupun, meskipun, sekalipun, sungguhpun, dan walaupun. Makna tetap menentukan penulisan: “Ia datang sekali pun” menyatakan satu kali saja, berbeda dari sekalipun sebagai penghubung konsesif."
             }
           ]
         },
@@ -1226,7 +2210,28 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Per yang bermakna demi, tiap, atau mulai ditulis terpisah."
+              "teks": "Per yang bermakna demi, tiap, atau mulai ditulis terpisah. Per- sebagai bagian bentuk kata atau pembentuk bilangan pecahan memiliki ketentuan berbeda."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta masuk satu per satu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Biaya layanan Rp5.000 per lembar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketentuan berlaku per 1 Januari 2027."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Per menyatakan urutan, satuan, dan waktu mulai berlaku. Dalam seperempat atau pertiga pada bentuk pecahan tertentu, penulisan mengikuti kaidah pembentukan bilangan."
             }
           ]
         }
@@ -1242,7 +2247,28 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Gabungan kata pada umumnya ditulis terpisah, termasuk istilah khusus."
+              "teks": "Gabungan kata pada umumnya ditulis terpisah, termasuk istilah khusus. Kedekatan makna tidak otomatis menjadikannya satu kata."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kerja sama; tanggung jawab; tanda tangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "rumah sakit; orang tua; meja kerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "surat edaran; sumber daya; daya beli."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk tersebut terdiri atas beberapa unsur yang ditulis terpisah. Jangan menggabungkannya hanya karena sering muncul sebagai satu konsep."
             }
           ]
         },
@@ -1252,7 +2278,24 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Jika gabungan kata mendapat hanya awalan atau hanya akhiran, unsur gabungan tetap ditulis terpisah."
+              "teks": "Jika gabungan kata mendapat hanya awalan atau hanya akhiran, unsur gabungan tetap ditulis terpisah. Imbuhan melekat pada unsur yang bersangkutan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "bekerja sama; bertanggung jawab; bertepuk tangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "garis bawahi; tanda tangani; lipat gandakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perhatikan bahwa satu imbuhan tidak menyebabkan seluruh gabungan otomatis menyatu."
             }
           ]
         },
@@ -1260,6 +2303,23 @@
           "tipe": "blok",
           "judul": "Gabungan kata dengan awalan dan akhiran",
           "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tanggung jawab → mempertanggungjawabkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tanda tangan → menandatangani."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "garis bawah → menggarisbawahi."
+            },
             {
               "jenis": "paragraf",
               "teks": "Jika awalan dan akhiran mengapit gabungan kata secara bersamaan, bentuk keseluruhan ditulis serangkai."
@@ -1271,8 +2331,52 @@
           "judul": "Gabungan yang telah padu",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "olahraga; kacamata; saputangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "matahari; sukacita; dukacita."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "beasiswa; antarkota? Antarkota merupakan bentuk terikat, bukan contoh gabungan kata padu biasa."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Penulisan bentuk padu bersifat leksikal. Bentuk olahraga, kacamata, dan saputangan tidak dapat dipisah dengan mengikuti kaidah umum gabungan kata. Bedakan dari rumah sakit dan kerja sama yang tetap terpisah."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Penjernihan hubungan makna",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gabungan kata yang dapat menimbulkan salah pengertian dapat diberi tanda hubung untuk memperjelas hubungan unsur. Penyunting juga dapat menyusun ulang frasa agar maknanya eksplisit."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "anak-istri pejabat: anak dan istri seorang pejabat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "anak istri-pejabat: anak dari istri seorang pejabat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Contoh memperlihatkan perbedaan pengelompokan. Dalam tulisan resmi, gunakan rumusan lengkap jika tanda hubung belum cukup memperjelas maksud."
             }
           ]
         }
@@ -1288,7 +2392,28 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Bentuk terikat tidak berdiri sendiri dalam fungsi pembentukan kata yang sedang dibahas."
+              "teks": "Bentuk terikat tidak berdiri sendiri dalam fungsi pembentukan kata yang sedang dibahas. Bentuk seperti antar-, pra-, pasca-, non-, dan sub- melekat pada unsur lain untuk menyatakan hubungan atau makna tertentu. Penulisan umumnya serangkai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh berdasarkan makna",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "antarkota; antarwilayah; antarlembaga."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "prasekolah; prasejarah; prapelaksanaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "pascapanen; pascasarjana; pascaujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Antar- menyatakan hubungan di antara beberapa unsur, pra- menunjukkan sebelum, dan pasca- menunjukkan sesudah."
             },
             {
               "jenis": "subjudul",
@@ -1297,7 +2422,27 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Bentuk terikat ditulis serangkai dengan unsur yang mengikutinya dalam contoh tersebut."
+              "teks": "nonaktif; nonformal; nonmiliter."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "multibahasa; multidisiplin; multiguna."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "subbagian; subjudul; subbidang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "antikorupsi; antikekerasan; antivirus."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "ekstrakurikuler; ekstrayudisial; ultramodern."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk terikat ditulis serangkai dengan unsur yang mengikutinya dalam contoh tersebut. Periksa lema untuk bentuk yang belum dikenal; jangan menganggap setiap kombinasi otomatis lazim atau baku."
             }
           ]
         },
@@ -1306,8 +2451,21 @@
           "judul": "Unsur berhuruf kapital dan bercetak miring",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
               "jenis": "paragraf",
-              "teks": "Tanda hubung digunakan ketika bentuk terikat bertemu unsur berhuruf awal kapital atau unsur yang dicetak miring."
+              "teks": "se-Indonesia; non-AS; anti-NATO."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Program itu bersifat non-<i>profit</i> dalam penggunaan istilah asing."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tanda hubung digunakan ketika bentuk terikat bertemu unsur berhuruf awal kapital atau unsur yang dicetak miring. Pada kata Indonesia yang ditulis sebagai nama diri, kapital tetap dipertahankan."
             }
           ]
         },
@@ -1318,6 +2476,23 @@
             {
               "jenis": "paragraf",
               "teks": "EYD V menetapkan penulisan maha terpisah dan menggunakan kapital apabila diikuti unsur yang mengacu pada nama atau sifat Tuhan. Dalam bentuk umum yang telah padu, penulisannya dapat serangkai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tuhan Yang Maha Esa; Yang Maha Kuasa; Yang Maha Pengasih."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "mahasiswa; mahaguru; mahakarya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bedakan pengkhususan nama atau sifat Tuhan dari bentuk umum yang telah padu. Jangan menyalin aturan dari pedoman lama tanpa memeriksa ketentuan yang berlaku."
             }
           ]
         }
@@ -1329,11 +2504,68 @@
       "slide": [
         {
           "tipe": "blok",
+          "judul": "Angka dan bilangan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Angka adalah lambang yang digunakan untuk menyatakan bilangan. Bilangan merupakan konsep jumlah, urutan, atau ukuran. Angka Arab seperti 0–9 dan angka Romawi seperti I, V, X, L, C, D, M digunakan sesuai kebutuhan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bab IV; abad XXI; nomor 12."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Angka Romawi lazim digunakan dalam penomoran tertentu, sedangkan angka Arab dapat menyatakan jumlah dan nomor."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
           "judul": "Bilangan dalam teks",
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Menurut EYD V, bilangan dalam teks yang dapat dinyatakan dengan satu kata ditulis dengan huruf, kecuali dalam perincian berurutan."
+              "teks": "Menurut EYD V, bilangan dalam teks yang dapat dinyatakan dengan satu kata ditulis dengan huruf, kecuali dalam perincian berurutan. Ketentuan ini tidak sama dengan rumusan lama yang mencakup satu atau dua kata."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga peserta menyerahkan berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia menyiapkan sepuluh kursi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebanyak 25 peserta mengikuti kegiatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga dan sepuluh masing-masing dinyatakan dengan satu kata. Bilangan dua puluh lima memerlukan lebih dari satu kata sehingga dapat dinyatakan dengan angka."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perincian",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia menyiapkan 3 meja, 8 kursi, dan 12 map."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam perincian berurutan, penggunaan angka membantu konsistensi dan keterbacaan."
             }
           ]
         },
@@ -1341,6 +2573,23 @@
           "tipe": "blok",
           "judul": "Ukuran, nilai uang, dan persentase",
           "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5 kg; 12 cm; 2,5 liter; 30 menit."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rp25.000,00; Rp1.250.000; 75%."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3,14; 0,5; 12,75."
+            },
             {
               "jenis": "paragraf",
               "teks": "Angka digunakan untuk ukuran dan nilai. Lambang satuan dipisahkan dari angka dengan spasi, kecuali simbol yang memiliki ketentuan khusus. Lambang Rp menempel pada angka dan persen ditulis langsung setelah angka. Koma menandai desimal."
@@ -1354,6 +2603,54 @@
             {
               "jenis": "paragraf",
               "teks": "Jika bilangan di awal kalimat dinyatakan dengan angka dan terdiri atas lebih dari satu kata ketika dituliskan dengan huruf, gunakan kata pengantar seperti sebanyak, sejumlah, atau sebesar, atau ubah susunan kalimat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kurang tepat: 125 peserta mengikuti ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Sebanyak 125 peserta mengikuti ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tepat: Ujian diikuti oleh 125 peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kedua alternatif mempertahankan jumlah yang sama tanpa mengawali kalimat dengan angka tersebut."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Bilangan besar, alamat, dan penomoran",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2,5 juta rupiah; 12 miliar rupiah; 3 triliun rupiah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jalan Melati 12; kamar 305; halaman 17."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bab 3; Pasal 12; Surah Al-Baqarah: 5."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bilangan besar dapat ditulis sebagian dengan huruf untuk memudahkan pembacaan. Nomor alamat, halaman, dan bagian karangan tetap menggunakan angka sesuai fungsi."
             }
           ]
         },
@@ -1362,8 +2659,60 @@
           "judul": "Bilangan tingkat dan akhiran -an",
           "blok": [
             {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "juara kedua; juara ke-2; juara II."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "abad kedua puluh satu; abad ke-21; abad XXI."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "tahun 1980-an; uang 5.000-an; usia 30-an."
+            },
+            {
               "jenis": "paragraf",
               "teks": "Awalan ke- yang diikuti angka dan akhiran -an yang mengikuti angka menggunakan tanda hubung. Bentuk ke 2 dan 1980an tidak tepat."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Bilangan dalam dokumen resmi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam akta, kuitansi, dan peraturan, angka dapat diikuti penulisan dengan huruf untuk memperjelas jumlah atau nilai. Bilangan pecahan yang ditulis dengan huruf menggunakan unsur per- yang dirangkaikan dengan penyebutnya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rp250.000,00 (dua ratus lima puluh ribu rupiah)."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3/4 (tiga perempat); 1/2 (setengah); 2/3 (dua pertiga)."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga puluh lima; seratus dua puluh; dua ribu lima."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penulisan bilangan utuh menggunakan pemisahan unsur kata yang tepat, sedangkan bentuk tertentu seperti seratus dan setengah telah padu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bilangan yang menjadi bagian nama geografi dapat ditulis serangkai, misalnya Simpanglima sebagai nama yang telah ditetapkan. Penulisan nama resmi tetap mengikuti nama yang sah digunakan."
             }
           ]
         }
@@ -1379,7 +2728,7 @@
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Singkatan merupakan bentuk pemendekan kata atau gabungan kata."
+              "teks": "Singkatan merupakan bentuk pemendekan kata atau gabungan kata. Akronim merupakan bentuk pemendekan yang dilafalkan sebagai kata. Akronim dapat terbentuk dari huruf awal, suku kata, atau kombinasi keduanya. Penulisan mengikuti jenis, fungsi, dan status nama diri."
             }
           ]
         },
@@ -1387,6 +2736,23 @@
           "tipe": "blok",
           "judul": "Nama, gelar, sapaan, dan pangkat",
           "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "A. R. Hakim; S. Hidayat; M. Rina."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "S.Pd.; S.H.; M.H."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dr.; Prof.; Sdr."
+            },
             {
               "jenis": "paragraf",
               "teks": "Singkatan unsur nama, gelar, sapaan, atau pangkat tertentu memakai titik sesuai pola. Jangan menyamakan Dr. yang menunjukkan gelar doktor dengan dr. yang digunakan untuk dokter."
@@ -1397,6 +2763,23 @@
           "tipe": "blok",
           "judul": "Singkatan lembaga dan dokumen",
           "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "BKN; DPR; KTP."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "NIK; SIM; NPWP."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "SMA; PT; CV."
+            },
             {
               "jenis": "paragraf",
               "teks": "Singkatan dari huruf awal nama atau istilah tertentu ditulis kapital tanpa titik. Jangan menulis B.K.N. atau K.T.P. dalam konteks singkatan tersebut."
@@ -1414,7 +2797,36 @@
             },
             {
               "jenis": "paragraf",
+              "teks": "dll.; dsb.; dst."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "a.n.; u.p.; s.d."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "yth.; hlm.; tgl."
+            },
+            {
+              "jenis": "paragraf",
               "teks": "Singkatan umum tiga huruf atau lebih lazim diikuti titik; singkatan tertentu yang terdiri atas dua huruf menggunakan titik pada masing-masing unsur. Bentuk pada alamat surat dapat memiliki kaidah khusus."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh lambang",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "kg; cm; km."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rp; Cu; O₂."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Lambang satuan, mata uang, dan unsur kimia tidak diakhiri titik hanya karena merupakan pemendekan atau simbol. Tanda titik tetap dapat muncul sebagai penutup kalimat."
             }
           ]
         },
@@ -1429,6 +2841,10 @@
             },
             {
               "jenis": "paragraf",
+              "teks": "BIN; LAN; LIPI."
+            },
+            {
+              "jenis": "paragraf",
               "teks": "Akronim nama diri yang terbentuk dari huruf awal seluruh unsur ditulis kapital."
             },
             {
@@ -1438,23 +2854,11 @@
             },
             {
               "jenis": "paragraf",
-              "teks": "Bappenas; Bulog; Kemenag.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Bappenas; Bulog; Kemenag."
-                }
-              ]
+              "teks": "Bappenas; Bulog; Kemenag."
             },
             {
               "jenis": "paragraf",
-              "teks": "Huruf pertama kapital karena bentuk tersebut merupakan nama diri.",
-              "tambahan": [
-                {
-                  "alasan": "isi di bawah judul bertanda",
-                  "isi": "Huruf pertama kapital karena bentuk tersebut merupakan nama diri."
-                }
-              ]
+              "teks": "Huruf pertama kapital karena bentuk tersebut merupakan nama diri."
             },
             {
               "jenis": "subjudul",
@@ -1463,7 +2867,39 @@
             },
             {
               "jenis": "paragraf",
+              "teks": "pemilu; tilang; puskesmas."
+            },
+            {
+              "jenis": "paragraf",
               "teks": "Akronim umum ditulis dengan huruf kecil, kecuali pada awal kalimat atau dalam konteks yang menuntut kapital."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Penyuntingan terpadu",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Teks awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada hari senin, B.K.N. mengumumkan jadual kegiatan. Para peserta diminta membawa K.T.P., formulir dan alat tulis. Sebanyak 2.500 orang akan mengikuti kegiatan di gedung utama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Teks hasil penyuntingan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada hari Senin, BKN mengumumkan jadwal kegiatan. Para peserta diminta membawa KTP, formulir, dan alat tulis. Sebanyak 2.500 orang akan mengikuti kegiatan di gedung utama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Senin menggunakan kapital sebagai nama hari; BKN dan KTP ditulis tanpa titik; jadwal menggantikan jadual; koma ditambahkan sebelum dan dalam perincian. Penulisan jumlah 2.500 dipertahankan."
             }
           ]
         }
@@ -1512,14 +2948,12 @@
       {
         "judul": "Angka dan Bilangan",
         "teks": ""
+      },
+      {
+        "judul": "Singkatan dan Akronim",
+        "teks": ""
       }
     ],
-    "pesan": "Kebakuan kata ditentukan oleh bentuk dan makna dalam ragam standar, bukan oleh popularitas pemakaian. Pembentukan kata harus memperhatikan kata dasar, imbuhan, peluluhan, dan pengecualian. Tanda baca mengikuti struktur kalimat; huruf kapital dan miring mengikuti fungsi unsur yang ditulis. Kata depan dipisah dari kata berikutnya, sedangkan imbuhan dirangkaikan. Partikel, gabungan kata, bentuk terikat, bilangan, dan bentuk pemendekan memiliki ketentuan tersendiri.",
-    "tambahan": [
-      {
-        "alasan": "pesan penutup kosong",
-        "isi": "Kebakuan kata ditentukan oleh bentuk dan makna dalam ragam standar, bukan oleh popularitas pemakaian. Pembentukan kata harus memperhatikan kata dasar, imbuhan, peluluhan, dan pengecualian. Tanda baca mengikuti struktur kalimat; huruf kapital dan miring mengikuti fungsi unsur yang ditulis. Kata depan dipisah dari kata berikutnya, sedangkan imbuhan dirangkaikan. Partikel, gabungan kata, bentuk terikat, bilangan, dan bentuk pemendekan memiliki ketentuan tersendiri."
-      }
-    ]
+    "pesan": "Kebakuan kata ditentukan oleh bentuk dan makna dalam ragam standar, bukan oleh popularitas pemakaian. Pembentukan kata harus memperhatikan kata dasar, imbuhan, peluluhan, dan pengecualian. Tanda baca mengikuti struktur kalimat; huruf kapital dan miring mengikuti fungsi unsur yang ditulis. Kata depan dipisah dari kata berikutnya, sedangkan imbuhan dirangkaikan. Partikel, gabungan kata, bentuk terikat, bilangan, dan bentuk pemendekan memiliki ketentuan tersendiri. **Urutan penyuntingan: pahami maksud → tandai kata yang meragukan → periksa pembentukan dan kebakuan → periksa huruf dan penulisan kata → periksa tanda baca dan angka → baca ulang untuk memastikan informasi tetap sama.**"
   }
 }

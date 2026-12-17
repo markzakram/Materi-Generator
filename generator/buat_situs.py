@@ -20,6 +20,7 @@ import os
 import re
 import shutil
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import buat_materi as BM  # noqa: E402
@@ -100,15 +101,26 @@ def _pdf_dan_sampul(daftar):
 
     pythoncom.CoInitialize()
     app = win32com.client.Dispatch("PowerPoint.Application")
+
+    def ekspor(pptx, pdf, png):
+        pres = app.Presentations.Open(os.path.abspath(pptx), True, False, False)
+        pres.SaveAs(os.path.abspath(pdf), 32)  # 32 = ppSaveAsPDF
+        pres.Slides(1).Export(os.path.abspath(png), "PNG", 960, 675)
+        pres.Close()
+
     try:
         for pptx, pdf, sampul in daftar:
-            pres = app.Presentations.Open(os.path.abspath(pptx), True, False, False)
-            try:
-                pres.SaveAs(os.path.abspath(pdf), 32)  # 32 = ppSaveAsPDF
-                png = sampul[:-4] + ".png"
-                pres.Slides(1).Export(os.path.abspath(png), "PNG", 960, 675)
-            finally:
-                pres.Close()
+            png = sampul[:-4] + ".png"
+            for sisa in (3, 2, 1, 0):  # PowerPoint kadang mati di tengah ekspor: sambungkan lagi lalu ulangi berkas ini
+                try:
+                    ekspor(pptx, pdf, png)
+                    break
+                except pythoncom.com_error as e:
+                    if not sisa:
+                        raise
+                    print(f"   PowerPoint terputus ({e.hresult}), diulang:", os.path.basename(pptx))
+                    time.sleep(15)
+                    app = win32com.client.Dispatch("PowerPoint.Application")
             _rampingkan_pdf(pdf)
             with Image.open(png) as im:
                 im.convert("RGB").save(sampul, "JPEG", quality=82, optimize=True, progressive=True)
@@ -208,6 +220,7 @@ def main(argv=None):
             naskah = json.load(f)
         if sebagian and m["id"] not in a.id:
             if m["id"] in lama and set(template) <= set(lama[m["id"]]["tema"]):
+                lama[m["id"]].pop("sembunyi", None)
                 lama[m["id"]]["tema"] = {t: lama[m["id"]]["tema"][t] for t in template}
                 data.append(dict(lama[m["id"]], bab=m["bab"], dokumen=m["url"], jenis=BM.jenis_deck(naskah),
                                  **susunan(m, katalog)))
@@ -252,6 +265,11 @@ def main(argv=None):
 
 
 def susunan(m, katalog):
+    """Letak deck di menu situs, dan tanda "sembunyi" (dokumennya belum final: deck disimpan tetapi tidak didaftar)."""
+    return dict(_letak(m, katalog), **({"sembunyi": True} if m.get("sembunyi") else {}))
+
+
+def _letak(m, katalog):
     """Letak deck di menu situs: rumpun (judul menu, mis. TWK) > kelompok (isi menu) > topik (subjudul daftar)."""
     nama = katalog.get("nama_subtes") or {}
     if m.get("subtes") in nama:  # UTBK: satu menu per subtes, topik dari kolom Materi di sheet
@@ -279,7 +297,7 @@ def simpan_aplikasi(situs, app, manifest):
             daftar = json.load(f)
     daftar = [x for x in daftar if x["id"] != app["id"]]
     daftar.append({"id": app["id"], "nama": app["nama"], "tanda": app.get("tanda") or app["id"].upper(),
-                   "judul": manifest["judul"], "jumlah": len(manifest["materi"]), "warna": warna,
+                   "judul": manifest["judul"], "jumlah": sum(not m.get("sembunyi") for m in manifest["materi"]), "warna": warna,
                    "urutan": app.get("urutan", 99)})
     daftar.sort(key=lambda x: (x["urutan"], x["id"]))
     with open(path, "w", encoding="utf-8") as f:
