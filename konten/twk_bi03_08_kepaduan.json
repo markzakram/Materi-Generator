@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "judul": "Kepaduan",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK Bahasa Indonesia - Kalimat - Kepaduan",
+    "sumber": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
+    "id_katalog": "twk-bi03-8"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 4
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Dalam kehidupan sehari-hari, seseorang menggunakan kalimat untuk menyampaikan informasi, menjelaskan suatu keadaan, mengemukakan pendapat, atau memberikan petunjuk. Akan tetapi, kalimat yang panjang, lengkap, dan menggunakan kata-kata baku belum tentu mampu menyampaikan pesan secara tepat. Kesalahan susunan unsur, pemilihan kata, atau hubungan makna dapat membuat pembaca memahami pesan secara berbeda dari maksud penulis. Oleh karena itu, pembelajaran kalimat efektif tidak hanya menuntut penguasaan tata bahasa, tetapi juga kemampuan menilai kejelasan, ketepatan, dan kelogisan informasi. Keterampilan tersebut mendukung persiapan TWK Bahasa Indonesia serta penggunaan bahasa dalam komunikasi resmi dan pelayanan publik."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "delapan prinsip keefektifan."
+      },
+      {
+        "level": "",
+        "kko": "Menemukan",
+        "teks": "kesalahan tunggal maupun majemuk."
+      },
+      {
+        "level": "",
+        "kko": "Mengevaluasi",
+        "teks": "alternatif perbaikan berdasarkan konteks."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Kepaduan",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kepaduan kalimat merupakan keterkaitan unsur secara gramatikal dan semantis sehingga pembaca dapat mengikuti pesan sebagai satu kesatuan. Kepaduan tidak berarti seluruh unsur harus berdampingan tanpa keterangan. Keterangan dapat ditempatkan di berbagai posisi selama hubungan utama tetap jelas."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ketepatan susunan unsur",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laporan itu saya akan periksa besok."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan dalam ragam formal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laporan itu akan saya periksa besok."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam konstruksi pasif dengan pelaku pronomina, penanda aspek atau modalitas akan ditempatkan sebelum rangkaian saya periksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas tersebut telah oleh petugas diperiksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas tersebut telah diperiksa oleh petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penempatan oleh petugas di antara telah dan diperiksa mengganggu susunan yang lazim dalam pernyataan netral."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menyampaikan kepada warga mengenai bahwa pelayanan ditunda."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menyampaikan kepada warga bahwa pelayanan ditunda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata mengenai tidak diperlukan sebelum klausa bahwa pelayanan ditunda."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Hubungan predikat dengan objek",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kurang tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim membahas mengenai hasil evaluasi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim membahas hasil evaluasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Membahas dapat langsung diikuti objek. Kata mengenai dapat digunakan dalam konstruksi berbeda, misalnya “Tim berdiskusi mengenai hasil evaluasi.”"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memberikan penjelasan tentang tata cara pengajuan berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tentang melengkapi nomina penjelasan, bukan memisahkan verba memberikan dari objeknya. Jangan menghapus semua kata depan setelah unsur yang berkaitan dengan tindakan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Pengertian",
+        "teks": ""
+      },
+      {
+        "judul": "Ketepatan susunan unsur",
+        "teks": ""
+      },
+      {
+        "judul": "Hubungan predikat dengan objek",
+        "teks": ""
+      }
+    ],
+    "pesan": "Unsur kalimat menunjukkan fungsi gramatikal, sedangkan pola kalimat menunjukkan susunan hubungan fungsi tersebut. Subjek dan predikat membentuk hubungan inti pada klausa biasa. Objek dapat diuji melalui perubahan pasif; pelengkap melengkapi predikat dengan hubungan yang berbeda; keterangan menambahkan informasi keadaan atau situasi. Kesepadanan menjaga kejelasan kerangka kalimat. Keparalelan menjaga kesejajaran unsur. Ketegasan menonjolkan fokus. Kehematan mengurangi pemborosan. Kecermatan mencegah penafsiran yang tidak dikehendaki. Kepaduan menjaga hubungan antarunsur. Kelogisan menjaga kewajaran hubungan makna. Kebakuan menjaga kesesuaian dengan ragam resmi. **Perbaikan yang baik menyelesaikan masalah kebahasaan tanpa menghilangkan, mengubah, atau menambahkan fakta yang tidak didukung oleh konteks.**"
+  }
+}

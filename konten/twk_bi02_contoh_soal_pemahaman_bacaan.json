@@ -1,0 +1,880 @@
+{
+  "meta": {
+    "judul": "Contoh Soal Pemahaman Bacaan",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK - Contoh Soal Pemahaman Bacaan",
+    "sumber": "https://docs.google.com/document/d/1NWpku25WaZGetiiHFc5JzvqGzvjEeALAQpzRz2XaqwU/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "twk-bi02"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 4
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Tips Pengerjaan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips Pengerjaan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Pahami tugas pertanyaannya.** Bedakan ide pokok, kalimat utama, simpulan, dan makna kata. Ide pokok adalah inti pembahasan, sedangkan kalimat utama merupakan kalimat yang menyatakan inti tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Perhatikan pola pengembangan paragraf.** Kalimat utama dapat terletak di awal, akhir, tengah, atau di awal dengan penegasan kembali di akhir. Jika gagasan tersebar, hubungkan seluruh rincian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jaga batas informasi bacaan.** Saat menarik simpulan, perhatikan cakupan, tingkat kepastian, serta arah hubungan sebab-akibat. Jangan menambah informasi yang tidak didukung teks."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Uji makna kata dalam konteks.** Gunakan petunjuk kalimat di sekitar kata dan pilih padanan yang mempertahankan maksud bacaan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Cara Cepat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Ide Pokok dan Kalimat Utama",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Temukan objek pembahasan.** Tentukan hal yang dibicarakan dan informasi inti tentang hal tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**2. Periksa fungsi setiap kalimat.** Bedakan gagasan utama, pengantar, rincian, dan penegasan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**3. Uji cakupan pilihan.** Pilih gagasan yang menaungi rincian tanpa terlalu luas atau sempit."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Simpulan dan Makna Kata",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Ringkas informasi penting.** Hubungkan rincian atau gagasan setiap paragraf menjadi satu pernyataan yang utuh."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**2. Pertahankan arah dan batas informasi.** Periksa penanda sebab-akibat, kata pembatas, dan tingkat kepastian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**3. Uji pilihan dengan bacaan.** Untuk makna kata, ganti kata dengan padanannya; untuk simpulan, pastikan setiap unsur didukung teks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 1",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pengembangan transportasi umum yang ramah lingkungan dapat mendukung perbaikan kualitas lingkungan perkotaan. Penggunaan bus listrik membantu mengurangi emisi gas buang dari kendaraan bermotor. Penyediaan jalur khusus angkutan umum juga dapat mendorong masyarakat mengurangi penggunaan kendaraan pribadi. Selain itu, pengoperasian kendaraan dengan tingkat kebisingan rendah dapat membantu menciptakan lingkungan perkotaan yang lebih nyaman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ide pokok paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Pengurangan emisi gas buang melalui penggunaan bus listrik.",
+            "B": "Penyediaan jalur khusus untuk mendukung mobilitas masyarakat perkotaan.",
+            "C": "Manfaat transportasi umum ramah lingkungan bagi kualitas lingkungan perkotaan.",
+            "D": "Pengembangan sistem transportasi perkotaan untuk memenuhi seluruh kebutuhan mobilitas masyarakat sekaligus mengatasi berbagai permasalahan pembangunan kota.",
+            "E": "Pengurangan penggunaan kendaraan pribadi melalui penyediaan angkutan umum."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Ide pokok tersurat, paragraf deduktif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Transportasi umum ramah lingkungan, kualitas lingkungan perkotaan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban C tepat. Kalimat pertama menyatakan manfaat transportasi umum ramah lingkungan bagi kualitas lingkungan perkotaan. Pengurangan emisi, penggunaan kendaraan pribadi, dan kebisingan merupakan rincian manfaat tersebut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Pengurangan emisi hanya salah satu manfaat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Penyediaan jalur khusus merupakan rincian, bukan inti pembahasan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Cakupannya terlalu luas karena memasukkan seluruh kebutuhan mobilitas dan permasalahan pembangunan kota."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Pengurangan kendaraan pribadi hanya salah satu gagasan pendukung."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari pernyataan umum yang menaungi seluruh rincian. Hindari pilihan yang hanya menyalin satu contoh."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 2",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebelum kegiatan pelayanan dimulai, Nabila memeriksa daftar permohonan yang telah diterima. Ia mencocokkan identitas pemohon dengan dokumen pendukung dan memastikan tidak terdapat data yang berbeda. Ketika menemukan berkas yang belum lengkap, ia segera menghubungi pemohon untuk meminta dokumen tambahan. Nabila juga memeriksa kembali hasil pencatatan sebelum menyerahkannya kepada petugas berikutnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ide pokok yang tersirat dalam paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Ketelitian Nabila dalam memeriksa berkas permohonan.",
+            "B": "Kewajiban pemohon dalam melengkapi dokumen pelayanan.",
+            "C": "Prosedur pencatatan identitas pemohon sebelum pelayanan.",
+            "D": "Upaya Nabila mempercepat penyerahan berkas permohonan.",
+            "E": "Kemampuan Nabila dalam mengelola seluruh tahapan pelayanan administrasi melalui koordinasi dengan pemohon dan berbagai petugas yang terlibat."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Ide pokok tersirat, gagasan utama tersebar"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Memeriksa, mencocokkan identitas, memastikan kesesuaian data"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Seluruh tindakan Nabila menunjukkan kecermatan dalam memastikan kelengkapan dan ketepatan berkas. Meskipun tidak dinyatakan dalam satu kalimat utama, ketelitian menjadi gagasan yang menaungi seluruh tindakan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Kewajiban pemohon hanya berkaitan dengan salah satu tindakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Pencatatan identitas tidak mewakili seluruh pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Tidak ada informasi mengenai kecepatan penyerahan berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Pengelolaan seluruh tahapan pelayanan melampaui cakupan bacaan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Jika tidak ada satu kalimat yang memuat inti, cari kesamaan makna seluruh tindakan."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 3",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Sejumlah nelayan mengalami kesulitan memperoleh informasi cuaca sebelum melaut. (2) Perubahan kondisi angin dan gelombang terkadang terjadi ketika mereka sedang mempersiapkan keberangkatan. (3) Penyediaan informasi cuaca yang mudah diakses diperlukan untuk mendukung keselamatan nelayan. (4) Informasi tersebut dapat disampaikan melalui pesan singkat dan papan pengumuman di pelabuhan. (5) Petugas pelabuhan juga dapat membantu nelayan memahami peringatan mengenai kondisi cuaca berbahaya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat utama paragraf tersebut terdapat pada kalimat nomor ..."
+            }
+          ],
+          "opsi": {
+            "A": "(1), yang menjelaskan kesulitan nelayan dalam memperoleh informasi cuaca.",
+            "B": "(2), yang menggambarkan perubahan kondisi angin dan gelombang.",
+            "C": "(4), yang menjelaskan sarana penyampaian informasi cuaca.",
+            "D": "(5), yang menjelaskan peran petugas pelabuhan dalam membantu nelayan memahami peringatan mengenai berbagai kondisi cuaca berbahaya.",
+            "E": "(3), yang menyatakan pentingnya penyediaan informasi cuaca."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kalimat utama, paragraf ineratif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Penyediaan informasi cuaca, keselamatan nelayan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban E tepat. Kalimat (3) menyatakan gagasan utama berupa pentingnya penyediaan informasi cuaca untuk keselamatan nelayan. Kalimat (1) dan (2) merupakan pengantar, sedangkan (4) dan (5) memperinci cara penyediaan dan pemanfaatan informasi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Kalimat (1) memperkenalkan masalah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Kalimat (2) menjelaskan kondisi cuaca sebagai latar belakang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Kalimat (4) memuat contoh sarana penyampaian informasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Kalimat (5) memuat rincian peran petugas pelabuhan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari kalimat yang menjadi pusat hubungan antara pengantar dan rincian, bukan sekadar kalimat pertama."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 4",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas mengelompokkan dokumen berdasarkan jenis dan tahun penerbitannya. Mereka menggunakan fitur pencarian untuk menemukan berkas melalui kata kunci. Setiap dokumen juga diberi kode identifikasi agar kekeliruan pencarian dapat dikurangi. Pengelolaan arsip digital dengan cara tersebut membantu instansi menyimpan dan menemukan kembali dokumen secara lebih teratur."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ide pokok paragraf tersebut adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Pengelompokan dokumen berdasarkan jenis dan tahun penerbitannya.",
+            "B": "Manfaat pengelolaan arsip digital bagi penyimpanan dan pencarian dokumen.",
+            "C": "Penggunaan fitur pencarian untuk menemukan berkas melalui kata kunci.",
+            "D": "Peningkatan mutu seluruh kegiatan administrasi dan pelayanan publik melalui penerapan teknologi informasi di lingkungan instansi.",
+            "E": "Pemberian kode identifikasi untuk mengurangi kekeliruan pencarian arsip."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Ide pokok tersurat, paragraf induktif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Pengelompokan dokumen, fitur pencarian, kode identifikasi, pengelolaan arsip digital"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Tiga kalimat pertama memerinci cara pengelolaan arsip, sedangkan kalimat terakhir menyatakan gagasan umum mengenai manfaat pengelolaan arsip digital dalam penyimpanan dan pencarian dokumen. Pola khusus ke umum menunjukkan paragraf induktif."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Pengelompokan berdasarkan jenis dan tahun hanya salah satu rincian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Fitur pencarian hanya menjelaskan salah satu cara menemukan berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Bacaan tidak membahas seluruh aspek administrasi atau mutu pelayanan publik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Kode identifikasi hanya salah satu sarana pengelolaan arsip."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa kalimat terakhir. Jika merangkum rincian sebelumnya, rumuskan gagasan umum yang dikandungnya."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 5",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Menjelang musim kemarau, warga di beberapa wilayah mulai mengalami kesulitan memperoleh air bersih. Peningkatan kemampuan masyarakat dalam mengelola cadangan air diperlukan untuk menghadapi kondisi tersebut. Warga dapat menampung air hujan ketika persediaan masih mencukupi. Penggunaan air untuk keperluan sehari-hari juga perlu disesuaikan dengan jumlah cadangan yang tersedia. Selain itu, pemeriksaan tempat penyimpanan air secara berkala dapat membantu mencegah kehilangan air akibat kebocoran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gagasan utama paragraf tersebut adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Kesulitan warga memperoleh air bersih menjelang musim kemarau.",
+            "B": "Penampungan air hujan untuk memenuhi kebutuhan sehari-hari.",
+            "C": "Pemeriksaan tempat penyimpanan air untuk mencegah kebocoran.",
+            "D": "Pentingnya peningkatan kemampuan masyarakat dalam mengelola cadangan air.",
+            "E": "Perlunya pembangunan fasilitas penyimpanan air bersih dan kebijakan pemerintah untuk menjamin ketersediaan air bagi seluruh masyarakat."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Gagasan utama, paragraf ineratif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Kesulitan air bersih, pengelolaan cadangan air, musim kemarau"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Kalimat pertama memperkenalkan kesulitan air bersih, sedangkan kalimat kedua menyatakan pentingnya peningkatan kemampuan masyarakat dalam mengelola cadangan air. Kalimat-kalimat berikutnya memerinci cara pengelolaan tersebut. Dengan demikian, gagasan utama berada di antara pengantar dan rincian."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Kesulitan memperoleh air merupakan latar masalah, bukan gagasan yang dikembangkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Penampungan air hujan hanya salah satu cara pengelolaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Pemeriksaan penyimpanan hanya satu tindakan untuk mencegah kebocoran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Bacaan tidak membahas pembangunan fasilitas atau kebijakan pemerintah."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Lewati kalimat pengantar, lalu cari pernyataan umum yang dijelaskan oleh kalimat-kalimat setelahnya."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 6",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keterbukaan informasi mengenai anggaran desa membantu masyarakat mengawasi penggunaan dana publik. Pemerintah desa dapat memublikasikan rencana kegiatan dan alokasi anggaran melalui papan informasi. Masyarakat juga dapat memperoleh penjelasan mengenai pelaksanaan kegiatan melalui forum musyawarah. Melalui penyediaan informasi tersebut, pengawasan masyarakat terhadap penggunaan dana desa dapat dilakukan secara lebih terbuka."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ide pokok paragraf tersebut adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Manfaat keterbukaan informasi anggaran bagi pengawasan masyarakat terhadap dana desa.",
+            "B": "Publikasi rencana kegiatan desa melalui papan informasi.",
+            "C": "Pemanfaatan forum musyawarah untuk menjelaskan pelaksanaan kegiatan.",
+            "D": "Perubahan prosedur penganggaran desa untuk menjamin seluruh penggunaan dana publik terbebas dari penyimpangan dalam pelaksanaan kegiatan.",
+            "E": "Penyediaan informasi tentang pelaksanaan kegiatan desa."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Ide pokok, paragraf campuran"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Keterbukaan informasi anggaran, pengawasan masyarakat, dana desa"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Kalimat pertama menyatakan bahwa keterbukaan informasi anggaran membantu masyarakat mengawasi dana publik. Kalimat kedua dan ketiga menjelaskan bentuk keterbukaan, sedangkan kalimat terakhir menegaskan kembali manfaatnya bagi pengawasan dana desa. Kedua kalimat umum membawa inti yang sama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Publikasi melalui papan informasi hanya salah satu bentuk keterbukaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Forum musyawarah merupakan salah satu sarana penyampaian informasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Bacaan tidak menyatakan adanya perubahan prosedur penganggaran atau jaminan penggunaan dana yang bebas penyimpangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Penyampaian informasi hanyalah sarana; inti pembahasan mencakup manfaatnya bagi pengawasan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Bandingkan kalimat pertama dan terakhir. Pilih ide yang merangkum inti keduanya, bukan rincian di tengah."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 7",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebuah program pendampingan belajar dilaksanakan di empat sekolah dasar selama tiga bulan. Dalam kegiatan tersebut, siswa memperoleh kesempatan untuk mendiskusikan materi pelajaran bersama pendamping di luar jam pembelajaran reguler. Hasil evaluasi awal menunjukkan bahwa sebagian siswa menjadi lebih aktif dalam mengajukan pertanyaan. Namun, penyelenggara belum melakukan pengukuran terhadap perubahan hasil belajar siswa. Evaluasi lanjutan direncanakan untuk mengetahui perkembangan akademik peserta program."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Simpulan yang paling tepat berdasarkan paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Pendampingan belajar telah meningkatkan hasil akademik siswa di empat sekolah.",
+            "B": "Keaktifan seluruh siswa meningkat setelah mengikuti program pendampingan belajar.",
+            "C": "Program pendampingan belajar belum memberikan manfaat bagi perkembangan siswa.",
+            "D": "Pelaksanaan pendampingan belajar selama tiga bulan membuktikan bahwa peningkatan keaktifan siswa secara langsung menghasilkan peningkatan prestasi akademik di seluruh sekolah peserta program.",
+            "E": "Pendampingan belajar menunjukkan perkembangan keaktifan sebagian siswa, tetapi dampak akademiknya belum diketahui."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Simpulan paragraf, batas bukti"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Sebagian siswa, evaluasi awal, hasil belajar belum diukur"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban E tepat. Evaluasi awal menunjukkan perkembangan keaktifan sebagian siswa, tetapi belum ada pengukuran hasil belajar. Simpulan harus mempertahankan kedua informasi tersebut tanpa menganggap peningkatan keaktifan sebagai bukti peningkatan prestasi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Hasil akademik belum diukur."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Kata seluruh memperluas cakupan temuan yang hanya mengenai sebagian siswa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Mengabaikan perkembangan awal dalam keaktifan siswa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Menambahkan hubungan sebab-akibat dan klaim peningkatan prestasi yang belum dibuktikan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Tandai kata sebagian, belum, dan evaluasi awal. Singkirkan opsi yang memperluas cakupan atau kepastian."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 8",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah teks berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemerintah kabupaten mengembangkan layanan informasi pertanian melalui aplikasi digital. Melalui aplikasi tersebut, petani dapat memperoleh informasi mengenai prakiraan cuaca, harga komoditas, dan jadwal penyaluran sarana produksi. Penyediaan informasi ini bertujuan membantu petani mempertimbangkan berbagai kondisi sebelum mengambil keputusan dalam kegiatan pertanian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun demikian, sebagian petani di wilayah perdesaan belum terbiasa menggunakan aplikasi digital. Keterbatasan jaringan internet di beberapa wilayah juga menyulitkan mereka memperoleh informasi secara mandiri. Kondisi tersebut membuat penyampaian informasi melalui aplikasi belum dapat menjangkau seluruh petani secara merata."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Untuk mengatasi kendala tersebut, penyuluh pertanian membantu petani mengakses aplikasi dan memahami informasi yang tersedia. Informasi penting juga disampaikan melalui pertemuan kelompok tani agar petani yang mengalami keterbatasan akses digital tetap dapat memperolehnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Simpulan yang paling tepat berdasarkan keseluruhan teks tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Aplikasi pertanian merupakan sarana utama untuk meningkatkan hasil produksi petani.",
+            "B": "Keterbatasan jaringan internet menghambat seluruh kegiatan pertanian di perdesaan.",
+            "C": "Layanan informasi pertanian digital perlu didukung pendampingan dan saluran informasi alternatif.",
+            "D": "Pengembangan aplikasi pertanian perlu menggantikan seluruh metode penyuluhan konvensional agar petani di berbagai wilayah mampu mengakses informasi dan mengambil keputusan secara mandiri.",
+            "E": "Penyuluh pertanian berperan membantu petani memahami informasi dalam aplikasi."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Simpulan beberapa paragraf, hubungan masalah dan solusi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Aplikasi pertanian, keterbatasan akses, pendampingan, saluran alternatif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban C tepat. Paragraf pertama membahas layanan digital, paragraf kedua menjelaskan hambatan pemanfaatannya, dan paragraf ketiga menyampaikan solusi melalui pendampingan serta pertemuan kelompok tani. Opsi C mengintegrasikan ketiganya tanpa menambahkan klaim keberhasilan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Tidak ada bukti peningkatan hasil produksi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Keterbatasan internet berkaitan dengan akses informasi, bukan seluruh kegiatan pertanian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Bertentangan dengan penggunaan pertemuan kelompok tani sebagai alternatif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Hanya mewakili sebagian gagasan pada paragraf ketiga."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Ringkas tiap paragraf, kemudian satukan gagasan program, kendala, dan solusi."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 9",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemerintah daerah mulai menerapkan kebijakan preventif untuk menghadapi potensi kebakaran di kawasan permukiman padat. Petugas melakukan pemeriksaan instalasi listrik, memberikan penyuluhan mengenai penggunaan peralatan rumah tangga yang aman, dan mengimbau masyarakat agar tidak menyimpan bahan mudah terbakar di tempat yang berisiko. Kegiatan tersebut dilaksanakan sebelum terjadi kebakaran agar kemungkinan munculnya bahaya dapat dikurangi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Makna kata preventif dalam paragraf tersebut adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Bersifat pemulihan terhadap kerugian akibat suatu peristiwa.",
+            "B": "Bersifat pencegahan terhadap kemungkinan terjadinya bahaya.",
+            "C": "Bersifat penindakan terhadap pelanggaran yang telah terjadi.",
+            "D": "Bersifat pengawasan menyeluruh terhadap seluruh kegiatan masyarakat untuk memastikan setiap tindakan yang dilakukan sesuai dengan ketentuan yang berlaku.",
+            "E": "Bersifat penanggulangan terhadap dampak peristiwa yang sedang berlangsung."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Makna kata sesuai konteks, preventif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Sebelum terjadi kebakaran, kemungkinan bahaya dikurangi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Pemeriksaan instalasi listrik dan penyuluhan dilakukan sebelum kebakaran untuk mengurangi kemungkinan bahaya. Konteks tersebut menunjukkan bahwa preventif berarti bersifat pencegahan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Pemulihan dilakukan setelah kerugian terjadi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Penindakan atas pelanggaran berkaitan dengan tindakan represif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Pengawasan dapat menjadi bagian dari pencegahan, tetapi bukan makna utama preventif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Penanggulangan dampak peristiwa berlangsung berbeda dari pencegahan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Perhatikan tujuan dan waktu tindakan, lalu uji apakah padanan kata mempertahankan maksud kalimat."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 10",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sampah yang menumpuk di saluran drainase menyumbat jalur aliran air di beberapa ruas jalan. Ketika hujan turun, air tidak dapat mengalir dengan lancar sehingga meluap ke permukaan jalan. Petugas kebersihan kemudian mengangkat sampah dari saluran tersebut agar hambatan aliran berkurang. Namun, kondisi dan kapasitas saluran juga perlu diperhatikan dalam penanganan genangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Simpulan yang paling tepat berdasarkan hubungan sebab-akibat dalam paragraf tersebut adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Luapan air ke permukaan jalan menyebabkan sampah menyumbat saluran drainase.",
+            "B": "Sampah yang menyumbat saluran merupakan satu-satunya penyebab genangan di jalan.",
+            "C": "Pembersihan sampah pada saluran drainase dapat mengurangi curah hujan.",
+            "D": "Pembersihan sampah pada saluran drainase membantu mengurangi hambatan aliran yang memicu luapan air.",
+            "E": "Pengangkatan sampah dari saluran drainase menjamin seluruh genangan di ruas jalan hilang tanpa perlu memperhatikan kondisi dan kapasitas saluran."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Simpulan berdasarkan hubungan sebab-akibat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Sampah menyumbat saluran, aliran terhambat, air meluap"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Bacaan menyatakan rantai sebab-akibat secara eksplisit: tumpukan sampah menyumbat saluran, hambatan aliran menyebabkan air meluap, dan pembersihan mengurangi hambatan tersebut. Simpulan D mempertahankan arah hubungan tanpa menjamin bahwa seluruh genangan akan hilang."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Membalik hubungan sebab-akibat antara luapan air dan penyumbatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Memperluas penyebab menjadi satu-satunya faktor tanpa dukungan teks."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Menyatakan akibat yang belum ditunjukkan, yaitu penurunan curah hujan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Menambahkan jaminan hilangnya seluruh genangan dan mengabaikan kapasitas saluran."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Susun rantai sebab → akibat. Pilih simpulan yang mempertahankan urutan dan batas hubungan itu."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 11",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam kegiatan literasi sekolah, siswa membaca teks secara bergiliran untuk mengenali isi bacaan. Mereka kemudian mendiskusikan gagasan penting bersama teman sekelompok. Siswa juga mencatat kata baru dan mencari maknanya berdasarkan konteks. Rangkaian kegiatan literasi tersebut membantu siswa memahami bacaan melalui berbagai bentuk latihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Simpulan yang paling tepat berdasarkan paragraf tersebut adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Membaca bergiliran membantu siswa mengenali isi bacaan.",
+            "B": "Kegiatan literasi dengan beragam latihan membantu siswa memahami bacaan.",
+            "C": "Pencatatan kata baru membantu siswa menemukan makna kosakata.",
+            "D": "Kegiatan literasi sekolah membuat seluruh siswa mencapai nilai akademik yang sama sehingga dapat menggantikan pembelajaran lainnya.",
+            "E": "Kegiatan literasi terutama meningkatkan keberanian siswa berbicara di depan kelas."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Simpulan paragraf induktif, pola khusus ke umum"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Membaca bergiliran, mendiskusikan bacaan, mencatat kata baru, keterampilan memahami teks"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Rincian kegiatan membaca, berdiskusi, dan mencatat kosakata mengarah pada kalimat akhir yang menyatakan bahwa kegiatan literasi dengan beberapa bentuk latihan membantu siswa memahami bacaan. Simpulan merangkum hasil pemahaman terhadap seluruh rincian, bukan hanya satu kegiatan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Hanya merangkum kegiatan membaca bergiliran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Hanya memuat kegiatan mencatat kosakata."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Bacaan tidak menyatakan bahwa semua siswa mencapai nilai akademik yang sama atau bahwa kegiatan menggantikan pembelajaran lain."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Membatasi manfaat kegiatan pada keberanian berbicara, padahal fokus bacaan adalah pemahaman teks."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Gabungkan rincian awal dan periksa pernyataan umum pada akhir paragraf. Pilih simpulan yang mencakup semua kegiatan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "meta": {
+    "judul": "Contoh Soal Kalimat",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK - Contoh Soal Kalimat",
+    "sumber": "https://docs.google.com/document/d/1upPUcH1tLhbx2KkWpPgaVHVyaZ9-bzPV9eFKE4zVt8s/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "twk-bi04"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 4
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Tips Pengerjaan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips Pengerjaan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Pahami tugas pertanyaan.** Bedakan soal yang meminta identifikasi unsur, pemilihan kalimat efektif, dan perbaikan kalimat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Periksa subjek dan predikat setiap klausa.** Pastikan penghubung tepat, bentuk perincian sejajar, serta pergantian pelaku jelas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jaga informasi awal.** Perbaikan tidak boleh mengubah pelaku, tindakan, fakta, waktu, atau tingkat kewajiban."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Periksa ketepatan makna.** Hindari pemborosan, ambiguitas, susunan keterangan yang tidak jelas, hubungan tidak logis, dan bentuk tidak baku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Cara Cepat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Identifikasi dan Pemilihan Kalimat Efektif",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Cari subjek dan predikat utama.** Periksa apakah konjungsi atau kata depan mengaburkan struktur."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "2. Uji keparalelan, kehematan, kecermatan, kepaduan, kelogisan, dan kebakuan pilihan.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "3. Pilih kalimat yang memenuhi seluruh prinsip yang relevan, bukan hanya satu prinsip.",
+              "tingkat": 2
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Perbaikan Kalimat",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "1. Tandai informasi yang wajib dipertahankan, seperti pelaku, tindakan, objek, dan waktu.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "2. Tentukan kesalahan utama, lalu pilih perbaikan yang langsung mengatasinya.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**3. Bandingkan kembali dengan konteks agar tidak ada fakta yang hilang, berubah, atau ditambahkan.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 1",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Panitia pelatihan telah menentukan pembagian tugas untuk setiap anggota. (2) Petugas yang berjaga di meja registrasi memeriksa kartu identitas peserta sebelum kegiatan dimulai. (3) Peserta yang telah terdaftar kemudian diarahkan menuju ruang pelatihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek utama kalimat (2) adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Petugas yang berjaga di meja registrasi.",
+            "B": "Petugas yang berjaga.",
+            "C": "Meja registrasi.",
+            "D": "Kartu identitas peserta.",
+            "E": "Petugas yang berjaga di meja registrasi dan memeriksa seluruh kartu identitas peserta."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Subjek, predikat, frasa dengan pewatas"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Petugas yang berjaga di meja registrasi, memeriksa"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Predikat utama kalimat (2) adalah memeriksa. Subjeknya berupa frasa lengkap petugas yang berjaga di meja registrasi; klausa pewatas yang berjaga di meja registrasi menerangkan petugas. Kartu identitas peserta berfungsi sebagai objek."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Tidak mencakup seluruh pewatas yang menjadi bagian subjek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Meja registrasi merupakan bagian dari pewatas subjek, bukan subjek utama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Kartu identitas peserta merupakan objek pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Memasukkan tindakan memeriksa beserta objeknya ke dalam subjek."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari predikat utama terlebih dahulu, lalu tentukan frasa lengkap yang menjadi pelakunya."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 2",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah konteks berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim penyunting kelurahan memeriksa sejumlah kalimat dalam naskah informasi layanan. Setiap kalimat harus memiliki struktur yang jelas dan menggunakan kata penghubung secara tepat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat yang tidak efektif adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Rapat koordinasi ditunda karena ketua berhalangan hadir.",
+            "B": "Warga yang hendak mengajukan perubahan data harus membawa dokumen pendukung.",
+            "C": "Peserta yang terlambat wajib melapor kepada panitia.",
+            "D": "Hasil verifikasi dokumen akan diumumkan melalui laman resmi kelurahan.",
+            "E": "Gedung di mana petugas bekerja sedang direnovasi."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kesepadanan, kata penghubung relatif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Di mana, gedung, struktur klausa"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban E tepat karena kalimat tersebut tidak efektif dalam ragam formal. Di mana tidak tepat dipakai sebagai penghubung relatif yang menerangkan nomina gedung. Perbaikannya: Gedung tempat petugas bekerja sedang direnovasi. Subjek berupa gedung tempat petugas bekerja dan predikat sedang direnovasi tetap jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Konjungsi karena menghubungkan sebab dengan induk kalimat yang lengkap."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Warga yang hendak mengajukan perubahan data merupakan subjek yang jelas; harus membawa adalah predikat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Kata yang tepat menerangkan peserta, sedangkan wajib melapor menjadi predikat utama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Struktur pasif dan keterangan tempat pengumuman tepat."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa subjek dan predikat setiap pilihan. Jika di mana menerangkan nomina, uji penggantian dengan tempat atau yang sesuai makna."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 3",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Pengelola museum membentuk tim untuk memperbaiki pelayanan pengunjung. (2) Tim tersebut bertugas menyusun jadwal kunjungan, memperbarui informasi koleksi, dan penyediaan panduan bagi pengunjung. (3) Seluruh kegiatan dilakukan secara bertahap selama masa pembenahan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (2) yang memenuhi prinsip keparalelan adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Tim tersebut bertugas penyusunan jadwal kunjungan, memperbarui informasi koleksi, dan menyediakan panduan bagi pengunjung.",
+            "B": "Tim tersebut bertugas menyusun jadwal kunjungan, pembaruan informasi koleksi, dan menyediakan panduan bagi pengunjung.",
+            "C": "Tim tersebut bertugas menyusun jadwal kunjungan, memperbarui informasi koleksi, dan panduan bagi pengunjung disediakan.",
+            "D": "Tim tersebut bertugas menyusun jadwal kunjungan, memperbarui informasi koleksi, dan menyediakan panduan bagi pengunjung.",
+            "E": "Tim tersebut bertugas untuk menyusun jadwal kunjungan, memperbarui informasi koleksi, dan penyediaan panduan bagi pengunjung yang datang selama masa pembenahan pelayanan museum."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Keparalelan, kesejajaran bentuk verba"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Menyusun, memperbarui, menyediakan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Ketiga kegiatan tim berbentuk verba aktif berimbuhan meN- sehingga struktur perinciannya sejajar dan informasi awal tetap utuh."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Penyusunan berbentuk nomina, berbeda dengan dua verba berikutnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Pembaruan berbentuk nomina, berbeda dengan menyusun dan menyediakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Panduan bagi pengunjung disediakan menggunakan struktur pasif di tengah perincian aktif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Penyediaan berbentuk nomina dan terdapat tambahan rincian yang tidak diperlukan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Tandai setiap unsur yang diperinci, kemudian samakan bentuk gramatikalnya tanpa mengubah kegiatan."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 4",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah konteks berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia pelatihan sedang menyunting beberapa kalimat untuk naskah pengumuman resmi. Penyunting harus memperhatikan kesepadanan, kehematan, keparalelan, dan kelogisan kalimat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat yang efektif adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Bagi calon peserta diwajibkan memeriksa jadwal pendaftaran.",
+            "B": "Panitia mengumumkan bahwa pendaftaran dibuka pada hari Senin.",
+            "C": "Calon peserta diminta kembali lagi ke loket pendaftaran.",
+            "D": "Tim teknis bertugas memperbaiki sistem dan pengujian aplikasi.",
+            "E": "Jumlah pendaftar terus bertambah sehingga jumlah nama dalam daftar pendaftaran semakin sedikit meskipun tidak ada nama yang dihapus dari daftar tersebut."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kalimat efektif, kesepadanan, kehematan, keparalelan, kelogisan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Subjek jelas, unsur sejajar, tanpa pemborosan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Subjek panitia dan predikat mengumumkan jelas. Konjungsi bahwa mengantar isi pengumuman, tidak ada pengulangan mubazir, dan keterangan waktu terletak dengan jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Kata bagi mengaburkan subjek calon peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Kata kembali dan lagi menyatakan makna pengulangan yang sama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Memperbaiki berbentuk verba, sedangkan pengujian berbentuk nomina sehingga perincian tidak sejajar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Penambahan nama pendaftar tanpa penghapusan nama tidak dapat menyebabkan jumlah nama dalam daftar berkurang. Hubungan sebab-akibat tidak logis."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Eliminasi kalimat yang tidak memiliki subjek jelas, berlebihan, tidak sejajar, atau tidak logis. Uji semua prinsip sebelum memilih."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 5",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Pengelola perpustakaan menyusun ketentuan baru mengenai peminjaman ruang diskusi. (2) Semua para anggota perpustakaan harus wajib menunjukkan kartu anggota asli sebelum menggunakan ruang diskusi. (3) Petugas akan mencatat penggunaan ruang berdasarkan identitas anggota."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (2) yang paling hemat dan tetap mempertahankan seluruh informasi penting adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Setiap anggota perpustakaan wajib menunjukkan kartu anggota asli sebelum menggunakan ruang diskusi.",
+            "B": "Anggota perpustakaan wajib menunjukkan kartu anggota sebelum menggunakan ruang diskusi.",
+            "C": "Semua anggota perpustakaan dapat menunjukkan kartu anggota asli sebelum menggunakan ruang diskusi.",
+            "D": "Para anggota perpustakaan harus menunjukkan kartu anggota asli ketika selesai menggunakan ruang diskusi.",
+            "E": "Seluruh anggota perpustakaan harus wajib memperlihatkan kartu anggota asli kepada petugas yang bertugas mencatat penggunaan ruang sebelum menggunakan ruang diskusi."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kehematan, jamak ganda, penanda kewajiban"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Semua para, harus wajib, kartu asli, sebelum"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban A tepat. Setiap anggota cukup menyatakan cakupan seluruh anggota, dan wajib cukup menyatakan kewajiban. Informasi kartu asli serta waktu sebelum penggunaan ruang tetap dipertahankan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Menghilangkan informasi bahwa kartu anggota harus asli."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Dapat mengubah kewajiban menjadi kemungkinan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Mengubah waktu dari sebelum menjadi sesudah penggunaan ruang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Harus wajib tetap boros dan menambahkan rincian petugas."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Coret penanda makna yang berulang. Pastikan cakupan, kewajiban, syarat, dan waktu tetap sama."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 6",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Dimas bertugas memeriksa data peserta, sedangkan Raka bertugas menerima laporan hasil pemeriksaan. (2) Pada hari terakhir kegiatan, Dimas menyerahkan laporan kepada Raka setelah ia memeriksa data peserta. (3) Laporan tersebut kemudian disimpan oleh Raka sebagai arsip kegiatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (2) yang paling cermat sesuai pembagian tugas dalam paragraf adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Dimas menyerahkan laporan kepada Raka setelah Raka memeriksa data peserta.",
+            "B": "Setelah menerima laporan, Raka memeriksa data peserta bersama Dimas.",
+            "C": "Setelah memeriksa data peserta, Dimas menyerahkan laporan kepada Raka.",
+            "D": "Dimas menyerahkan laporan kepada Raka setelah pemeriksaan data peserta selesai dilaksanakan oleh kedua petugas yang telah menerima pembagian tugas dalam kegiatan tersebut.",
+            "E": "Dimas menyerahkan laporan kepada Raka sebelum Dimas memeriksa data peserta."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kecermatan, rujukan pronomina"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Dimas memeriksa, Raka menerima, setelah"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban C tepat. Pelesapan subjek pada anak kalimat setelah memeriksa data peserta tepat karena pelakunya sama dengan subjek induk kalimat, yaitu Dimas. Raka tetap berperan sebagai penerima laporan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Menetapkan Raka sebagai pemeriksa, bertentangan dengan pembagian tugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Menambah kegiatan pemeriksaan bersama dan mengubah urutan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Mengubah pelaku pemeriksaan menjadi kedua petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Membalik urutan pemeriksaan dan penyerahan laporan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cocokkan pronomina atau pelaku yang dilesapkan dengan pembagian tugas dalam konteks."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 7",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Petugas menerima laporan kerusakan fasilitas dari warga. (2) Petugas bertugas memeriksa kelengkapan laporan, sedangkan kepala bagian bertugas menandatanganinya setelah pemeriksaan. (3) Petugas memeriksa kelengkapan laporan dan ditandatangani oleh kepala bagian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (3) yang paling efektif tanpa mengubah pelaku dan tindakan adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Petugas memeriksa kelengkapan laporan dan kemudian ditandatangani kepala bagian.",
+            "B": "Petugas memeriksa kelengkapan laporan, lalu menandatangani laporan tersebut.",
+            "C": "Kepala bagian memeriksa kelengkapan laporan, lalu petugas menandatanganinya.",
+            "D": "Petugas memeriksa dan memperbaiki seluruh laporan kerusakan fasilitas sebelum menyerahkannya kepada kepala bagian untuk ditinjau kembali.",
+            "E": "Petugas memeriksa kelengkapan laporan, lalu kepala bagian menandatangani laporan tersebut."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kesepadanan dan keparalelan struktur aktif-pasif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Petugas memeriksa, kepala bagian menandatangani, laporan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban E tepat. Klausa pertama memiliki subjek petugas dan predikat memeriksa, sedangkan klausa kedua memiliki subjek kepala bagian dan predikat menandatangani. Rujukan laporan jelas dan kedua pelaku serta tindakan dipertahankan. Penggunaan aktif dan pasif tidak otomatis salah, tetapi pergantian subjek harus jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Pergantian dari aktif ke pasif tanpa subjek laporan tetap mengaburkan unsur yang ditandatangani."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Mengubah pelaku penandatanganan menjadi petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Menukar tugas kepala bagian dan petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Menambah tindakan memperbaiki serta menghilangkan penandatanganan laporan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pisahkan klausa, tandai siapa melakukan apa, lalu pilih perbaikan yang mempertahankan seluruh pelaku dan tindakan."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 8",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Sejumlah pasien menunggu di ruang tunggu puskesmas yang luasnya tetap. (2) Pasien baru terus berdatangan, sementara seluruh pasien masih berada di ruang tunggu. (3) Jumlah pasien terus bertambah sehingga ruang tunggu menjadi semakin lengang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (3) yang logis tanpa mengubah informasi bahwa jumlah pasien bertambah adalah ...."
+            }
+          ],
+          "opsi": {
+            "A": "Jumlah pasien terus berkurang sehingga ruang tunggu menjadi semakin lengang.",
+            "B": "Jumlah pasien terus bertambah sehingga ruang tunggu menjadi semakin padat.",
+            "C": "Jumlah pasien terus bertambah agar ruang tunggu menjadi semakin lengang.",
+            "D": "Jumlah pasien terus bertambah sehingga pengelola memperluas ruang tunggu agar seluruh pasien dapat menunggu dengan nyaman.",
+            "E": "Jumlah pasien terus bertambah sehingga waktu tunggu setiap pasien semakin singkat."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kelogisan, hubungan sebab-akibat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Jumlah pasien bertambah, ruang tetap, pasien menunggu"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban B tepat. Jika pasien terus bertambah dan semuanya tetap berada di ruang tunggu yang luasnya tetap, ruang itu menjadi semakin padat, bukan semakin lengang. Perbaikan mempertahankan informasi utama bahwa jumlah pasien bertambah dan tidak menambah sebab baru."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Mengubah informasi utama dari bertambah menjadi berkurang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Agar menyatakan tujuan yang tidak logis dalam konteks jumlah pasien bertambah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi D: Menambah informasi perluasan ruang yang tidak diberikan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Menyatakan akibat berupa berkurangnya waktu tunggu tanpa dasar."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pertahankan fakta sebab, lalu periksa akibat yang masuk akal berdasarkan kondisi yang disebutkan."
+            }
+          ]
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 9",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bacalah paragraf berikut!"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "(1) Panitia menyusun jadwal pelaksanaan seminar dan ketentuan kehadiran peserta. (2) Bagi para peserta-peserta harus wajib membawa surat ijin asli dan pengisian formulir sebelum seminar dimulai. (3) Kedua persyaratan tersebut akan diperiksa petugas saat registrasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat (2) yang paling efektif dan baku adalah ..."
+            }
+          ],
+          "opsi": {
+            "A": "Bagi setiap peserta wajib membawa surat izin asli dan mengisi formulir sebelum seminar dimulai.",
+            "B": "Setiap peserta harus wajib membawa surat izin asli dan mengisi formulir sebelum seminar dimulai.",
+            "C": "Setiap peserta wajib membawa surat izin asli dan pengisian formulir sebelum seminar dimulai.",
+            "D": "Setiap peserta wajib membawa surat izin asli dan mengisi formulir sebelum seminar dimulai.",
+            "E": "Seluruh peserta seminar diwajibkan untuk membawa surat ijin asli dan melakukan pengisian formulir sebelum seminar dimulai agar petugas dapat memeriksa seluruh persyaratan administrasi yang telah ditetapkan panitia."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kesepadanan, kehematan, keparalelan, kebakuan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Bagi, para peserta-peserta, harus wajib, ijin, pengisian"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jawaban D tepat. Setiap peserta menjadi subjek yang jelas, wajib menghilangkan pemborosan penanda kewajiban, izin merupakan bentuk baku, dan membawa serta mengisi sejajar sebagai verba. Semua persyaratan dan waktu tetap utuh."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi salah",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi A: Kata bagi mengaburkan subjek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi B: Harus wajib masih berlebihan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi C: Membawa dan pengisian tidak sejajar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Opsi E: Ijin tidak baku dan terdapat rincian tambahan yang tidak diperlukan."
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Periksa subjek, pengulangan makna, bentuk unsur perincian, dan kata baku secara berurutan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

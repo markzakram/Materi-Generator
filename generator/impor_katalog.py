@@ -24,6 +24,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ekstrak_gdoc as E  # noqa: E402
 import pisah_bab as PB  # noqa: E402
+import rapikan_skd as RS  # noqa: E402
 import rapikan_utbk as R  # noqa: E402
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -72,7 +73,9 @@ def main(argv=None):
     tugas = [(m, pasangan.get(m["doc_id"]), None) for m in katalog["materi"] if not m.get("sumber")]
     tugas += [(s, None, per_bab.get(s["id"], [])) for s in katalog.get("sumber", [])]
     for m, soal, bab in tugas:
-        if m is soal or not m.get("otomatis") or m.get("bagian") == "soal":
+        # "kerangka" di entri: dokumen TWK/TKP (rapikan_skd.py); dokumen soalnya terpisah dari materi
+        skd, lain = m.get("kerangka"), katalog.get("subtes_lain", {}).get(m.get("subtes"), {})
+        if not m.get("otomatis") or not skd and (m is soal or m.get("bagian") == "soal"):
             continue
         if a.id and m["id"] not in a.id and not (soal and soal["id"] in a.id) and not any(x["id"] in a.id for x in bab or []):
             continue
@@ -81,24 +84,34 @@ def main(argv=None):
             hilang.append(m["dokumen"])
             continue
         slug = m.get("media") or os.path.splitext(m["naskah"])[0]
-        aktif = indeks_peta.get(m.get("subtes"), indeks_peta.get(m["kelompok"], 0))
+        aktif = lain.get("indeks_peta", indeks_peta).get(m["kelompok"] if lain else m.get("subtes"), indeks_peta.get(m["kelompok"], 0))
         elemen = E.baca_docx(path, miring=bool(m.get("miring")), penanda=m.get("penanda", ""), coret=bool(m.get("coret")),
-                             rumus_gambar=m.get("rumus_gambar"), ganti_baris=katalog.get("kerangka") == "utbk")
+                             rumus_gambar=m.get("rumus_gambar"), ganti_baris=katalog.get("kerangka") == "utbk" or bool(skd))
+        if m.get("tanpa_tanda"):  # sorotan hanya ada di satu-dua baris: anggap dokumen tanpa tanda (masuk utuh)
+            elemen = [dict(e, sorot="", **({"sorot_baris": []} if e["jenis"] == "tabel" else {})) for e in elemen]
         elemen = E.koreksi(elemen, perbaikan.get(m["id"], []))
         if katalog.get("kerangka") == "utbk" and m.get("rapikan", True):  # false: dokumen berkerangka TIU (Silogisme)
             elemen = R.rapikan(elemen)
+        if skd:
+            elemen = RS.rapikan(elemen, skd, m.get("bagian") == "soal")
         naskah = E.susun(elemen, folder, slug, url_dokumen(m["doc_id"]), aktif,
                          f"{m.get('awalan', awalan)} - {m['bab']}".replace("/", "-"),
-                         subtes=katalog.get("nama_subtes", {}).get(m.get("subtes"), subtes), peta=peta,
-                         judul=m["bab"] if "peta" in katalog else None,
+                         subtes=lain.get("nama") or katalog.get("nama_subtes", {}).get(m.get("subtes"), subtes),
+                         peta=lain.get("peta", peta),
+                         judul=m.get("judul") or (m["bab"] if "peta" in katalog else None),
                          pilihan=pilihan.get(m["id"], []), minimal=m.get("pelengkap") == "minimal",
-                         isi_kosong=katalog.get("kerangka") == "utbk")
+                         isi_kosong=katalog.get("kerangka") == "utbk" or bool(skd))
+        if skd:
+            RS.buang_slide_judul(naskah)
+        if skd and m.get("bagian") == "soal":
+            for x in RS.lengkapi_soal(naskah, m.get("subtes") == "TKP"):
+                print(f"  PERIKSA {m['id']} {x}")
         keluaran = [(m, naskah)]
         if bab is not None:
             print(f"{m['id']} ({m['bab']}) dibagi per Bab:")
             materi, contoh = E.pisah_soal(naskah, "")
-            keluaran = PB.bagi(materi, contoh, bab, m.get("awalan", awalan))
-        elif soal:
+            keluaran = PB.bagi(materi, contoh, bab, m.get("awalan", awalan), m.get("pengantar") == "pertama")
+        elif soal and not skd:
             materi, contoh = E.pisah_soal(naskah, f"{m.get('awalan', awalan)} - {soal['bab']}".replace("/", "-"))
             keluaran = [(m, materi), (soal, contoh)]
         for entri, isi in keluaran:

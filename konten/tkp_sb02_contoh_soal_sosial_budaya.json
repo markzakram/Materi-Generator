@@ -1,0 +1,622 @@
+{
+  "meta": {
+    "judul": "Contoh Soal Sosial Budaya",
+    "subtes": "Tes Karakteristik Pribadi",
+    "nama_file": "SKD - TKP - Contoh Soal Sosial Budaya",
+    "sumber": "https://docs.google.com/document/d/1jDcTzGwmOajTrFS23lQkSws7OPyVRjAD/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "tkp-sb02"
+  },
+  "peta_subtes": {
+    "judul": "Tes Karakteristik Pribadi",
+    "subjudul": "Peta Materi Subtes TKP",
+    "kartu": [
+      {
+        "judul": "Pelayanan Publik",
+        "deskripsi": "Standar, prosedur, dan pelayanan prima",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Jejaring Kerja",
+        "deskripsi": "Kemitraan eksternal dan kerja sama tim",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Sosial Budaya",
+        "deskripsi": "Adaptasi dan menghargai keberagaman",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "TIK",
+        "deskripsi": "Pemanfaatan teknologi dan keamanan digital",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Profesionalisme",
+        "deskripsi": "Tanggung jawab, integritas, dan etika kerja",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Anti-Radikalisme",
+        "deskripsi": "Toleransi, demokrasi, dan penolakan kekerasan",
+        "ikon": "roket"
+      }
+    ],
+    "aktif": 2
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Tips Pengerjaan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips Pengerjaan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Kenali hambatan dan pihak yang terdampak.** Periksa apakah masalahnya berkaitan dengan pemahaman bahasa, waktu ibadah, pembagian peran, kontribusi warga, atau perlakuan diskriminatif."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Perhatikan kewenangan tokoh.** Pemandu dapat menyesuaikan cara berkomunikasi saat pertemuan. Anggota panitia dapat mengusulkan pembagian tugas yang adil. Jika perlakuan diskriminatif berulang dan pihak terdampak meminta perlindungan, periksa jalur penanganan yang tersedia."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Bandingkan dampak kelima respons.** Nilai apakah setiap opsi mengatasi hambatan pada saat yang tepat, menghargai perbedaan, dan menjaga kesempatan berpartisipasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Cara Cepat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Soal situasional tindakan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Cocokkan langkah dengan jenis hambatan.** Jika kendalanya satu istilah, mintalah penjelasan dari pembicara dan konfirmasi maknanya. Jika warga belum memahami bahasa rapat, gunakan pendamping yang disepakati agar mereka tetap dapat menyampaikan usulan sendiri."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Soal situasional sikap",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Periksa dasar pembagian peran.** Saat logat dipakai untuk membatasi tugas, respons yang paling tepat mengoreksi anggapan tersebut dan mengarahkan penilaian pada minat serta kemampuan yang relevan sebelum keputusan ditetapkan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Soal pandangan terhadap isu",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Nilai apakah setiap warga tetap dapat berkontribusi.** Jika iuran menjadi hambatan dan kegiatan membutuhkan relawan, pertimbangkan kontribusi uang atau tenaga dengan pembagian tanggung jawab yang jelas dan privasi warga terjaga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 1",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda memandu pembahasan jadwal layanan keliling di wilayah yang baru dilayani. Seorang warga memakai istilah lokal yang belum Anda pahami. Semua peserta dapat berkomunikasi dalam bahasa Indonesia, warga tersebut bersedia menjelaskan, dan pertemuan tetap tenang. Bagaimana Anda memastikan makna istilah itu sebelum pembahasan dilanjutkan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menawarkan pendamping bahasa dan meminta warga memeriksa penjelasan yang disampaikan pendamping sebelum rapat berlanjut.",
+            "B": "Saya meminta warga menjelaskan istilah itu, lalu mengulang maknanya untuk memastikan pemahaman bersama.",
+            "C": "Saya menggunakan tafsiran rekan sebagai dasar untuk melanjutkan pembahasan jadwal tanpa meminta konfirmasi.",
+            "D": "Saya meminta tokoh setempat merangkum pendapat warga dan menggunakan rangkuman itu untuk melanjutkan rapat.",
+            "E": "Saya mencatat istilah itu sebagai bahan masukan tertulis sebelum jadwal layanan keliling ditetapkan."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kesadaran dan adaptasi budaya"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Wilayah baru, semua peserta memahami bahasa Indonesia, hanya satu istilah lokal yang belum dipahami, peserta bersedia menjelaskan, situasi tidak tegang"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**B**",
+                  "**5**",
+                  "Fasilitator mendapat penjelasan langsung dari orang yang memakai istilah, kemudian menguji kembali pemahamannya. Langkah ini menyelesaikan kendala yang spesifik sekaligus menghargai warga sebagai pihak yang paling mengetahui maksud ucapannya."
+                ],
+                [
+                  "**A**",
+                  "**4**",
+                  "Pendamping yang disetujui warga dapat membantu komunikasi dan memberi ruang untuk mengoreksi terjemahan. Dalam kasus ini, semua peserta memahami bahasa Indonesia dan pembicara siap menjelaskan satu istilah. Meminta pendamping menambah perantara yang belum diperlukan."
+                ],
+                [
+                  "**E**",
+                  "**3**",
+                  "Catatan membuka ruang klarifikasi sebelum jadwal ditetapkan. Namun, cara ini menunda pemahaman peserta, padahal istilah dapat dijelaskan oleh pembicara saat itu juga."
+                ],
+                [
+                  "**D**",
+                  "**2**",
+                  "Tokoh setempat dapat membantu merangkum diskusi, tetapi ringkasannya belum tentu menangkap maksud pembicara. Menggunakan rangkuman itu juga mengalihkan kesempatan warga untuk menjelaskan sendiri istilah yang digunakannya."
+                ],
+                [
+                  "**C**",
+                  "**1**",
+                  "Cara ini memberi kelancaran sesaat, tetapi menjadikan dugaan rekan sebagai dasar pembahasan jadwal. Karena pembicara tersedia dan bersedia menjelaskan, mengambil keputusan tanpa konfirmasi berisiko mengubah makna pesan."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Jika kendalanya hanya satu istilah, minta penjelasan langsung dan konfirmasi ulang."
+            }
+          ],
+          "label": "Mudah",
+          "nilai": {
+            "B": 5,
+            "A": 4,
+            "C": 1,
+            "D": 2,
+            "E": 3
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 2",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda menjadi panitia lokakarya. Jadwal praktik bertepatan dengan waktu ibadah sebagian peserta. Ruang dan fasilitator tersedia satu jam lebih lama. Jika waktu jeda digeser, seluruh materi praktik tetap bisa disampaikan. Bagaimana Anda menyesuaikan agenda agar kesempatan mengikuti praktik tetap setara?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menghapus sesi praktik dan memakai waktu yang tersedia untuk mengulang materi teori bersama seluruh peserta.",
+            "B": "Saya mempertahankan agenda awal dan membebaskan peserta memilih untuk mengikuti praktik atau menggunakan waktu itu untuk ibadah.",
+            "C": "Saya mengonfirmasi waktu ibadah, menggeser jeda, lalu membagikan jadwal baru kepada fasilitator dan semua peserta.",
+            "D": "Saya mengizinkan peserta meninggalkan praktik untuk beribadah dan memberi petunjuk praktik mandiri setelah lokakarya.",
+            "E": "Saya menggeser jeda dan menyampaikan jadwal baru kepada fasilitator serta peserta yang mengajukan kebutuhan ibadah."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Toleransi dan akomodasi keyakinan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Sesi praktik bertabrakan dengan waktu ibadah, ruang dan fasilitator tersedia lebih lama, jeda dapat digeser, materi praktik tetap utuh"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**C**",
+                  "**5**",
+                  "Konfirmasi memastikan jeda baru memenuhi kebutuhan ibadah. Pemberitahuan kepada semua pihak menyelaraskan agenda fasilitator dan peserta, sehingga kesempatan praktik tetap setara dan perubahan dapat dijalankan."
+                ],
+                [
+                  "**E**",
+                  "**4**",
+                  "Jeda baru mengatasi benturan utama dan fasilitator sudah mengetahui perubahan. Peserta lainnya masih mungkin mengikuti jadwal lama karena informasi hanya diteruskan kepada pihak yang mengajukan kebutuhan."
+                ],
+                [
+                  "**D**",
+                  "**3**",
+                  "Izin memberi ruang untuk beribadah. Namun, petunjuk praktik mandiri tidak menjamin peserta memperoleh pengalaman dan pendampingan yang sama dengan peserta lain, padahal penyesuaian waktu masih tersedia."
+                ],
+                [
+                  "**B**",
+                  "**2**",
+                  "Peserta diberi pilihan, tetapi tetap harus mengorbankan salah satu kegiatan. Karena jeda dapat dipindahkan tanpa mengurangi materi, mempertahankan benturan itu tidak diperlukan."
+                ],
+                [
+                  "**A**",
+                  "**1**",
+                  "Penghapusan sesi merugikan semua peserta karena tujuan belajar berkurang. Ruang dan fasilitator masih tersedia, sehingga benturan jadwal dapat diselesaikan tanpa menghilangkan kesempatan praktik."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari penyesuaian yang memberi waktu ibadah sekaligus mempertahankan kesempatan praktik bagi semua peserta."
+            }
+          ],
+          "label": "Sedang",
+          "nilai": {
+            "C": 5,
+            "A": 1,
+            "B": 2,
+            "D": 3,
+            "E": 4
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 3",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda memandu musyawarah pembangunan sarana air. Beberapa warga belum memahami bahasa rapat. Pendamping dwibahasa yang mereka setujui hadir, dan warga tetap ingin menyampaikan usulan sendiri. Keputusan mengenai prioritas usulan akan dibahas hari itu. Bagaimana Anda membantu warga berpartisipasi dalam pembahasan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya memakai tafsiran rekan dan meneruskan pembahasan sambil meminta warga menyanggah rangkuman yang kurang tepat.",
+            "B": "Saya meminta tokoh setempat merangkum usulan warga agar masukan kelompoknya tercatat saat penentuan prioritas.",
+            "C": "Saya memakai bahasa yang lebih sederhana dan memeriksa pemahaman warga setelah setiap usulan dibacakan kepada peserta.",
+            "D": "Saya menampung masukan warga setelah forum dan menyampaikan rangkumannya kepada peserta lain dengan menjaga identitas mereka.",
+            "E": "Saya melibatkan pendamping dwibahasa dan meminta warga memastikan terjemahan sebelum usulan mereka dibahas."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Komunikasi antarbudaya dan empati"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Sebagian peserta belum memahami bahasa rapat, pendamping dwibahasa tersedia dan disetujui, peserta ingin menyampaikan pendapat sendiri"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**E**",
+                  "**5**",
+                  "Pendamping yang sudah disetujui membantu kedua pihak saling memahami. Kesempatan mengonfirmasi terjemahan membuat warga tetap menjadi penyampai pendapatnya sendiri dan mengurangi risiko usulan dibahas dengan makna yang salah."
+                ],
+                [
+                  "**C**",
+                  "**4**",
+                  "Bahasa sederhana dan pemeriksaan pemahaman merupakan langkah yang berguna. Namun, simplifikasi saja belum menjamin warga memahami bahasa rapat atau dapat menerangkan usulnya dalam bahasa yang mereka kuasai."
+                ],
+                [
+                  "**D**",
+                  "**3**",
+                  "Masukan susulan memberi ruang kepada warga yang belum terdengar, tetapi usulan warga belum ikut dipertimbangkan saat forum membahas prioritas hari itu."
+                ],
+                [
+                  "**B**",
+                  "**2**",
+                  "Pendapat kelompok lebih mungkin tercatat, tetapi tokoh setempat mengambil alih penyampaiannya. Warga telah menyatakan ingin berbicara sendiri, sehingga rangkuman oleh orang lain tidak memenuhi kebutuhan tersebut."
+                ],
+                [
+                  "**A**",
+                  "**1**",
+                  "Usulan tetap dibahas, tetapi maknanya bergantung pada penafsiran rekan. Permintaan untuk mengajukan keberatan kurang efektif jika sebagian warga belum memahami bahasa pembahasan untuk memeriksa rangkuman itu."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Jika ada hambatan bahasa, cari dukungan yang memungkinkan peserta tetap berbicara dan memastikan maksudnya."
+            }
+          ],
+          "label": "Sedang",
+          "nilai": {
+            "E": 5,
+            "A": 1,
+            "B": 2,
+            "C": 4,
+            "D": 3
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 4",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda menjadi anggota panitia kampus yang sedang membagi tugas. Seorang anggota baru menyerahkan catatan persiapan yang rapi. Dua rekan menilai logatnya akan menyulitkan kerja sama dan mengusulkan agar ia selalu bertugas di balik layar. Bagaimana sikap Anda sebelum pembagian tugas ditetapkan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya mengingatkan bahwa logat tidak menentukan kemampuan dan meminta ketua meninjau usulan pembagian tugas.",
+            "B": "Saya menghindari komentar tentang logat dan menyerahkan pembahasan pembagian peran sepenuhnya kepada ketua panitia.",
+            "C": "Saya mendukung usulan penempatan di balik layar untuk mengurangi kemungkinan kendala komunikasi selama kegiatan.",
+            "D": "Saya mengusulkan pergiliran tugas setelah kegiatan ini sambil membiarkan usulan penempatan saat ini diproses seperti biasa.",
+            "E": "Saya mengoreksi penilaian berdasarkan logat dan mengajak tim membagi tugas sesuai minat serta kemampuan."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Anti-stereotip, kesetaraan, dan inklusi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Perbedaan logat dijadikan alasan membatasi tugas, catatan kerja anggota baru rapi, pembagian peran belum diputuskan"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**E**",
+                  "**5**",
+                  "Koreksi terhadap generalisasi mencegah logat menjadi dasar pembatasan. Mengusulkan minat dan kemampuan sebagai kriteria memberi tim dasar pembagian yang lebih adil saat keputusan masih terbuka."
+                ],
+                [
+                  "**A**",
+                  "**4**",
+                  "Opsi ini segera mengoreksi alasan pembatasan yang tidak relevan dan mengajak ketua meninjau usulan. Namun, belum ada usulan kriteria pengganti untuk dipakai seluruh tim saat keputusan dibahas."
+                ],
+                [
+                  "**D**",
+                  "**3**",
+                  "Pergiliran membantu membuka kesempatan pada acara mendatang. Usulan tersebut belum mengatasi ketidakadilan pada pembagian saat ini, padahal keputusan belum ditetapkan dan masih bisa ditinjau."
+                ],
+                [
+                  "**B**",
+                  "**2**",
+                  "Respons ini tidak ikut memperkuat komentar tentang logat. Meski begitu, menyerahkan seluruh pembicaraan kepada ketua membuat generalisasi yang muncul belum dikoreksi ketika pembagian tugas masih dapat diperbaiki."
+                ],
+                [
+                  "**C**",
+                  "**1**",
+                  "Kemudahan komunikasi dapat menjadi pertimbangan praktis, tetapi kemampuan anggota belum dinilai melalui tugas yang relevan. Menyetujui pembatasan peran hanya karena logat membiarkan stereotip menentukan kesempatan."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Uji dasar pembagian tugas. Minat dan kemampuan relevan untuk dinilai, sedangkan logat tidak menentukan kecakapan."
+            }
+          ],
+          "label": "Sedang",
+          "nilai": {
+            "E": 5,
+            "A": 4,
+            "B": 2,
+            "C": 1,
+            "D": 3
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 5",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda mengikuti rapat warga untuk memperbaiki taman. Pengurus mengusulkan iuran seragam, tetapi sebagian warga menyampaikan secara tertutup bahwa penghasilan mereka tidak tetap. Mereka bersedia membantu dengan tenaga, dan pekerjaan taman memang membutuhkan relawan. Bagaimana pandangan Anda tentang penetapan bentuk kontribusi?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menilai iuran dapat ditetapkan lewat suara terbanyak dengan catatan keberatan warga dibahas setelah perbaikan selesai.",
+            "B": "Saya menilai iuran tetap layak jika pengurus memberi keringanan yang bisa diajukan warga secara pribadi.",
+            "C": "Saya menilai kontribusi uang atau tenaga dapat disepakati dengan membagi tanggung jawab dan menjaga privasi warga.",
+            "D": "Saya menilai rapat dapat diikuti semua warga, dengan hak keputusan bagi rumah tangga yang membayar iuran penuh.",
+            "E": "Saya menilai iuran seragam dapat dipakai terlebih dahulu dan kontribusi tenaga dibahas jika dana perbaikan belum mencukupi."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Partisipasi dan kerukunan masyarakat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Iuran diusulkan seragam, penghasilan sebagian warga tidak tetap, ada kesediaan membantu dengan tenaga, keberatan disampaikan secara tertutup"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**C**",
+                  "**5**",
+                  "Pilihan uang atau tenaga mengakui kemampuan yang beragam. Pembagian tanggung jawab menjaga perbaikan tetap berjalan, sementara privasi mencegah warga harus menjelaskan keadaan penghasilannya kepada forum."
+                ],
+                [
+                  "**B**",
+                  "**4**",
+                  "Keringanan privat menjaga martabat warga dan mengurangi beban pembayaran. Pilihan ini belum memastikan tawaran tenaga dapat dipakai sebagai kontribusi yang diakui dalam rencana kerja."
+                ],
+                [
+                  "**E**",
+                  "**3**",
+                  "Respons ini menyediakan kemungkinan memakai tenaga jika anggaran kurang. Syarat itu menunda pengakuan atas tawaran tenaga, padahal warga sudah menyatakan kesediaan dan kegiatan membutuhkan relawan."
+                ],
+                [
+                  "**A**",
+                  "**2**",
+                  "Suara terbanyak dapat membantu menetapkan keputusan, tetapi keberatan menyangkut kemampuan berpartisipasi dan perlu dipertimbangkan sebelum iuran ditetapkan. Menunda pembahasan sampai kegiatan selesai tidak mengurangi hambatan warga."
+                ],
+                [
+                  "**D**",
+                  "**1**",
+                  "Kehadiran dalam rapat tetap dibuka, tetapi hak mengambil keputusan ditentukan oleh kemampuan membayar. Warga yang siap membantu dengan tenaga kehilangan kesempatan yang setara menentukan kegiatan bersama."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cari pilihan yang menjaga privasi dan memberi kesempatan berkontribusi sesuai kemampuan."
+            }
+          ],
+          "label": "Sulit",
+          "nilai": {
+            "C": 5,
+            "A": 2,
+            "B": 4,
+            "D": 1,
+            "E": 3
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 6",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda mendampingi tim program edukasi lingkungan. Seorang anggota kembali merendahkan daerah asal rekannya setelah pernah diingatkan. Beberapa anggota menyaksikan kejadian itu dan pihak yang direndahkan meminta perlindungan. Prosedur internal menyediakan jalur penanganan diskriminasi. Bagaimana Anda menanggapi kejadian tersebut?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya mengklarifikasi ucapan secara pribadi dan mengingatkan kembali batas perilaku sebelum mempertimbangkan tindak lanjut resmi.",
+            "B": "Saya meminta tim kembali bekerja dan menunda penanganan keluhan sampai target program edukasi lingkungan tercapai.",
+            "C": "Saya menghentikan penghinaan, mendampingi pihak terdampak, lalu menyampaikan fakta melalui jalur resmi.",
+            "D": "Saya memindahkan pihak terdampak ke tugas lain tanpa meminta persetujuannya dan meninjau kembali penugasan setelah suasana tenang.",
+            "E": "Saya memfasilitasi dialog terarah dan mencatat komitmen perilaku untuk dipantau, tanpa meneruskan kejadian melalui jalur resmi."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Anti-diskriminasi dan tindak lanjut"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** Penghinaan asal daerah berulang setelah diingatkan, kejadian disaksikan tim, pihak terdampak meminta perlindungan, jalur resmi tersedia"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**C**",
+                  "**5**",
+                  "Penghentian perilaku mengurangi dampak langsung dan pendampingan merespons permintaan perlindungan. Pelaporan fakta melalui jalur yang tersedia memberi ruang bagi penanganan sesuai kewenangan dan bukti."
+                ],
+                [
+                  "**E**",
+                  "**4**",
+                  "Dialog menghasilkan komitmen yang dapat dipantau, tetapi masih membiarkan laporan tidak ditindaklanjuti melalui jalur resmi. Kejadian berulang dan pihak terdampak sudah meminta perlindungan."
+                ],
+                [
+                  "**A**",
+                  "**3**",
+                  "Klarifikasi pribadi dapat membantu memahami konteks dan menyampaikan batas perilaku. Pada kejadian yang sudah berulang setelah peringatan, langkah ini menunda perlindungan dan penanganan resmi."
+                ],
+                [
+                  "**D**",
+                  "**2**",
+                  "Pemindahan dapat mengurangi kontak untuk sementara, tetapi keputusan sepihak membebankan penyesuaian kepada pihak yang direndahkan dan tidak menangani perilaku melalui prosedur yang tersedia."
+                ],
+                [
+                  "**B**",
+                  "**1**",
+                  "Target program perlu dijaga, tetapi menunda penanganan membuka peluang penghinaan berlanjut. Pihak yang meminta perlindungan juga tidak mendapat dukungan saat masih bekerja bersama pelaku."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Jika perilaku merugikan terus berulang, pilih respons yang menghentikan dampaknya, melindungi pihak terdampak, dan menggunakan jalur resmi."
+            }
+          ],
+          "label": "Sulit",
+          "nilai": {
+            "C": 5,
+            "A": 3,
+            "B": 1,
+            "D": 2,
+            "E": 4
+          }
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

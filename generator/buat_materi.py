@@ -230,6 +230,14 @@ class Pembangun:
             u_nomor, u_judul, u_desk, d_ikon = (50 if n > 5 else 58), 20, 16, 0.85
         else:
             u_nomor, u_judul, u_desk, d_ikon = (44 if n > 5 else 54), 17, 14, 0.7
+        # kata terpanjang ('Profesionalisme') tidak terpotong di kartu yang sempit
+        kata = [x for k in kartu for x in k["judul"].replace("-", "- ").split()]
+        terlebar = lambda: max(D.lebar_pt(x, u_judul, True) for x in kata) / 72  # noqa: E731
+        if terlebar() > (w - inset[0] - inset[2]) * 0.98:
+            inset = (0.16, 0.35, 0.1, 0.35)
+        while u_judul > 12 and terlebar() > (w - inset[0] - inset[2]) * 0.98:
+            u_judul -= 1
+        u_desk = min(u_desk, u_judul)
         isi = []
         for i, k in enumerate(kartu):
             gelap = i == aktif
@@ -491,11 +499,16 @@ class Pembangun:
             # bagi rata: batas halaman terendah yang jumlah halamannya tetap. Daftar bernomor yang menyisakan satu
             # butir di halaman lain dihindari, bila perlu dengan merapatkan jarak sedikit.
             terbaik = (self._yatim(hal), hal, jarak)
+            # 'Cara cepat' sendirian di halaman terakhir: tabel di atasnya boleh dipecah supaya halamannya terisi
+            isi_akhir = [b for b in hal[-1] if not b.get("ulang")]
+            sendiri = len(isi_akhir) == 1 and isi_akhir[0]["jenis"] == "catatan" and hal[-2][-1]["jenis"] == "tabel"
+            if sendiri:
+                terbaik = (terbaik[0] + 1, hal, jarak)
             for r in (1, 0.85, 0.7, 0.55):
                 rapat = []
                 for k in range(10, 21):
                     coba = self._rencana(blok, y0, y0 + ruang * k / 20, gaya, jarak * r, ulang)
-                    if len(coba) == len(hal) and potong(coba) <= potong(hal) and all(
+                    if len(coba) == len(hal) and potong(coba) <= potong(hal) + sendiri and all(
                             a >= 0.97 * b for a, b in zip(gbr(coba), gbr(hal))) and all(
                             self._tinggi_isi(h, jarak * r) <= ruang + 0.01 for h in coba):
                         rapat.append((self._yatim(coba), coba, jarak * r))
@@ -610,7 +623,8 @@ class Pembangun:
                 ruang = D.LEBAR_SLIDE - 0.3 - x
                 ukuran = next((u for u in (13, 12, 11, 10, 9) if D.lebar_pt(t, u, True) / 72 + 0.5 <= ruang), None)
                 if ukuran:
-                    _, w = D.pil(s, x, D.Y_CHIP + (D.H_CHIP - 0.46) / 2, t, ukuran=ukuran)
+                    _, w = D.pil(s, x, D.Y_CHIP + (D.H_CHIP - 0.46) / 2, t, ukuran=ukuran,
+                                 warna="kartu" if t in ("Mudah", "Sedang", "Sulit") else "putih")
                     x += w + 0.15
             soal_slide.append(s)
             return s, self.Y_ISI
@@ -636,7 +650,7 @@ class Pembangun:
         blok = [b for b in sl.get("pembahasan", [])  # 'Kunci jawaban: C' sudah tertulis di pil 'Jawaban C'
                 if not (kunci and b["jenis"] == "kunci" and re.fullmatch(rf"kunci(?: jawaban)?\s*:?\s*{kunci}\.?", D.polos(b["teks"]), re.I))]
         if kunci and opsi.get(kunci):
-            blok.insert(0, {"jenis": "kunci", "teks": f"**Kunci {kunci}.** {opsi[kunci]}"})
+            blok.insert(0, {"jenis": "kunci", "teks": f"**{'Poin tertinggi' if sl.get('nilai') else 'Kunci'} {kunci}.** {opsi[kunci]}"})
         if blok:
             tombol_bahas = D.tombol(s, D.KIRI, 10.36, "Lihat pembahasan ›")
 
@@ -644,7 +658,7 @@ class Pembangun:
             s = self.baru("Pendalaman Materi")
             w_chip = D.chip(s, f"Pembahasan {judul}", "strategi")
             if kunci:
-                D.pil(s, D.X_CHIP + w_chip + 0.25, D.Y_CHIP + (D.H_CHIP - 0.56) / 2, f"Jawaban {kunci}",
+                D.pil(s, D.X_CHIP + w_chip + 0.25, D.Y_CHIP + (D.H_CHIP - 0.56) / 2, f"Poin 5: {kunci}" if sl.get("nilai") else f"Jawaban {kunci}",
                       ukuran=18, warna="kuning", warna_teks="di_kuning", h=0.56, nama="Jawaban")
             kembali = D.tombol(s, D.KIRI, 10.36, "‹ Kembali ke soal")
             kembali.click_action.target_slide = soal_slide[0]

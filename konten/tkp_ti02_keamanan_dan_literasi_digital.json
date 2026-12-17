@@ -1,0 +1,1104 @@
+{
+  "meta": {
+    "judul": "Keamanan dan Literasi Digital",
+    "subtes": "Tes Karakteristik Pribadi",
+    "nama_file": "SKD - TKP TIK - Keamanan dan Literasi Digital",
+    "sumber": "https://docs.google.com/document/d/1rz1i6itclCJgHDzQOHDXfxwFknLeqLTXRNQaX9VxiE8/edit",
+    "id_katalog": "tkp-ti02"
+  },
+  "peta_subtes": {
+    "judul": "Tes Karakteristik Pribadi",
+    "subjudul": "Peta Materi Subtes TKP",
+    "kartu": [
+      {
+        "judul": "Pelayanan Publik",
+        "deskripsi": "Standar, prosedur, dan pelayanan prima",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Jejaring Kerja",
+        "deskripsi": "Kemitraan eksternal dan kerja sama tim",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Sosial Budaya",
+        "deskripsi": "Adaptasi dan menghargai keberagaman",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "TIK",
+        "deskripsi": "Pemanfaatan teknologi dan keamanan digital",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Profesionalisme",
+        "deskripsi": "Tanggung jawab, integritas, dan etika kerja",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Anti-Radikalisme",
+        "deskripsi": "Toleransi, demokrasi, dan penolakan kekerasan",
+        "ikon": "roket"
+      }
+    ],
+    "aktif": 3
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Sebuah surel yang mengatasnamakan unit teknologi informasi meminta pegawai mengganti kata sandi melalui tautan hari itu juga. Di grup percakapan warga, pesan berantai mengajak orang mendaftar bantuan sosial dengan mengunggah foto KTP. Rekap manual dan dasbor menunjukkan angka yang berbeda untuk data yang sama. Kejadian seperti ini sudah menjadi bagian dari pekerjaan sehari-hari, dan setiap keputusan kecil di depan layar dapat melindungi atau membahayakan data instansi dan warga."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "tanggung jawab setiap pegawai dalam menjaga keamanan informasi instansi."
+      },
+      {
+        "level": "",
+        "kko": "Menerapkan",
+        "teks": "cara menjaga akun dan kata sandi serta mengenali serangan rekayasa sosial, termasuk phishing."
+      },
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "jenis data pribadi, larangan mengungkapkannya, dan cara menjaganya dalam pekerjaan sehari-hari."
+      },
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "fungsi tanda tangan elektronik dan cara memverifikasi keaslian dokumen elektronik."
+      },
+      {
+        "level": "",
+        "kko": "Menerapkan",
+        "teks": "etika penggunaan karya digital sesuai ketentuan hak cipta."
+      },
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "jenis informasi keliru dan menerapkan langkah verifikasi informasi digital."
+      },
+      {
+        "level": "",
+        "kko": "Menentukan",
+        "teks": "tindakan yang tepat ketika menemukan data yang berbeda atau hasil aplikasi otomatis yang keliru."
+      },
+      {
+        "level": "",
+        "kko": "Mengenali",
+        "teks": "opsi bernilai 5 dan pengecoh dalam soal TKP tentang keamanan dan literasi digital."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Keamanan dan Literasi Digital",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Keamanan dan Literasi Digital",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pembahasan dimulai dari keamanan akun dan ancaman yang paling sering menyasar pegawai, lalu pelindungan data pribadi dan etika digital. Dua bagian berikutnya membahas literasi informasi dan ketelitian dalam mengolah data."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Gagasan utama.** Keamanan digital menjadi tanggung jawab setiap pegawai. Setiap pegawai menjaga akunnya sendiri, tidak menyebarkan data yang bukan haknya, memverifikasi informasi dan dokumen ke sumber resmi, lalu melaporkan atau meluruskan agar orang lain ikut terlindungi. Dalam soal TKP, menolak atau mengabaikan ancaman saja masih kalah dari memverifikasi dan melaporkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci berikut dipakai berulang kali di seluruh bagian materi."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Kata Kunci",
+                "Makna dalam Materi Ini"
+              ],
+              "baris": [
+                [
+                  "Keamanan informasi",
+                  "Upaya menjaga agar informasi hanya diakses pihak yang berhak, tidak diubah tanpa izin, dan tersedia ketika dibutuhkan."
+                ],
+                [
+                  "Rekayasa sosial",
+                  "Cara menipu orang agar menyerahkan akses atau data, misalnya dengan menyamar sebagai pihak resmi atau menciptakan rasa terdesak."
+                ],
+                [
+                  "<i>Phishing</i>",
+                  "Bentuk rekayasa sosial melalui surel, pesan, atau situs palsu yang meniru pihak resmi untuk mencuri kata sandi atau data."
+                ],
+                [
+                  "Data pribadi",
+                  "Data tentang seseorang yang dapat mengenali orang tersebut, secara tersendiri atau bila digabung dengan informasi lain."
+                ],
+                [
+                  "Tanda tangan elektronik",
+                  "Tanda tangan berupa informasi elektronik yang dilekatkan pada dokumen elektronik untuk memastikan identitas penanda tangan dan keutuhan dokumen."
+                ],
+                [
+                  "Hak cipta",
+                  "Hak eksklusif pencipta atas karyanya, termasuk gambar, foto, tulisan, musik, dan video di internet."
+                ],
+                [
+                  "Hoaks",
+                  "Informasi bohong atau menyesatkan yang disebarkan seolah-olah benar."
+                ],
+                [
+                  "Verifikasi",
+                  "Memeriksa kebenaran informasi, dokumen, atau data dengan mencocokkannya ke sumber resmi atau sumber asli."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Keamanan Akun dan Ancaman Rekayasa Sosial",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Keamanan Akun dan Ancaman Rekayasa Sosial",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Sebagian besar kebocoran data tidak berawal dari peretasan yang rumit. Kebocoran sering berawal dari kata sandi yang lemah, akun yang dipinjamkan, atau pegawai yang tertipu surel palsu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Keamanan Informasi sebagai Tanggung Jawab Bersama"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keamanan termasuk salah satu prinsip Sistem Pemerintahan Berbasis Elektronik. Keamanan informasi lazim diukur dengan tiga unsur, yaitu kerahasiaan, keutuhan, dan ketersediaan."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Unsur",
+                "Makna",
+                "Contoh Ancaman"
+              ],
+              "baris": [
+                [
+                  "Kerahasiaan",
+                  "Informasi hanya dapat diakses pihak yang berhak",
+                  "Kata sandi dicuri melalui surel palsu; data warga dibagikan di grup percakapan"
+                ],
+                [
+                  "Keutuhan",
+                  "Informasi tidak diubah tanpa izin",
+                  "Dokumen dipalsukan atau tanda tangannya ditempel dari dokumen lain"
+                ],
+                [
+                  "Ketersediaan",
+                  "Informasi dan sistem dapat dipakai ketika dibutuhkan",
+                  "Perangkat terkena program jahat sehingga data tidak dapat dibuka"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Unit teknologi informasi menyediakan sistem dan pengamanannya, tetapi celah terbesar sering ada pada perilaku pengguna. Karena itu, setiap pegawai ikut menjaga keamanan melalui kebiasaan sehari-hari dan dengan melaporkan setiap ancaman yang ditemukan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Menjaga Akun dan Kata Sandi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Akun kerja mencatat setiap aktivitas atas nama pemiliknya. Siapa pun yang memakai akun itu bertindak atas nama pemilik akun, sehingga kesalahan atau penyalahgunaan akan tercatat sebagai perbuatan pemiliknya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebiasaan berikut menjaga keamanan akun:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1. memakai kata sandi yang panjang, tidak mudah ditebak, dan berbeda untuk setiap akun;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. mengaktifkan verifikasi dua langkah bila tersedia;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. tidak memberitahukan kata sandi atau kode verifikasi kepada siapa pun, termasuk rekan dan orang yang mengaku petugas teknologi informasi;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4. mengunci layar ketika meninggalkan komputer;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5. keluar dari akun setelah memakai perangkat bersama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Rekayasa Sosial dan Phishing"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rekayasa sosial memanfaatkan kepercayaan dan rasa terdesak, bukan kelemahan teknis. Surel atau pesan <i>phishing</i> biasanya memiliki ciri berikut."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Ciri",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "Mengatasnamakan pihak resmi",
+                  "Mengaku dari unit teknologi informasi, bank, atau pimpinan"
+                ],
+                [
+                  "Alamat pengirim mirip, tetapi berbeda",
+                  "Satu huruf diganti, ditambah, atau memakai domain lain"
+                ],
+                [
+                  "Menciptakan rasa terdesak",
+                  "“Akun akan dinonaktifkan hari ini”, “segera konfirmasi”"
+                ],
+                [
+                  "Meminta membuka tautan atau lampiran",
+                  "Tautan menuju halaman masuk palsu yang meniru tampilan resmi"
+                ],
+                [
+                  "Meminta data rahasia",
+                  "Kata sandi, kode verifikasi, atau data pribadi"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Langkah yang tepat ketika menerima pesan mencurigakan adalah tidak membuka tautan atau lampirannya, mengonfirmasi kepada pihak yang disebut melalui kontak resmi yang sudah diketahui, lalu melaporkannya kepada unit teknologi informasi. Laporan itu penting karena surel yang sama biasanya dikirim ke banyak pegawai sekaligus. Unit teknologi informasi dapat memblokir pengirimnya dan memperingatkan seluruh pegawai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penerapan dalam Soal TKP"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Soal keamanan akun biasanya menggambarkan surel yang tampak resmi tetapi memiliki ciri <i>phishing</i>. Sebaran nilainya membedakan tindakan yang melindungi diri sendiri dari tindakan yang menutup celah bagi semua pegawai."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nilai",
+                "Bentuk Opsi",
+                "Alasan"
+              ],
+              "baris": [
+                [
+                  "5",
+                  "Tidak membuka tautan, mengonfirmasi ke unit TI melalui kontak resmi, lalu melaporkannya",
+                  "Ancaman diverifikasi dan celah ditutup bagi semua pegawai"
+                ],
+                [
+                  "4",
+                  "Mengabaikan surel dan mengingatkan rekan satu ruangan agar tidak membuka tautannya",
+                  "Aman dan peduli, tetapi unit TI tidak mengetahui serangan"
+                ],
+                [
+                  "3",
+                  "Menghapus surel karena alamat pengirimnya berbeda",
+                  "Melindungi diri sendiri tanpa tindak lanjut"
+                ],
+                [
+                  "2",
+                  "Membuka tautan untuk melihat tampilannya tanpa memasukkan kata sandi",
+                  "Membuka tautan mencurigakan sudah berisiko"
+                ],
+                [
+                  "1",
+                  "Mengikuti tautan dan mengganti kata sandi karena batas waktunya hari ini",
+                  "Terjebak <i>phishing</i> dan membahayakan data instansi"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada soal rekan yang meminjam akun, opsi bernilai 5 menolak dengan sopan dan menyarankan rekan mengajukan akses sendiri. Opsi meminjamkan akun sekali saja bernilai rendah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jebakan.** Menghapus atau mengabaikan surel terlihat sudah aman, sehingga sering dipilih. Nilainya menengah karena ancaman yang sama masih dapat menjerat pegawai lain. Opsi bernilai 5 umumnya memuat verifikasi melalui kontak resmi dan pelaporan, dengan urutan yang disesuaikan pada jenis ancaman, tingkat urgensi, dan kewenangan pegawai. Misalnya, bila kata sandi telanjur dimasukkan pada tautan palsu, langkah pertama adalah segera mengganti kata sandi melalui kanal resmi, lalu melapor kepada unit TI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Pelindungan Data Pribadi dan Etika Digital",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pelindungan Data Pribadi dan Etika Digital",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pegawai mengolah banyak data dan dokumen elektronik setiap hari. Bagian ini membahas cara menjaga data pribadi, memastikan keaslian dokumen elektronik, dan menghormati hak cipta karya digital."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Data Pribadi menurut UU Pelindungan Data Pribadi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "UU Pelindungan Data Pribadi membagi data pribadi menjadi dua jenis."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Jenis",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "Data pribadi spesifik",
+                  "Data kesehatan, data biometrik, data genetika, catatan kejahatan, data anak, dan data keuangan pribadi"
+                ],
+                [
+                  "Data pribadi umum",
+                  "Nama lengkap, jenis kelamin, kewarganegaraan, agama, status perkawinan, dan data pribadi yang dikombinasikan untuk mengenali seseorang"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Instansi berkedudukan sebagai pengendali data pribadi apabila menentukan tujuan dan melakukan kendali atas pemrosesan data pribadi, misalnya dinas yang mengelola data penerima layanannya. Pihak yang hanya memproses data atas nama pengendali, misalnya penyedia layanan penyimpanan data, berkedudukan sebagai prosesor data pribadi. Pengendali wajib menjaga kerahasiaan dan keamanan data selama pemrosesan, dan bila terjadi kegagalan pelindungan data pribadi, pengendali wajib memberitahukannya secara tertulis kepada pemilik data dan lembaga yang berwenang paling lambat 3 × 24 jam."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap orang dilarang mengungkapkan data pribadi yang bukan miliknya secara melawan hukum, dan pelanggarannya dapat dipidana. Larangan ini berlaku pula ketika niatnya baik, misalnya menyebarkan identitas seseorang “agar warga waspada”."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Menjaga Data dalam Pekerjaan Sehari-hari"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebocoran data pribadi sering terjadi tanpa sengaja. Tabel berikut memuat situasi yang sering terjadi beserta cara menjaganya."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Situasi",
+                "Cara Menjaga Data"
+              ],
+              "baris": [
+                [
+                  "Data korban, pelapor, atau terlapor beredar dan akan diteruskan ke grup percakapan",
+                  "Tidak meneruskan; informasi diserahkan hanya kepada pihak berwenang melalui jalur resmi"
+                ],
+                [
+                  "Berbagi layar dalam rapat daring",
+                  "Menutup aplikasi pribadi dan berkas lain, lalu membagikan jendela dokumen yang diperlukan saja"
+                ],
+                [
+                  "Mengirim berkas berisi data warga",
+                  "Memakai kanal resmi instansi dan membatasi penerima pada pihak yang berwenang"
+                ],
+                [
+                  "Memakai layanan kecerdasan buatan umum",
+                  "Tidak memasukkan data pribadi warga atau dokumen rahasia instansi"
+                ],
+                [
+                  "Perangkat kerja hilang atau dicuri",
+                  "Segera melapor kepada atasan dan unit teknologi informasi agar akses dapat diblokir"
+                ],
+                [
+                  "Mencetak dokumen berisi data pribadi",
+                  "Segera mengambil hasil cetakan dan tidak meninggalkannya di mesin cetak bersama"
+                ]
+              ]
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tanda Tangan Elektronik dan Keaslian Dokumen"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "UU Informasi dan Transaksi Elektronik mengakui tanda tangan elektronik sebagai tanda tangan yang sah bila memenuhi persyaratan, antara lain hanya dikuasai penanda tangan dan setiap perubahan setelah penandatanganan dapat diketahui. Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik membedakan tanda tangan elektronik tersertifikasi, yang dibuat melalui penyelenggara sertifikasi elektronik, dan tanda tangan elektronik tidak tersertifikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tanda tangan elektronik tersertifikasi dapat diperiksa keasliannya melalui aplikasi atau layanan verifikasi yang disediakan penyelenggaranya. Hasil verifikasi menunjukkan siapa penanda tangannya dan apakah dokumen berubah setelah ditandatangani. Gambar tanda tangan yang ditempel pada dokumen tidak dapat diverifikasi dengan cara itu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hak Cipta Karya Digital"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar, foto, ikon, musik, dan video yang tersedia di internet tetap dilindungi Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta. Karya yang mudah diunduh tidak berarti bebas dipakai. Memotret layar atau mengunduh gambar berbayar tanpa membelinya termasuk memakai karya tanpa izin."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karya digital dapat dipakai secara sah melalui tiga cara:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1. membeli lisensinya atau memakai koleksi yang sudah dilanggan instansi;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. memakai karya berlisensi bebas atau domain publik sesuai syarat lisensinya;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. mengutip untuk keperluan pendidikan, penelitian, atau penyusunan laporan dengan menyebutkan sumbernya, sepanjang tidak merugikan kepentingan wajar pencipta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pencantuman sumber tidak otomatis membuat pemakaian karya menjadi sah. Cara ketiga merupakan pengecualian dalam Pasal 44 UU Hak Cipta yang hanya berlaku untuk keperluan tertentu, seperti pendidikan, penelitian, penulisan karya ilmiah, dan penyusunan laporan, serta tidak boleh merugikan kepentingan wajar pencipta. Gambar yang dipakai sekadar untuk memperindah tampilan presentasi atau publikasi instansi, bukan sebagai bahan yang dibahas, tetap memerlukan lisensi atau harus berlisensi bebas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penerapan dalam Soal TKP"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Soal etika digital sering muncul dalam situasi rapat daring, grup percakapan, atau penyusunan bahan presentasi. Contoh sebaran nilai ketika Anda harus berbagi layar dua menit sebelum rapat, sementara aplikasi percakapan pribadi masih terbuka, adalah sebagai berikut."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nilai",
+                "Bentuk Opsi",
+                "Alasan"
+              ],
+              "baris": [
+                [
+                  "5",
+                  "Menutup aplikasi percakapan, lalu membagikan jendela dokumen saja",
+                  "Privasi terjaga dan tampilan yang dibagikan terkendali"
+                ],
+                [
+                  "4",
+                  "Menutup semua aplikasi lain, lalu membagikan seluruh layar",
+                  "Aman, tetapi belum memakai fitur berbagi jendela"
+                ],
+                [
+                  "3",
+                  "Mematikan notifikasi dan membiarkan aplikasi percakapan terbuka di balik dokumen",
+                  "Risiko berkurang, tetapi isi percakapan masih dapat terlihat"
+                ],
+                [
+                  "2",
+                  "Meminta rekan lain yang membagikan layar",
+                  "Menghindari tugas dan merepotkan rekan"
+                ],
+                [
+                  "1",
+                  "Langsung membagikan seluruh layar karena waktu mendesak",
+                  "Mengabaikan risiko kebocoran"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pola yang sama berlaku pada situasi lain. Data korban yang akan disebar ke grup tidak diteruskan dan hanya diserahkan kepada pihak berwenang, sedangkan menyebarkannya “agar warga waspada” bernilai 1. Dokumen dengan tanda tangan elektronik janggal diverifikasi dan dilaporkan, sedangkan memprosesnya langsung bernilai 1. Usul memotret gambar berbayar dijawab dengan mengajak memakai gambar yang legal, sedangkan menyetujui usul itu bernilai 1."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jebakan.** Alasan yang terdengar baik, seperti “agar warga waspada” atau “waktunya mendesak”, sering ditempelkan pada opsi bernilai 1. Niat baik tidak membenarkan penyebaran data pribadi atau pelanggaran hak cipta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Literasi Informasi Digital",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Literasi Informasi Digital",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi menyebar jauh lebih cepat daripada upaya memeriksanya. Pegawai ASN diharapkan menyaring informasi yang belum jelas kebenarannya sebelum meneruskannya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Jenis Informasi Keliru"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi keliru yang beredar di media digital lazim dibedakan menjadi tiga jenis."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Jenis",
+                "Ciri",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "Misinformasi",
+                  "Informasi salah yang disebarkan tanpa niat menipu",
+                  "Warga meneruskan jadwal pendaftaran yang sudah kedaluwarsa karena mengira masih berlaku"
+                ],
+                [
+                  "Disinformasi",
+                  "Informasi salah yang sengaja dibuat untuk menipu atau merugikan",
+                  "Tautan pendaftaran bantuan palsu yang dibuat untuk mengumpulkan data KTP"
+                ],
+                [
+                  "Malinformasi",
+                  "Informasi benar yang disebarkan untuk merugikan pihak lain",
+                  "Menyebarkan alamat atau riwayat kesehatan seseorang untuk mempermalukannya"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Hoaks biasanya memancing emosi, memakai judul yang provokatif, tidak menyebutkan sumber yang dapat diperiksa, dan mendorong pembaca segera meneruskannya. Pasal 28 ayat (3) UU Informasi dan Transaksi Elektronik, sebagaimana diubah dengan Undang-Undang Nomor 1 Tahun 2024, melarang setiap orang dengan sengaja menyebarkan informasi elektronik yang diketahuinya memuat pemberitahuan bohong dan menimbulkan kerusuhan di masyarakat. Informasi yang belum terverifikasi belum tentu memenuhi unsur tersebut. Meskipun begitu, meneruskan informasi sebelum memeriksanya tetap berisiko. Bila informasi itu ternyata bohong, penerusnya ikut memperluas dampaknya, dan informasi yang menyerang kehormatan atau membuka data pribadi orang lain dapat terkena ketentuan hukum lain."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Langkah Verifikasi Informasi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi yang belum jelas kebenarannya diperiksa dengan langkah berikut:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1. memeriksa sumber pertama, misalnya situs atau akun resmi instansi yang disebut;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. memeriksa tanggal informasi, karena berita lama sering diedarkan ulang;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. membandingkan dengan sumber resmi lain atau media yang kredibel;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4. memeriksa alamat tautan, karena situs palsu sering meniru nama situs resmi;"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5. memeriksa layanan cek fakta bila informasinya sudah ramai beredar."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pesan Berantai yang Meminta Data Pribadi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pesan berantai yang mengajak warga mendaftar bantuan, lowongan kerja, atau hadiah melalui tautan dan meminta foto KTP atau kartu keluarga termasuk modus pengumpulan data yang sering dipakai pelaku penipuan. Langkah yang tepat adalah memeriksa informasi itu ke situs resmi instansi yang disebut, menyampaikan hasilnya kepada warga di grup, dan mengingatkan warga yang telanjur mengisi agar waspada terhadap penyalahgunaan datanya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bila pemeriksaan membutuhkan waktu, imbauan singkat agar warga menahan diri mengisi data dapat disampaikan lebih dahulu. Imbauan itu belum menyelesaikan masalah sebelum hasil pemeriksaan disampaikan kepada warga."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perundungan Siber"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perundungan siber, misalnya menyebarkan berita palsu, foto, atau tangkapan layar untuk mempermalukan seseorang, sering dianggap candaan. Tindakan itu merugikan korban dan dapat melanggar hukum. Sikap yang tepat adalah tidak ikut menyebarkan, mengingatkan pelaku, dan mendukung korban, termasuk membantunya melapor bila diperlukan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penerapan dalam Soal TKP"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Soal literasi informasi biasanya menempatkan Anda sebagai anggota atau pengurus grup percakapan yang menerima pesan berantai. Contoh sebaran nilai ketika Anda ketua RT dan pesan tentang pendaftaran bantuan sosial melalui tautan meminta foto KTP adalah sebagai berikut."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nilai",
+                "Bentuk Opsi",
+                "Alasan"
+              ],
+              "baris": [
+                [
+                  "5",
+                  "Memeriksa informasi itu ke situs resmi dinas sosial, lalu menyampaikan hasilnya kepada warga di grup",
+                  "Diverifikasi ke sumber resmi dan diluruskan"
+                ],
+                [
+                  "4",
+                  "Mengingatkan warga agar tidak mengisi data pribadi sebelum sumbernya jelas",
+                  "Mencegah risiko, tetapi kebenarannya belum dipastikan"
+                ],
+                [
+                  "3",
+                  "Meminta admin grup menghapus pesan itu",
+                  "Menahan sebaran, tetapi warga yang telanjur mengisi tidak mendapat penjelasan"
+                ],
+                [
+                  "2",
+                  "Menunggu warga lain memastikan kebenarannya",
+                  "Pasif, padahal data warga terus berisiko"
+                ],
+                [
+                  "1",
+                  "Meneruskan pesan itu ke grup lain agar lebih banyak warga mendapat kesempatan",
+                  "Ikut menyebarkan informasi yang belum terverifikasi"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada soal hoaks yang menyangkut instansi sendiri, opsi bernilai 5 memeriksa ke sumber resmi lalu meluruskannya. Pada soal perundungan siber, opsi bernilai 5 tidak ikut menyebarkan, mengingatkan pelaku, dan mendukung korban."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jebakan.** Opsi yang mengingatkan warga agar berhati-hati terlihat paling aman. Nilainya 4 karena kebenaran informasi belum diperiksa, sehingga warga tetap tidak tahu apakah program itu benar ada. Imbauan tetap berguna sebagai langkah awal, tetapi opsi yang berhenti pada imbauan belum memberi kepastian kepada warga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Akurasi Data dan Hasil Teknologi",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Akurasi Data dan Hasil Teknologi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Data menjadi dasar keputusan, laporan, dan layanan. Data yang keliru, walaupun hanya satu angka, dapat menimbulkan keputusan yang salah dan merugikan warga."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Data yang Akurat dan Dapat Dipertanggungjawabkan"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Undang-Undang Nomor 28 Tahun 2026 tentang Satu Data Indonesia menata data pemerintah agar akurat, mutakhir, terpadu, dapat dipertanggungjawabkan, dan dapat dibagipakaikan antarinstansi. Tujuan itu tercapai bila setiap pegawai yang mengolah data bekerja dengan teliti, memakai sumber data resmi, dan menelusuri setiap kejanggalan sebelum data dipakai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Ketika Data Berbeda"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbedaan data sering muncul, misalnya angka di dasbor berbeda dengan rekap manual, atau hasil ekspor berubah format sehingga sebagian isian bergeser. Langkah yang tepat adalah menelusuri sumber selisihnya, misalnya perbedaan periode, data ganda, atau kesalahan input, lalu memperbaikinya dan mencatat penyebabnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Memilih angka yang terlihat “lebih aman” atau lebih sesuai harapan tanpa verifikasi merupakan tindakan keliru. Melaporkan kedua angka kepada atasan tanpa menelusurinya juga belum tuntas, karena pekerjaan memeriksa hanya dipindahkan kepada orang lain."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hasil Aplikasi Otomatis"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Aplikasi pengubah suara menjadi teks, penerjemah otomatis, dan kecerdasan buatan mempercepat pekerjaan, tetapi hasilnya dapat keliru pada angka, nama, istilah teknis, atau konteks. Hasil itu tetap dipakai untuk efisiensi, lalu diperiksa ulang sebelum dikirim. Bagian yang paling perlu dicocokkan adalah angka, nama orang, nama tempat, dan kesimpulan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penerapan dalam Soal TKP"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Soal akurasi data biasanya menggambarkan hasil teknologi yang tampak rapi tetapi mengandung kekeliruan. Contoh sebaran nilai ketika notulen rapat anggaran dibuat dengan aplikasi pengubah suara dan beberapa angka serta nama peserta tertulis keliru adalah sebagai berikut."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nilai",
+                "Bentuk Opsi",
+                "Alasan"
+              ],
+              "baris": [
+                [
+                  "5",
+                  "Memakai hasil aplikasi, lalu mencocokkan angka dan nama dengan rekaman serta daftar hadir",
+                  "Efisien dan akurat"
+                ],
+                [
+                  "4",
+                  "Memakai hasil aplikasi dan meminta peserta mengoreksi setelah notulen dibagikan",
+                  "Efisien, tetapi tanggung jawab akurasi dialihkan"
+                ],
+                [
+                  "3",
+                  "Kembali menulis notulen secara manual",
+                  "Akurat, tetapi menolak teknologi yang membantu"
+                ],
+                [
+                  "2",
+                  "Mengirim hasil aplikasi apa adanya dengan catatan bahwa isinya mungkin keliru",
+                  "Mengetahui kesalahan, tetapi tidak memperbaikinya"
+                ],
+                [
+                  "1",
+                  "Langsung mengirim hasil aplikasi karena tampilannya sudah rapi",
+                  "Mengabaikan akurasi data anggaran"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada soal data yang berbeda antara dasbor dan rekap manual, opsi bernilai 5 menelusuri sumber selisihnya sebelum data dipakai, sedangkan memilih angka yang “lebih aman” tanpa verifikasi bernilai rendah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jebakan.** Kembali ke cara manual terdengar paling teliti. Nilainya menengah karena teknologi tetap bermanfaat bila hasilnya diperiksa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Istilah yang Perlu Dibedakan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Istilah yang Perlu Dibedakan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Beberapa istilah dalam materi ini tampak mirip, tetapi kedudukannya berbeda. Tabel berikut memetakan pasangan istilah yang mudah tertukar."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Pasangan Istilah",
+                "Perbedaan Pokok"
+              ],
+              "baris": [
+                [
+                  "Mengabaikan ancaman dan melaporkan ancaman",
+                  "Mengabaikan hanya melindungi diri sendiri; melaporkan membuat unit teknologi informasi dapat menutup celah bagi semua pegawai."
+                ],
+                [
+                  "Meminjamkan akun dan mengajukan akses",
+                  "Meminjamkan akun membuat aktivitas orang lain tercatat atas nama pemilik akun; mengajukan akses memberi setiap pegawai hak sesuai tugasnya."
+                ],
+                [
+                  "Berbagi seluruh layar dan berbagi jendela",
+                  "Berbagi seluruh layar menampilkan semua yang terbuka; berbagi jendela hanya menampilkan dokumen yang dipilih."
+                ],
+                [
+                  "Tanda tangan elektronik tersertifikasi dan gambar tanda tangan",
+                  "Tanda tangan tersertifikasi dapat diverifikasi penanda tangan dan keutuhan dokumennya; gambar tanda tangan tidak dapat diverifikasi dengan cara itu."
+                ],
+                [
+                  "Karya yang dapat diunduh dan karya yang boleh dipakai",
+                  "Karya yang dapat diunduh belum tentu boleh dipakai; karya boleh dipakai bila lisensinya dimiliki, berlisensi bebas, atau dikutip sesuai ketentuan."
+                ],
+                [
+                  "Misinformasi dan disinformasi",
+                  "Misinformasi disebarkan tanpa niat menipu; disinformasi sengaja dibuat untuk menipu atau merugikan."
+                ],
+                [
+                  "Menahan sebaran dan meluruskan informasi",
+                  "Menahan sebaran menghentikan penyebaran; meluruskan informasi menyampaikan hasil verifikasi kepada pihak yang terdampak."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Analisis Contoh Kasus dan Solusi Ideal",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Analisis Contoh Kasus dan Solusi Ideal",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kasus berikut menerapkan keamanan akun, pelindungan data, literasi informasi, dan akurasi data dalam satu hari kerja."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kasus"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laras adalah pengelola data di dinas sosial sebuah kabupaten. Pagi itu ia menerima surel yang mengatasnamakan unit teknologi informasi, meminta ia mengganti kata sandi melalui tautan sebelum pukul 12.00 karena akun akan dinonaktifkan. Alamat pengirimnya berbeda satu huruf dari alamat resmi. Tidak lama kemudian, rekan satu tim meminjam akun Laras karena akses akunnya sendiri belum aktif. Siang harinya, di grup percakapan warga tempat tinggalnya, beredar pesan tentang pendaftaran bantuan sosial melalui tautan yang meminta foto KTP. Pesan itu menyebut nama dinas sosial tempat Laras bekerja. Sore harinya, Laras menemukan jumlah penerima bantuan di dasbor berbeda 40 orang dari rekap manual yang akan dilaporkan kepada pimpinan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Analisis"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Surel mengatasnamakan unit TI.** Alamat pengirim yang berbeda dan batas waktu yang mendesak merupakan ciri <i>phishing</i>. Surel serupa kemungkinan dikirim ke pegawai lain."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Permintaan meminjam akun.** Aktivitas rekan akan tercatat atas nama Laras. Masalah akses rekan perlu diselesaikan melalui pengajuan akses resmi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Pesan berantai di grup warga.** Pesan itu menyangkut instansi Laras dan meminta data pribadi. Warga yang telanjur mengisi berisiko menjadi korban penyalahgunaan data."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Selisih data penerima bantuan.** Laporan kepada pimpinan menjadi dasar keputusan. Selisih 40 orang perlu ditelusuri sebelum salah satu angka dipakai."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Solusi Ideal"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laras tidak membuka tautan dalam surel, mengonfirmasinya kepada unit teknologi informasi melalui nomor resmi, lalu melaporkannya agar seluruh pegawai diperingatkan. Ia menolak meminjamkan akun dengan sopan dan membantu rekannya mengajukan aktivasi akses. Laras memeriksa situs resmi dinas sosial, memastikan tidak ada pendaftaran melalui tautan itu, lalu menyampaikan hasilnya di grup warga dan meminta warga yang telanjur mengisi agar waspada. Sebelum melapor kepada pimpinan, Laras menelusuri selisih data, menemukan penyebabnya, dan memperbaiki laporan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keempat langkah itu memperlihatkan pola yang sama, dan pola ini pula yang menandai opsi bernilai 5 dalam soal TKP: memverifikasi ke sumber resmi, lalu bertindak agar orang lain ikut terlindungi atau mendapat informasi yang benar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Rangkuman Cepat",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tabel Situasi dan Tindakan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Tabel berikut merangkum penerapan keamanan dan literasi digital dalam situasi yang sering muncul."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Situasi",
+                "Tindakan Tepat",
+                "Tindakan Keliru"
+              ],
+              "baris": [
+                [
+                  "Surel mencurigakan meminta mengganti kata sandi",
+                  "Tidak membuka tautan, mengonfirmasi ke unit TI melalui kontak resmi, lalu melaporkan",
+                  "Mengikuti tautan, atau membukanya untuk melihat tampilan"
+                ],
+                [
+                  "Rekan meminjam akun atau kata sandi",
+                  "Menolak dengan sopan dan menyarankan mengajukan akses sendiri",
+                  "Meminjamkan sekali saja"
+                ],
+                [
+                  "Data korban atau terlapor akan disebar di grup",
+                  "Tidak menyebarkan dan menyerahkan hanya kepada pihak berwenang melalui jalur resmi",
+                  "Menyebarkan agar warga waspada"
+                ],
+                [
+                  "Berbagi layar dalam rapat daring",
+                  "Menutup aplikasi pribadi dan membagikan jendela dokumen saja",
+                  "Langsung membagikan seluruh layar"
+                ],
+                [
+                  "Dokumen dengan tanda tangan elektronik janggal",
+                  "Memverifikasi keasliannya dan melaporkan kepada atasan atau unit terkait",
+                  "Langsung memproses"
+                ],
+                [
+                  "Rekan mengusulkan memotret gambar berbayar",
+                  "Mengajak memakai gambar berlisensi atau berlisensi bebas",
+                  "Menyetujui usul"
+                ],
+                [
+                  "Pesan berantai meminta data pribadi warga",
+                  "Memeriksa ke situs resmi, menyampaikan hasilnya, dan memperingatkan warga yang telanjur mengisi",
+                  "Meneruskan ke grup lain"
+                ],
+                [
+                  "Berita palsu dipakai untuk mempermalukan rekan",
+                  "Tidak ikut menyebarkan, mengingatkan pelaku, dan mendukung korban",
+                  "Ikut meneruskan sebagai candaan"
+                ],
+                [
+                  "Data dasbor berbeda dengan rekap manual",
+                  "Menelusuri sumber selisih sebelum data dipakai",
+                  "Memilih angka yang terlihat lebih aman"
+                ],
+                [
+                  "Hasil aplikasi otomatis mengandung kekeliruan",
+                  "Memakai hasilnya lalu memeriksa ulang angka dan nama sebelum dikirim",
+                  "Mengirim apa adanya"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Poin Kunci",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "1. Keamanan informasi mencakup kerahasiaan, keutuhan, dan ketersediaan, dan setiap pegawai ikut menjaganya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. Akun kerja bersifat pribadi; kata sandi dan kode verifikasi tidak diberikan kepada siapa pun."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. Pesan <i>phishing</i> mengatasnamakan pihak resmi, memakai alamat yang mirip, menciptakan rasa terdesak, dan meminta membuka tautan atau data rahasia."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4. Menghadapi ancaman digital: jangan buka, verifikasi melalui kontak resmi, lalu laporkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "5. Data pribadi orang lain tidak boleh diungkapkan secara melawan hukum, walaupun niatnya baik."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "6. Tanda tangan elektronik tersertifikasi dapat diverifikasi; dokumen yang janggal diverifikasi dan dilaporkan sebelum diproses."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "7. Karya digital yang dapat diunduh belum tentu boleh dipakai. Gunakan karya berlisensi atau berlisensi bebas; mencantumkan sumber saja tidak cukup kecuali pemakaiannya memenuhi pengecualian dalam undang-undang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "8. Literasi digital berarti memverifikasi ke sumber resmi, lalu meluruskan informasi kepada pihak yang terdampak."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "9. Data yang berbeda ditelusuri sumber selisihnya, dan hasil aplikasi otomatis diperiksa sebelum dipakai."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kiat Menentukan Tanggapan yang Paling Tepat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Situasi keamanan dan literasi digital dalam TKP diukur dengan nilai 1 sampai 5 untuk setiap pilihan tanggapan. Empat pertanyaan berikut membantu menimbang tanggapan sebelum memilih:"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "1. Apakah informasi, dokumen, atau data sudah diverifikasi ke sumber resmi?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "2. Apakah data pribadi dan akses akun tetap terjaga?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "3. Apakah tindakan itu juga melindungi orang lain, misalnya dengan melapor atau meluruskan informasi?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "4. Apakah teknologi tetap dimanfaatkan, dengan hasil yang diperiksa?"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tingkatan tanggapan pada materi keamanan dan literasi digital dapat dipetakan sebagai berikut."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Nilai",
+                "Ciri Tanggapan",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "5",
+                  "Memverifikasi ke sumber resmi, lalu melaporkan atau meluruskan agar orang lain ikut terlindungi",
+                  "Mengonfirmasi surel ke unit TI lalu melapor; memeriksa pesan berantai ke situs resmi lalu menyampaikan hasilnya; mencocokkan hasil aplikasi dengan rekaman"
+                ],
+                [
+                  "4",
+                  "Aman dan peduli, tetapi belum memverifikasi atau belum melapor ke pihak yang berwenang",
+                  "Mengingatkan rekan agar tidak membuka tautan; mengingatkan warga agar tidak mengisi data; meminta peserta mengoreksi notulen"
+                ],
+                [
+                  "3",
+                  "Melindungi diri sendiri atau menahan masalah tanpa tindak lanjut",
+                  "Menghapus surel mencurigakan; meminta admin menghapus pesan; kembali ke cara manual"
+                ],
+                [
+                  "2",
+                  "Pasif, menunda, atau sudah mengambil risiko kecil",
+                  "Membuka tautan untuk melihat tampilan; menunggu orang lain memastikan; mengirim hasil dengan catatan mungkin keliru"
+                ],
+                [
+                  "1",
+                  "Membocorkan data, terjebak penipuan, atau ikut menyebarkan informasi keliru",
+                  "Mengikuti tautan <i>phishing</i>; menyebarkan data korban; meneruskan pesan berantai; memotret gambar berbayar"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pola tersebut memiliki satu pembeda utama. Tanggapan yang paling tepat tidak berhenti pada melindungi diri sendiri. Tanggapan itu memverifikasi, lalu bertindak agar celah tertutup dan informasi yang benar sampai kepada orang lain."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Keamanan dan Literasi Digital",
+        "teks": ""
+      },
+      {
+        "judul": "Keamanan Akun dan Ancaman Rekayasa Sosial",
+        "teks": ""
+      },
+      {
+        "judul": "Pelindungan Data Pribadi dan Etika Digital",
+        "teks": ""
+      },
+      {
+        "judul": "Literasi Informasi Digital",
+        "teks": ""
+      },
+      {
+        "judul": "Akurasi Data dan Hasil Teknologi",
+        "teks": ""
+      },
+      {
+        "judul": "Istilah yang Perlu Dibedakan",
+        "teks": ""
+      },
+      {
+        "judul": "Analisis Contoh Kasus dan Solusi Ideal",
+        "teks": ""
+      },
+      {
+        "judul": "Rangkuman Cepat",
+        "teks": ""
+      }
+    ],
+    "pesan": "Keamanan digital dijaga melalui kebiasaan sehari-hari setiap pegawai. Akun dan kata sandi tidak dipinjamkan, pesan mencurigakan diverifikasi dan dilaporkan, data pribadi warga tidak disebarkan walaupun dengan niat baik, dokumen elektronik diperiksa keasliannya, dan karya digital dipakai sesuai ketentuan hak cipta. Literasi digital menuntut sikap yang sama terhadap informasi dan data. Informasi yang belum jelas diperiksa ke sumber resmi lalu diluruskan, data yang berbeda ditelusuri sebelum dipakai, dan hasil aplikasi otomatis diperiksa sebelum dikirim. Prinsip yang sama menjadi pegangan saat menimbang kelima opsi dalam soal TKP."
+  }
+}

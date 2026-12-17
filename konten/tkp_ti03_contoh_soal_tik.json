@@ -1,0 +1,632 @@
+{
+  "meta": {
+    "judul": "Contoh Soal TIK",
+    "subtes": "Tes Karakteristik Pribadi",
+    "nama_file": "SKD - TKP - Contoh Soal TIK",
+    "sumber": "https://docs.google.com/document/d/1CZi3aTYWxulxIVn1Mtwq8qFeVq7lT6C59N-HdLbvPIQ/edit",
+    "lewati_kosong": true,
+    "bagian": "soal",
+    "id_katalog": "tkp-ti03"
+  },
+  "peta_subtes": {
+    "judul": "Tes Karakteristik Pribadi",
+    "subjudul": "Peta Materi Subtes TKP",
+    "kartu": [
+      {
+        "judul": "Pelayanan Publik",
+        "deskripsi": "Standar, prosedur, dan pelayanan prima",
+        "ikon": "presenter"
+      },
+      {
+        "judul": "Jejaring Kerja",
+        "deskripsi": "Kemitraan eksternal dan kerja sama tim",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Sosial Budaya",
+        "deskripsi": "Adaptasi dan menghargai keberagaman",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "TIK",
+        "deskripsi": "Pemanfaatan teknologi dan keamanan digital",
+        "ikon": "grafik"
+      },
+      {
+        "judul": "Profesionalisme",
+        "deskripsi": "Tanggung jawab, integritas, dan etika kerja",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Anti-Radikalisme",
+        "deskripsi": "Toleransi, demokrasi, dan penolakan kekerasan",
+        "ikon": "roket"
+      }
+    ],
+    "aktif": 3
+  },
+  "pendahuluan": {
+    "paragraf": [],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": []
+  },
+  "materi": [
+    {
+      "subbab": "Tips Pengerjaan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tips Pengerjaan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Kenali hal yang diuji sebelum membaca opsi.** Soal TIK biasanya menguji kesediaan memakai dan memanfaatkan teknologi, atau kehati-hatian menjaga keamanan dan kebenaran informasi. Petunjuknya ada di narasi, misalnya aplikasi baru, tautan mencurigakan, atau pesan berantai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Tandai fasilitas resmi yang disebut dalam narasi.** Panduan yang sudah dibagikan, platform kerja bersama resmi, unit teknologi informasi, atau situs resmi instansi menjadi petunjuk arah opsi bernilai 5."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Urutkan kelima opsi dari yang paling tuntas.** Semua opsi bernilai 1 sampai 5. Opsi bernilai 5 memanfaatkan teknologi secara aman dan menindaklanjuti masalah sampai orang lain ikut terlindungi, sedangkan opsi bernilai 1 menolak teknologi, membocorkan data, atau ikut menyebarkan informasi keliru."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Ukur opsi dari isinya.** Opsi yang terdengar paling hati-hati, misalnya kembali ke cara manual atau menghapus pesan, belum tentu bernilai 5. Periksa apakah opsi itu memakai teknologi yang tersedia dan menutup masalah bagi semua pihak."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Cara Cepat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Soal situasional tindakan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Pakai fasilitas resmi disertai aturan main.** Pada masalah kerja sama tim, opsi bernilai 5 memakai platform resmi dan menyepakati cara pakainya. Memakai platform tanpa kesepakatan bernilai 4, dan penertiban secara manual bernilai 3."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**2. Verifikasi, lalu laporkan atau luruskan.** Pada surel mencurigakan atau pesan berantai, opsi bernilai 5 memeriksa ke sumber resmi lalu melapor atau menyampaikan hasilnya. Mengingatkan rekan atau warga bernilai 4, dan menghapus pesan saja bernilai 3."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**3. Lindungi data walaupun waktunya mendesak.** Alasan waktu yang sempit sering ditempelkan pada opsi bernilai 1. Pada soal berbagi layar, opsi bernilai 5 menutup tab atau aplikasi yang memuat data lain, lalu membagikan tab atau jendela materi saja."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Soal situasional sikap",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Terima masukan, lalu belajar sendiri.** Sikap bernilai 5 menerima kritik tentang keterampilan digital dan langsung mempelajari fitur yang tersedia. Meminta bantuan rekan bernilai 4, perbaikan sebagian bernilai 3, membela diri bernilai 2, dan bertahan dengan cara lama bernilai 1."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Soal pandangan terhadap isu",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**1. Lihat teknologi sebagai alat bantu.** Pandangan bernilai 5 menilai teknologi mempercepat layanan dan memberi pegawai ruang untuk menangani pekerjaan yang memerlukan pertimbangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**2. Turunkan nilai dukungan yang bersyarat atau menunda.** Dukungan dengan syarat pelatihan bernilai 4, uji coba terbatas bernilai 3, penolakan yang bersandar pada anggapan tentang keinginan warga bernilai 2, dan usul pembatalan bernilai 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Contoh Soal",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 1",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Atasan mengembalikan rekap kehadiran bulanan yang Anda susun karena dua angka totalnya keliru. Selama ini Anda menjumlahkan angka dengan kalkulator, lalu mengetik hasilnya satu per satu di lembar kerja. Atasan menyarankan Anda memakai rumus otomatis yang tersedia di aplikasi lembar kerja itu. Bagaimana sikap Anda?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya membetulkan dua angka yang keliru, lalu menghitung rekap berikutnya dengan kalkulator secara lebih teliti.",
+            "B": "Saya tetap menjumlahkan dengan kalkulator karena cara itu sudah biasa saya pakai dan hasilnya lebih saya yakini.",
+            "C": "Saya menerima saran itu dan meminta rekan yang mahir aplikasi itu membuatkan rumus untuk rekap berikutnya.",
+            "D": "Saya menerima saran itu dan mempelajari rumus penjumlahan di aplikasi tersebut untuk rekap berikutnya.",
+            "E": "Saya menjelaskan kepada atasan bahwa ketelitian menghitung lebih penting daripada cara menyusun rekapnya."
+          },
+          "kunci": "D",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Sikap adaptif terhadap masukan tentang keterampilan digital"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** dua angka total keliru, menjumlahkan dengan kalkulator, rumus otomatis tersedia di aplikasi"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**D**",
+                  "**5**",
+                  "Kekeliruan muncul karena angka dihitung di luar aplikasi lalu diketik ulang. Rumus penjumlahan sudah tersedia di aplikasi yang Anda pakai, sehingga Anda dapat mempelajarinya sendiri tanpa menunggu pelatihan. Setelah rumus dipakai, total dihitung langsung dari data dan rekap berikutnya tidak bergantung pada ketelitian mengetik ulang."
+                ],
+                [
+                  "**C**",
+                  "**4**",
+                  "Menerima saran dan meminta bantuan rekan membuat rekap berikutnya lebih akurat. Keterampilan Anda sendiri tidak bertambah, sehingga setiap kali rumus perlu diubah Anda tetap bergantung pada orang lain."
+                ],
+                [
+                  "**A**",
+                  "**3**",
+                  "Dua angka yang keliru memang dibetulkan. Cara menghitung yang menjadi sumber kekeliruan tidak berubah, sehingga kesalahan serupa masih mungkin terulang pada rekap berikutnya."
+                ],
+                [
+                  "**E**",
+                  "**2**",
+                  "Ketelitian memang penting, sehingga alasan ini terdengar masuk akal. Saran atasan dibantah, padahal kekeliruan itu justru menunjukkan bahwa cara menghitung perlu diubah."
+                ],
+                [
+                  "**B**",
+                  "**1**",
+                  "Rasa yakin pada cara yang sudah biasa dipakai terdengar wajar. Saran atasan diabaikan, padahal kekeliruan baru saja terjadi dengan cara itu dan fitur yang lebih andal sudah tersedia."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Untuk masukan tentang keterampilan digital, pilih sikap yang menerima masukan dan langsung mempelajari fitur yang tersedia. Meminta rekan membuatkan bernilai 4, memperbaiki sebagian bernilai 3, membela diri bernilai 2, dan bertahan dengan cara lama bernilai 1."
+            }
+          ],
+          "nilai": {
+            "D": 5,
+            "A": 3,
+            "B": 1,
+            "C": 4,
+            "E": 2
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 2",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pukul 13.00 Anda menerima surel atas nama bagian kepegawaian. Isinya meminta Anda memperbarui data rekening gaji melalui tautan terlampir sebelum pukul 15.00 agar gaji bulan depan tidak tertunda. Alamat pengirimnya berakhiran .com, bukan domain resmi instansi Anda. Apa yang Anda lakukan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya membuka tautan itu untuk memastikan halamannya milik bagian kepegawaian, tetapi tidak mengisi data apa pun.",
+            "B": "Saya menanyakan surel itu ke bagian kepegawaian melalui nomor resmi kantor, lalu melaporkannya ke unit TI.",
+            "C": "Saya mengisi data rekening melalui tautan itu sebelum pukul 15.00 agar pembayaran gaji bulan depan tidak tertunda.",
+            "D": "Saya menghapus surel itu karena alamat pengirimnya tidak memakai domain resmi instansi tempat saya bekerja.",
+            "E": "Saya mengabaikan surel itu dan mengingatkan rekan satu bagian agar tidak mengisi data melalui tautan yang sama."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Keamanan akun dan data, pengenalan phishing, pelaporan ancaman digital"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** atas nama bagian kepegawaian, data rekening gaji, tenggat pukul 15.00, alamat berakhiran .com"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**B**",
+                  "**5**",
+                  "Tenggat yang mendesak, ancaman gaji tertunda, dan alamat di luar domain resmi merupakan ciri phishing. Anda memastikan kebenarannya melalui nomor resmi tanpa menyentuh tautan, lalu melapor ke unit TI. Laporan itu memungkinkan unit TI memblokir pengirim dan memperingatkan pegawai lain yang mungkin menerima surel serupa."
+                ],
+                [
+                  "**E**",
+                  "**4**",
+                  "Rekan satu bagian ikut terlindungi, sehingga opsi ini aman dan peduli. Unit TI tidak mengetahui serangan itu, sehingga pegawai di bagian lain belum terlindungi."
+                ],
+                [
+                  "**D**",
+                  "**3**",
+                  "Menghapus surel didasari pengamatan yang benar dan melindungi Anda sendiri. Tidak ada pihak lain yang mengetahui ancaman itu, sehingga pegawai lain yang menerimanya tetap berisiko."
+                ],
+                [
+                  "**A**",
+                  "**2**",
+                  "Tidak mengisi data terdengar cukup hati-hati. Membuka tautan mencurigakan sudah berisiko karena halaman palsu dapat memasang program jahat atau merekam data perangkat."
+                ],
+                [
+                  "**C**",
+                  "**1**",
+                  "Menghindari gaji tertunda terdengar bertanggung jawab. Data rekening justru diserahkan kepada pengirim yang alamatnya tidak resmi, sehingga data Anda dan sistem instansi terancam."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pada ancaman digital, cari opsi yang memverifikasi melalui kontak resmi tanpa membuka tautan, lalu melaporkannya. Menghapus atau mengabaikan surel bernilai menengah karena celahnya belum tertutup bagi pegawai lain."
+            }
+          ],
+          "nilai": {
+            "B": 5,
+            "A": 2,
+            "C": 1,
+            "D": 3,
+            "E": 4
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 3",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda guru sekaligus pengelola grup percakapan orang tua murid. Di grup beredar pesan pendaftaran beasiswa daerah melalui tautan yang meminta foto kartu keluarga dan nomor rekening orang tua. Beberapa orang tua sudah mengisinya dan mengajak yang lain segera mendaftar. Apa yang Anda lakukan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menghapus pesan itu dari grup sebagai pengelola agar tidak ada lagi orang tua yang mengisi tautannya.",
+            "B": "Saya meneruskan pesan itu ke grup kelas lain agar lebih banyak murid berkesempatan memperoleh beasiswa.",
+            "C": "Saya mengingatkan orang tua di grup agar tidak mengirim data apa pun sebelum ada kejelasan dari sekolah.",
+            "D": "Saya menunggu pengumuman resmi dari dinas pendidikan sebelum menanggapi pesan yang beredar di grup.",
+            "E": "Saya memeriksa informasi beasiswa itu ke laman dinas pendidikan, lalu menyampaikan hasilnya di grup."
+          },
+          "kunci": "E",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Literasi informasi digital, pesan berantai yang meminta data pribadi"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** pengelola grup, beasiswa daerah, foto kartu keluarga dan nomor rekening, beberapa orang tua sudah mengisi"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**E**",
+                  "**5**",
+                  "Informasi diperiksa ke sumber resmi, lalu hasilnya disampaikan kepada orang tua. Orang tua yang belum mengisi memperoleh kepastian, dan orang tua yang telanjur mengisi mengetahui bahwa data kartu keluarga dan rekening mereka perlu diwaspadai."
+                ],
+                [
+                  "**C**",
+                  "**4**",
+                  "Peringatan ini mencegah orang tua lain menyerahkan data. Kebenaran informasinya belum diperiksa, sehingga orang tua tetap tidak tahu apakah beasiswa itu benar ada."
+                ],
+                [
+                  "**A**",
+                  "**3**",
+                  "Menghapus pesan menahan sebaran dan sesuai peran pengelola grup. Orang tua yang telanjur mengisi tidak mendapat penjelasan tentang risiko yang mereka hadapi."
+                ],
+                [
+                  "**D**",
+                  "**2**",
+                  "Menunggu pengumuman resmi terdengar berhati-hati. Selama menunggu, orang tua lain terus mengisi tautan, padahal Anda dapat memeriksa laman resmi saat itu juga."
+                ],
+                [
+                  "**B**",
+                  "**1**",
+                  "Niatnya membantu murid memperoleh beasiswa. Anda justru ikut menyebarkan informasi yang belum terverifikasi dan memperluas jangkauan pengumpulan data."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pada pesan berantai yang meminta data pribadi, pilih opsi yang memeriksa ke sumber resmi lalu menyampaikan hasilnya. Mengingatkan saja bernilai 4, menghapus pesan bernilai 3, menunggu bernilai 2, dan meneruskan pesan bernilai 1."
+            }
+          ],
+          "nilai": {
+            "E": 5,
+            "A": 3,
+            "B": 1,
+            "C": 4,
+            "D": 2
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 4",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda anggota panitia pelatihan yang mendata 200 peserta dengan saling mengirim lampiran lembar kerja melalui surel. Akibatnya, beberapa nama tercatat ganda dan perubahan satu anggota tertimpa perubahan anggota lain. Instansi menyediakan lembar kerja daring resmi yang dapat disunting bersama dan menyimpan riwayat perubahan. Apa yang Anda lakukan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya memindahkan data peserta ke lembar kerja daring resmi, lalu mengirim tautannya kepada seluruh panitia.",
+            "B": "Saya menyarankan panitia mencantumkan nama pengirim pada setiap lampiran agar asal perubahan mudah dilacak.",
+            "C": "Saya mengajak panitia beralih ke lembar kerja daring resmi dan menyepakati kolom milik tiap anggota.",
+            "D": "Saya mengolah data peserta di salinan saya sendiri dan tidak lagi memakai lampiran kiriman panitia lain.",
+            "E": "Saya mengusulkan satu anggota panitia menjadi pengelola tunggal yang menggabungkan semua lampiran."
+          },
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kolaborasi digital dengan platform resmi dan aturan pakai bersama"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** lampiran lembar kerja melalui surel, nama ganda, perubahan tertimpa, lembar kerja daring resmi"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**C**",
+                  "**5**",
+                  "Nama ganda dan perubahan yang tertimpa berasal dari cara kerja panitia. Lembar kerja daring resmi menyatukan data dalam satu berkas, dan kesepakatan tentang kolom milik tiap anggota mencegah anggota saling menimpa pekerjaan. Riwayat perubahan juga membantu panitia melacak data yang berubah."
+                ],
+                [
+                  "**A**",
+                  "**4**",
+                  "Langkahnya tepat dan langsung memakai fasilitas resmi. Tanpa kesepakatan pembagian kolom, anggota panitia masih bisa menyunting bagian yang sama atau kembali mengirim lampiran."
+                ],
+                [
+                  "**E**",
+                  "**3**",
+                  "Pengelola tunggal memang membuat penggabungan lebih tertib. Cara ini bertumpu pada kerja manual satu orang dan tidak memanfaatkan penyuntingan bersama yang sudah tersedia."
+                ],
+                [
+                  "**B**",
+                  "**2**",
+                  "Nama pengirim membantu menelusuri asal perubahan. Data tetap tersebar di banyak lampiran, sehingga nama ganda dan perubahan yang tertimpa belum teratasi."
+                ],
+                [
+                  "**D**",
+                  "**1**",
+                  "Salinan sendiri terlihat aman bagi pekerjaan Anda. Panitia justru kehilangan satu data bersama, dan jumlah versi yang berbeda makin bertambah."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pada masalah kerja sama tim, pilih opsi yang memakai platform resmi dan disertai kesepakatan cara pakai. Memindahkan data tanpa kesepakatan bernilai 4, dan penertiban secara manual bernilai 3."
+            }
+          ],
+          "nilai": {
+            "C": 5,
+            "A": 4,
+            "B": 2,
+            "D": 1,
+            "E": 3
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 5",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Anda menjadi narasumber sosialisasi layanan daring kepada warga melalui rapat video. Di peramban Anda, selain tab materi presentasi, masih terbuka tab surel kantor dan tab daftar data pemohon. Moderator meminta Anda mulai membagikan layar sekarang. Apa yang Anda lakukan?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menutup tab surel dan data pemohon, lalu membagikan tab materi saja kepada peserta.",
+            "B": "Saya mematikan notifikasi surel, lalu membagikan jendela peramban dengan tab materi berada di depan.",
+            "C": "Saya langsung membagikan seluruh layar agar warga tidak menunggu terlalu lama untuk melihat materi.",
+            "D": "Saya menutup tab surel dan data pemohon, lalu membagikan seluruh layar komputer kepada peserta.",
+            "E": "Saya meminta moderator membagikan materi dari komputernya karena tab di komputer saya belum dirapikan."
+          },
+          "kunci": "A",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kerahasiaan data saat berbagi layar dalam rapat daring"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** narasumber, tab surel kantor, tab daftar data pemohon, membagikan layar sekarang"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**A**",
+                  "**5**",
+                  "Tab yang memuat surel kantor dan data pemohon ditutup, lalu hanya tab materi yang dibagikan. Warga hanya melihat bahan sosialisasi, walaupun ada pemberitahuan atau jendela lain yang muncul selama sesi berlangsung."
+                ],
+                [
+                  "**D**",
+                  "**4**",
+                  "Menutup tab surel dan data pemohon membuat layar bersih dari data yang perlu dijaga. Seluruh layar tetap dibagikan, sehingga pemberitahuan atau jendela yang terbuka kemudian masih dapat terlihat peserta."
+                ],
+                [
+                  "**B**",
+                  "**3**",
+                  "Mematikan notifikasi mengurangi risiko pesan muncul di tengah sesi. Jendela peramban tetap dibagikan, sehingga nama tab data pemohon terlihat dan isinya terbuka bila tab tergeser."
+                ],
+                [
+                  "**E**",
+                  "**2**",
+                  "Meminta moderator membagikan materi terdengar praktis. Anda menyerahkan tugas narasumber kepada orang lain, padahal masalahnya dapat diatasi sendiri dalam beberapa detik."
+                ],
+                [
+                  "**C**",
+                  "**1**",
+                  "Tidak membuat warga menunggu terdengar wajar. Membagikan seluruh layar tanpa persiapan dapat memperlihatkan surel kantor dan data pemohon kepada semua peserta."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pada soal berbagi layar, pilih opsi yang menutup tab atau aplikasi berisi data lain dan membagikan tab atau jendela materi saja. Opsi yang merapikan layar tetapi tetap membagikan seluruh layar bernilai 4."
+            }
+          ],
+          "nilai": {
+            "A": 5,
+            "B": 3,
+            "C": 1,
+            "D": 4,
+            "E": 2
+          }
+        },
+        {
+          "tipe": "contoh_soal",
+          "judul": "Soal 6",
+          "soal": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dinas tempat Anda bekerja berencana memakai aplikasi kecerdasan buatan untuk memilah dan merangkum aduan warga dari kanal daring sebelum diteruskan ke bidang terkait. Beberapa pegawai pengelola aduan khawatir peran mereka tidak lagi dibutuhkan. Bagaimana pandangan Anda terhadap rencana tersebut?"
+            }
+          ],
+          "opsi": {
+            "A": "Saya menilai aplikasi itu bermanfaat asalkan pegawai lebih dahulu dilatih untuk mengoperasikan dan mengawasinya.",
+            "B": "Saya menilai aplikasi itu mempercepat pemilahan, sedangkan pegawai memeriksa hasilnya dan menangani kasus rumit.",
+            "C": "Saya menilai aplikasi itu belum diperlukan karena warga lebih percaya aduannya dibaca langsung oleh petugas.",
+            "D": "Saya menilai rencana itu sebaiknya dibatalkan karena dapat mengurangi kebutuhan akan pegawai pengelola aduan.",
+            "E": "Saya menilai aplikasi itu sebaiknya diuji coba secara terbatas dahulu sebelum dipakai untuk seluruh aduan."
+          },
+          "kunci": "B",
+          "pembahasan": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Konsep:** Kecerdasan buatan sebagai alat bantu yang diawasi manusia"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Kata kunci:** memilah dan merangkum aduan, kanal daring, pegawai pengelola aduan khawatir"
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Opsi",
+                "Poin",
+                "Pembahasan"
+              ],
+              "baris": [
+                [
+                  "**B**",
+                  "**5**",
+                  "Pandangan ini menempatkan aplikasi sebagai alat bantu. Aduan yang banyak dipilah lebih cepat, sedangkan pegawai memeriksa hasil pemilahan dan menangani kasus yang memerlukan penilaian manusia. Kekhawatiran pegawai terjawab karena peran mereka bergeser ke pekerjaan yang lebih menuntut pertimbangan."
+                ],
+                [
+                  "**A**",
+                  "**4**",
+                  "Pelatihan merupakan syarat yang wajar dan menunjukkan kesiapan mengelola teknologi. Dukungannya masih bergantung pada syarat itu, dan manfaat bagi penanganan aduan warga belum menjadi pertimbangan utama."
+                ],
+                [
+                  "**E**",
+                  "**3**",
+                  "Uji coba terbatas terdengar hati-hati. Soal tidak menyebut risiko keamanan atau kesiapan yang belum teruji, sehingga uji coba lebih banyak menunda manfaat bagi warga."
+                ],
+                [
+                  "**C**",
+                  "**2**",
+                  "Kepercayaan warga terdengar sebagai alasan yang berpihak pada pengguna layanan. Penilaian itu bersandar pada anggapan, padahal aduan tetap ditangani petugas setelah dipilah."
+                ],
+                [
+                  "**D**",
+                  "**1**",
+                  "Melindungi pekerjaan pegawai terdengar peduli kepada rekan. Teknologi yang mempercepat penanganan aduan justru ditolak demi kepentingan internal."
+                ]
+              ],
+              "lebar": [
+                1.0,
+                1.0,
+                12.0
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Pada pandangan tentang teknologi baru, pilih pandangan yang melihat teknologi sebagai alat bantu yang tetap diawasi pegawai. Dukungan bersyarat bernilai 4, uji coba yang menunda bernilai 3, dan penolakan bernilai paling rendah."
+            }
+          ],
+          "nilai": {
+            "B": 5,
+            "A": 4,
+            "C": 2,
+            "D": 1,
+            "E": 3
+          }
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [],
+    "pesan": ""
+  }
+}

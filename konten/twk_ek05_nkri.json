@@ -1,0 +1,644 @@
+{
+  "meta": {
+    "judul": "NKRI",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK Empat Konsensus Kebangsaan - NKRI",
+    "sumber": "https://docs.google.com/document/d/1y4Ww1kgTWWdoXfOI25smEhyjBADZtjLO-2MzVSqOdCU/edit",
+    "subjudul": "Empat Konsensus Kebangsaan, TWK SKD CPNS 2027",
+    "id_katalog": "twk-ek05"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 3
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Bayangkan pasokan kebutuhan pokok sebuah kabupaten kepulauan bergantung pada jadwal kapal dari luar daerah. Ketika jadwal pengiriman terancam terputus, pemerintah kabupaten mengetahui kebutuhan warganya, sedangkan penyelenggaraan trayek melibatkan pemerintah pusat dan operator kapal. Bagaimana masing-masing pihak dapat bertindak agar warga tetap memperoleh pasokan?",
+      "Keutuhan Negara Kesatuan Republik Indonesia (NKRI) terlihat dalam hubungan antardaerah, akses terhadap layanan, dan kemampuan pemerintah bekerja sesuai kewenangannya. Bab ini membahas dasar konstitusional negara kesatuan, wilayah kepulauan, otonomi daerah, serta cara menjaga persatuan di tengah perbedaan dan tantangan."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "bentuk negara kesatuan, bentuk pemerintahan republik, kedaulatan rakyat, dan prinsip negara hukum menurut UUD NRI 1945."
+      },
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "karakter Indonesia sebagai negara kepulauan serta hubungan antara keutuhan wilayah, konektivitas, dan tujuan negara."
+      },
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "urusan pemerintahan absolut, konkuren, dan umum serta menerapkan pembagian tersebut pada kasus pusat dan daerah."
+      },
+      {
+        "level": "",
+        "kko": "Menganalisis",
+        "teks": "peran integrasi nasional, mengenali ancaman berdasarkan dampaknya, dan menjelaskan penanganan yang sesuai dengan kebutuhan warga serta kewenangan lembaga."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Pemetaan Inti Materi",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pemetaan Inti Materi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gagasan utama. NKRI menyatukan wilayah dan masyarakat yang beragam dalam satu negara. Otonomi daerah memungkinkan layanan disesuaikan dengan kebutuhan setempat, sementara hubungan pusat dan daerah tetap mengikuti konstitusi dan undang-undang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata kunci. Negara kesatuan, republik, negara hukum, negara kepulauan, otonomi, urusan pemerintahan, dan integrasi nasional."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Contoh kasus nyata. Pemerintah Kabupaten Natuna berkoordinasi dengan Kementerian Perhubungan tentang kelanjutan jalur distribusi Tol Laut saat ada potensi jeda layanan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Bentuk negara, pemerintahan, dan kedaulatan",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Bentuk negara, pemerintahan, dan kedaulatan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pasal 1 ayat (1) UUD NRI 1945 menyatakan, “Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.” Negara kesatuan menjelaskan hubungan antara negara dan daerah. Republik menjelaskan bentuk pemerintahannya. Kedaulatan rakyat dan negara hukum dijelaskan lebih lanjut masing-masing pada ayat (2) dan ayat (3)."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Konsep",
+                "Makna dalam NKRI",
+                "Dasar UUD"
+              ],
+              "baris": [
+                [
+                  "**Negara kesatuan**",
+                  "Indonesia merupakan satu negara. Daerah menjalankan kewenangan di dalam NKRI sesuai undang-undang.",
+                  "Pasal 1 ayat (1)"
+                ],
+                [
+                  "**Republik**",
+                  "Jabatan kepala negara diisi melalui mekanisme konstitusional. Presiden dan Wakil Presiden dipilih langsung oleh rakyat sebagai pasangan.",
+                  "Pasal 1 ayat (1) dan Pasal 6A"
+                ],
+                [
+                  "**Kedaulatan rakyat**",
+                  "Rakyat memegang kedaulatan. Pelaksanaannya mengikuti UUD, antara lain melalui pemilu dan lembaga perwakilan.",
+                  "Pasal 1 ayat (2)"
+                ],
+                [
+                  "**Negara hukum**",
+                  "Kewenangan pemerintah, tindakan pejabat, dan perlindungan hak warga tunduk pada hukum.",
+                  "Pasal 1 ayat (3)"
+                ],
+                [
+                  "**Keutuhan bentuk negara**",
+                  "Dalam prosedur perubahan UUD, bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah.",
+                  "Pasal 37 ayat (5)"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam negara kesatuan, provinsi dan kabupaten atau kota menjalankan kewenangan di dalam satu negara. Dalam negara federal, konstitusi membagi kekuasaan pemerintahan antara pemerintah federal dan negara bagian. Luasnya kewenangan suatu provinsi saja belum cukup untuk menyimpulkan bentuk negara. Lihat kedudukan provinsi itu dalam konstitusi dan sumber kewenangannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemilihan Presiden dan Wakil Presiden merupakan salah satu cara menjalankan kedaulatan rakyat dalam sistem republik Indonesia. Setelah terpilih, pejabat tetap dibatasi oleh UUD dan hukum. Misalnya, pemberian izin oleh pemerintah memerlukan dasar kewenangan, prosedur, dan kriteria yang berlaku bagi pihak yang dilayani."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Indonesia pernah menggunakan bentuk federal pada masa Republik Indonesia Serikat (RIS). Undang-Undang Nomor 7 Tahun 1950 mengubah Konstitusi Sementara RIS menjadi Undang-Undang Dasar Sementara Republik Indonesia yang berlaku sejak 17 Agustus 1950. Peristiwa itu menandai kembalinya Indonesia ke bentuk negara kesatuan. Dalam UUD NRI 1945 yang berlaku, bentuk NKRI dilindungi Pasal 37 ayat (5)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Wilayah negara dan Wawasan Nusantara",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Wilayah negara dan Wawasan Nusantara",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pasal 25A UUD NRI 1945 menegaskan bahwa NKRI adalah negara kepulauan yang berciri Nusantara. Batas dan hak atas wilayahnya ditetapkan dengan undang-undang. Artinya, pulau, perairan, dan ruang udara dipahami sebagai satu kesatuan sesuai aturan yang berlaku. Laut menjadi jalur yang menghubungkan warga, barang, dan layanan antarpulau."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sejarah gagasan negara kepulauan antara lain dapat ditelusuri ke Deklarasi Djuanda pada 13 Desember 1957. Deklarasi itu menegaskan pentingnya memandang perairan di sekitar dan di antara pulau sebagai bagian dari satu kesatuan. Indonesia kemudian mengesahkan Konvensi Perserikatan Bangsa-Bangsa tentang Hukum Laut 1982 melalui Undang-Undang Nomor 17 Tahun 1985."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Menurut Undang-Undang Nomor 43 Tahun 2008 tentang Wilayah Negara, wilayah negara adalah ruang kedaulatan Indonesia. Wilayah yurisdiksi berada di luar wilayah negara dan memberi Indonesia hak atau kewenangan tertentu sesuai hukum nasional dan internasional. Misalnya, hak mengelola sumber daya di Zona Ekonomi Eksklusif (ZEE) berbeda dari kedaulatan negara atas laut teritorial."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Kategori",
+                "Ruang lingkup",
+                "Contoh penerapan"
+              ],
+              "baris": [
+                [
+                  "**Wilayah negara**",
+                  "Daratan, perairan pedalaman, perairan kepulauan, dan laut teritorial, termasuk dasar laut serta tanah di bawahnya dan ruang udara di atasnya.",
+                  "Kedaulatan di wilayah berlaku sesuai hukum, termasuk ketentuan pelayaran."
+                ],
+                [
+                  "**Wilayah yurisdiksi**",
+                  "Ruang di luar wilayah negara yang mencakup ZEE, landas kontinen, dan zona tambahan. Indonesia memiliki hak berdaulat atau kewenangan tertentu sesuai rezimnya.",
+                  "Pengelolaan sumber daya perikanan di ZEE sesuai ketentuan."
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Wawasan Nusantara adalah cara pandang yang melihat bangsa dan wilayah Indonesia sebagai satu kesatuan di tengah keragamannya. Penerapannya dapat terlihat dalam kerja sama antarpulau, penyediaan layanan di wilayah perbatasan, dan jaringan distribusi yang menjangkau pulau kecil."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Konektivitas berarti orang atau barang dapat bergerak hingga tujuan yang dibutuhkan. Jika kapal besar hanya sampai di pelabuhan penghubung, layanan antarwilayah masih memerlukan angkutan lanjutan, jadwal yang tersambung, dan pelabuhan yang dapat melayani bongkar muat. Hubungan itu membantu menjelaskan mengapa jumlah trayek saja belum menunjukkan akses seluruh warga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Tujuan dan fungsi negara dalam kerangka NKRI",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tujuan dan fungsi negara dalam kerangka NKRI",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Alinea keempat Pembukaan UUD NRI 1945 menunjukkan arah kerja negara. Perlindungan, kesejahteraan, pendidikan, dan kontribusi bagi ketertiban dunia adalah tujuan. Peraturan, lembaga, anggaran, pelayanan, serta pengawasan merupakan sarana untuk mencapainya."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Tujuan negara",
+                "Fungsi yang mendukung",
+                "Contoh penerapan"
+              ],
+              "baris": [
+                [
+                  "**Melindungi bangsa dan tanah air**",
+                  "Menetapkan aturan, menjaga keamanan dan keselamatan, serta melindungi hak warga.",
+                  "Layanan perlindungan warga dan pengelolaan kawasan perbatasan."
+                ],
+                [
+                  "**Memajukan kesejahteraan umum**",
+                  "Mengalokasikan anggaran dan mengatur penyediaan layanan serta kebutuhan dasar.",
+                  "Perbaikan distribusi bahan pokok ke wilayah terpencil."
+                ],
+                [
+                  "**Mencerdaskan kehidupan bangsa**",
+                  "Menyediakan layanan pendidikan dan mengawasi pemenuhannya.",
+                  "Akses pendidikan dasar yang dapat dijangkau warga antarpulau."
+                ],
+                [
+                  "**Ikut melaksanakan ketertiban dunia**",
+                  "Menjalankan kerja sama internasional dan mendukung perdamaian sesuai hukum.",
+                  "Kontribusi Indonesia pada penyelesaian sengketa melalui jalur damai."
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbedaan tujuan dan fungsi dapat dilihat dalam pembangunan layanan pendidikan. Tujuannya mencerdaskan kehidupan bangsa. Fungsinya terlihat dalam penetapan kebijakan, penganggaran, penyediaan sekolah, dan pengawasan penggunaan dana. Keberhasilannya dilihat dari akses dan mutu pembelajaran warga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Otonomi daerah dan pembagian urusan",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Otonomi daerah dan pembagian urusan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pasal 18 ayat (1) UUD NRI 1945 menyatakan bahwa NKRI dibagi atas provinsi, lalu provinsi dibagi atas kabupaten dan kota. Setiap daerah tersebut mempunyai pemerintahan daerah. Pemerintahan daerah mengatur dan mengurus urusan menurut asas otonomi dan tugas pembantuan sebagaimana ditentukan dalam Pasal 18."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Otonomi daerah adalah hak, wewenang, dan kewajiban daerah otonom mengatur urusan pemerintahan dan kepentingan masyarakat setempat dalam sistem NKRI. Pasal 18 ayat (5) menjamin pelaksanaan otonomi seluas-luasnya, dengan pengecualian terhadap urusan yang ditentukan undang-undang sebagai kewenangan pemerintah pusat. Jadi, kebutuhan setempat dapat dijawab dengan kebijakan daerah dalam batas kewenangannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Frasa “dibagi atas” menunjukkan bahwa daerah berada di dalam satu kesatuan negara. Pasal 18A mengatur hubungan kewenangan dengan memperhatikan kekhususan dan keragaman daerah. Hubungan keuangan, pelayanan umum, dan pemanfaatan sumber daya antara pusat dan daerah juga harus diatur secara adil dan selaras berdasarkan undang-undang."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Mekanisme",
+                "Makna",
+                "Contoh untuk membedakan"
+              ],
+              "baris": [
+                [
+                  "**Desentralisasi**",
+                  "Pemerintah pusat menyerahkan urusan kepada daerah otonom berdasarkan asas otonomi.",
+                  "Kabupaten mengelola pendidikan dasar sesuai pembagian urusan."
+                ],
+                [
+                  "**Dekonsentrasi**",
+                  "Pusat melimpahkan sebagian wewenang kepada pelaksana yang ditentukan, termasuk gubernur sebagai wakil pusat atau instansi vertikal.",
+                  "Kantor perwakilan kementerian melayani urusan pusat di daerah sesuai kewenangannya."
+                ],
+                [
+                  "**Tugas pembantuan**",
+                  "Pusat menugaskan daerah otonom menjalankan sebagian urusan pusat, atau provinsi menugaskan kabupaten atau kota menjalankan sebagian urusan provinsi.",
+                  "Kabupaten melaksanakan sebagian urusan provinsi sesuai penugasan dan melaporkan pelaksanaannya."
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, sebagaimana telah diubah, membagi urusan pemerintahan menjadi absolut, konkuren, dan umum. Urusan konkuren yang diserahkan kepada daerah menjadi dasar penyelenggaraan otonomi. Untuk menentukan pelaksana sebuah program, periksa bidang, suburusan, dan aturan pembagiannya."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Jenis urusan",
+                "Kewenangan atau sifat",
+                "Bidang atau contoh"
+              ],
+              "baris": [
+                [
+                  "**Absolut**",
+                  "Sepenuhnya kewenangan pusat. Pelaksana di daerah dapat dilibatkan melalui dekonsentrasi.",
+                  "Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama."
+                ],
+                [
+                  "**Konkuren wajib, pelayanan dasar**",
+                  "Bagian yang menjadi kewenangan daerah berkaitan dengan layanan dasar warga.",
+                  "Pendidikan, kesehatan, pekerjaan umum dan penataan ruang, perumahan rakyat dan kawasan permukiman, ketenteraman dan ketertiban umum serta pelindungan masyarakat, dan sosial."
+                ],
+                [
+                  "**Konkuren wajib, di luar pelayanan dasar**",
+                  "Tetap menjadi urusan wajib sesuai pembagian kewenangan, dengan lingkup di luar kategori pelayanan dasar.",
+                  "Antara lain tenaga kerja, lingkungan hidup, administrasi kependudukan dan pencatatan sipil, perhubungan, koperasi dan UMKM, serta kebudayaan."
+                ],
+                [
+                  "**Konkuren pilihan**",
+                  "Diselenggarakan sesuai potensi daerah dan pembagian kewenangan.",
+                  "Kelautan dan perikanan, pariwisata, pertanian, kehutanan, energi dan sumber daya mineral, perdagangan, perindustrian, serta transmigrasi."
+                ],
+                [
+                  "**Pemerintahan umum**",
+                  "Wewenang Presiden sebagai kepala pemerintahan. Gubernur dan bupati atau wali kota melaksanakannya di wilayah masing-masing.",
+                  "Pembinaan wawasan kebangsaan, kerukunan dan persatuan, penanganan konflik sosial, serta koordinasi antarinstansi."
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Satu bidang konkuren dapat melibatkan lebih dari satu tingkat pemerintahan. Misalnya, dalam pembagian umum bidang pendidikan, kabupaten atau kota mengelola pendidikan dasar, provinsi mengelola pendidikan menengah, dan pusat mengelola pendidikan tinggi. Rincian pembagian suburusan terdapat dalam lampiran undang-undang dan perlu dibaca bersama ketentuan sektoral."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Standar Pelayanan Minimal (SPM) menjelaskan jenis dan mutu pelayanan dasar yang berhak diperoleh warga secara minimal. Standar nasional memberi ukuran yang sama, sedangkan cara untuk menjangkau warga dapat disesuaikan dengan keadaan daerah. Sebagai contoh, jadwal layanan keliling dapat mengikuti jadwal kapal setempat sambil tetap memenuhi standar layanan yang berlaku."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pembagian urusan mengikuti lingkup kewenangan. Politik luar negeri merupakan urusan absolut pusat. Daerah dapat bekerja sama dengan pemerintah daerah atau lembaga di luar negeri sesuai kewenangan dan prosedur yang berlaku. Kerja sama teknis seperti pengembangan pariwisata berbeda dari membuka hubungan diplomatik atas nama negara."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peraturan Pemerintah Nomor 28 Tahun 2018 tentang Kerja Sama Daerah dan Peraturan Menteri Dalam Negeri Nomor 25 Tahun 2020 mengatur jalur kerja sama daerah dengan pihak luar negeri. Jika dua daerah di Indonesia berbagi fasilitas, perjanjian kerja sama dapat memperjelas pelaksana, sasaran layanan, pembiayaan, dan cara menyelesaikan masalah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemerintahan daerah dapat membentuk peraturan daerah (Perda) untuk menyelenggarakan otonomi dan tugas pembantuan sesuai Pasal 18 ayat (6). Jika Perda yang berlaku didalilkan bertentangan dengan undang-undang, pengujiannya merupakan kewenangan Mahkamah Agung berdasarkan Pasal 24A ayat (1). Pemerintah daerah dan DPRD juga dapat meninjau atau mengubah Perda menurut prosedur yang berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kekhususan daerah dan masyarakat hukum adat",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Kekhususan daerah dan masyarakat hukum adat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pasal 18B ayat (1) mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa. Ruang kewenangan khususnya ditentukan oleh undang-undang masing-masing. Kekhususan dan keistimewaan merupakan cara mengakomodasi kondisi daerah dalam kerangka NKRI."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Contohnya, Undang-Undang Nomor 11 Tahun 2006 mengatur Pemerintahan Aceh. Undang-Undang Nomor 13 Tahun 2012 mengatur Keistimewaan Daerah Istimewa Yogyakarta, antara lain pada kelembagaan, kebudayaan, pertanahan, tata ruang, dan tata cara pengisian jabatan kepala daerah. Otonomi khusus bagi Papua diatur dalam Undang-Undang Nomor 21 Tahun 2001 sebagaimana telah diubah, antara lain dengan Undang-Undang Nomor 2 Tahun 2021. Perincian di satu daerah tidak dapat diterapkan langsung pada daerah lain."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pasal 18B ayat (2) juga mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak tradisionalnya. Pengakuan itu berlaku sepanjang masyarakatnya masih hidup, sesuai dengan perkembangan masyarakat dan prinsip NKRI, serta diatur dalam undang-undang. Pengakuan suatu komunitas adat dan penetapan status suatu wilayah atau objek hak perlu diperiksa sesuai ketentuan yang mengaturnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Integrasi nasional dan ancaman terhadap keutuhan NKRI",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Integrasi nasional dan ancaman terhadap keutuhan NKRI",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Integrasi nasional adalah proses membangun kesatuan bangsa dari masyarakat yang berbeda latar. Persatuan dapat tumbuh melalui hubungan yang adil, kerja sama lintas kelompok, akses yang setara terhadap layanan, dan kepercayaan pada aturan bersama. Keragaman budaya tetap mendapat ruang dalam hubungan itu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Integrasi dapat tumbuh melalui sarana sosial dan sarana fisik. Bahasa Indonesia membantu warga dari beragam daerah berkomunikasi. Kegiatan budaya bersama membuka kesempatan untuk saling mengenal. Pelabuhan, angkutan antarpulau, dan jaringan layanan membantu warga memperoleh kebutuhan dan berpartisipasi dalam kehidupan bersama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Persatuan kebangsaan menyangkut hubungan antarkelompok. Integrasi wilayah menyangkut keterhubungan penduduk dan layanan antardaerah. Kedua hal tersebut saling memengaruhi. Misalnya, jalur pengiriman yang teratur dapat membuka pasar bagi pelaku usaha pulau kecil dan mengurangi keterisolasian ekonomi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ancaman terhadap NKRI dinilai dari dampak terhadap kedaulatan, keutuhan wilayah, atau keselamatan bangsa. Kekerasan yang bertujuan memisahkan wilayah, intoleransi yang berkembang menjadi pengucilan, disinformasi yang memicu permusuhan, dan kesenjangan layanan yang bertahan lama dapat mengganggu persatuan dengan cara yang berbeda."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Situasi",
+                "Dampak yang perlu dilihat",
+                "Penanganan sesuai masalah"
+              ],
+              "baris": [
+                [
+                  "**Kekerasan yang bertujuan memisahkan wilayah, atau ajakan melakukan kekerasan atas nama ideologi**",
+                  "Risiko pada keselamatan warga, keamanan, dan dalam kasus tertentu keutuhan wilayah.",
+                  "Lindungi warga dan libatkan pihak berwenang sesuai hukum. Tangani keluhan warga melalui jalur yang sah."
+                ],
+                [
+                  "**Intoleransi dan polarisasi berbasis identitas**",
+                  "Pengucilan warga dari layanan atau kegiatan bersama serta melemahnya hubungan sosial.",
+                  "Pulihkan akses yang adil, fasilitasi dialog, dan tindak lanjuti diskriminasi menurut aturan."
+                ],
+                [
+                  "**Disinformasi antarkelompok**",
+                  "Kabar yang salah dapat memicu kecurigaan dan memperbesar konflik.",
+                  "Periksa sumber, luruskan konteks, dan sampaikan informasi yang terverifikasi."
+                ],
+                [
+                  "**Ketimpangan pembangunan dan keterisolasian**",
+                  "Warga sulit menjangkau pasar, layanan dasar, atau saluran partisipasi.",
+                  "Perkuat konektivitas dan layanan berdasarkan kebutuhan wilayah serta ukur hasilnya."
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penanganan mengikuti masalahnya. Hambatan pasokan memerlukan perbaikan jalur distribusi. Ketegangan karena kabar yang belum terbukti perlu ditangani dengan verifikasi dan komunikasi. Kekerasan ditangani oleh pihak berwenang sesuai hukum. Dialog dan pemerataan layanan membantu menangani keluhan warga serta memperkuat kepercayaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam UU Nomor 3 Tahun 2002 tentang Pertahanan Negara, penanganan ancaman militer menempatkan TNI sebagai komponen utama. Untuk ancaman nonmiliter, lembaga pemerintah di luar bidang pertahanan menjadi unsur utama sesuai bentuk dan sifat ancamannya. Kritik terhadap kebijakan, pengaduan warga, atau perbedaan pendapat yang damai dapat disampaikan melalui mekanisme yang sah. Penilaian ancaman memerlukan fakta tentang tindakan dan dampaknya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Bedah Kata Kunci dan Cara Membedakannya",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Bedah Kata Kunci dan Cara Membedakannya",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk negara dan bentuk pemerintahan. Pembagian negara ke daerah berkaitan dengan bentuk kesatuan. Pengisian jabatan kepala negara dan pertanggungjawaban kekuasaan berkaitan dengan republik. Pembatasan tindakan pejabat oleh konstitusi dan peraturan berkaitan dengan negara hukum."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kewenangan dan pelaksanaan. Kewenangan adalah dasar hak suatu pihak untuk bertindak. Pelaksanaan di daerah dapat terjadi karena urusan itu diserahkan kepada daerah, dilimpahkan dalam rangka dekonsentrasi, atau dikerjakan atas penugasan. Kehadiran kepala daerah dalam suatu kegiatan belum menentukan jenis kewenangannya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Konektivitas dan pemerataan. Konektivitas terlihat dari terhubungnya jalur dari asal sampai tujuan. Pemerataan terlihat dari siapa yang dapat menikmati manfaatnya. Jalur kapal yang teratur membuat pelabuhan lebih mudah dijangkau. Agar pasokan merata, distribusi dari pelabuhan juga perlu menjangkau warga yang jauh."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peraturan nasional dan kebutuhan setempat. Ketentuan nasional memberi kerangka yang berlaku bersama. Pemerintah daerah dapat menyesuaikan cara layanan dengan geografi, kebutuhan, atau potensi setempat. Perbedaan perlakuan yang didasarkan pada hambatan nyata, seperti layanan tambahan untuk pulau yang sulit dijangkau, dapat memperluas kesempatan secara adil. Pembatasan berdasarkan asal-usul warga memerlukan penilaian tersendiri terhadap prinsip kesetaraan dan dasar hukumnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Analisis Contoh Kasus dan Solusi Ideal",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Analisis Contoh Kasus dan Solusi Ideal",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kelanjutan layanan Tol Laut Tanjung Priok–Natuna"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada Oktober 2025, Pemerintah Kabupaten Natuna berkoordinasi dengan Direktorat Jenderal Perhubungan Laut Kementerian Perhubungan mengenai keberlanjutan layanan Tol Laut. Jeda antarperiode kontrak berpotensi menghambat pasokan kebutuhan pokok. Pemerintah daerah menyampaikan risiko tersebut dan mengusulkan pengaturan jadwal atau solusi sementara."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Menurut pemberitaan resmi Sekretariat Daerah Kabupaten Natuna pada 28 Oktober 2025, Kementerian Perhubungan menyampaikan rencana memperpanjang kontrak Tol Laut hingga akhir Desember 2025. Kapal alternatif juga dijadwalkan masuk dok pada Desember. Fakta tersebut menjelaskan kebutuhan koordinasi pada masa transisi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Menentukan masalah dan peran",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Masalah langsungnya adalah potensi terputusnya rantai distribusi. Kabupaten dapat menghimpun data kebutuhan, memantau pasokan setempat, dan menyampaikan risiko ke pihak yang mengelola layanan. Dalam konteks kasus ini, Kementerian Perhubungan mengatur penyelenggaraan trayek dan PT Pelayaran Nasional Indonesia (Pelni) menjalankan angkutan sesuai kontrak."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Menilai tindakan dan hasilnya",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penanganan yang sesuai berfokus pada waktu jeda, ketersediaan angkutan pengganti, serta distribusi setelah kapal tiba. Jika solusi hanya memastikan kapal mencapai pelabuhan utama, periksa juga apakah toko, pasar, dan pulau yang bergantung pada angkutan lanjutan tetap memperoleh barang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Untuk menilai hasil, bandingkan frekuensi pelayaran, lama keterlambatan, dan ketersediaan barang sebelum dan sesudah pengaturan jadwal. Data harga dapat membantu menilai dampak bagi warga, tetapi perubahan harga juga bisa dipengaruhi musim, persediaan, dan biaya distribusi darat. Kasus ini menggambarkan risiko dan rencana penanganan. Dampak akhirnya perlu dinilai dengan data pelaksanaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kembali ke persoalan pembuka. Laut menghubungkan wilayah ketika jaringan angkutan dan layanan berjalan sebagai satu kesatuan. Pemerintah pusat dan daerah dapat menjaga hubungan itu dengan saling melengkapi peran, dari pengaturan trayek sampai pemantauan kebutuhan warga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Tabel Rangkuman",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Tabel Rangkuman",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Tabel ini menghubungkan situasi yang ditemui dengan konsep dan dasar yang perlu dipahami."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Situasi",
+                "Konsep penentu",
+                "Dasar atau fokus"
+              ],
+              "baris": [
+                [
+                  "**Kabupaten menyesuaikan jam layanan dengan jadwal kapal.**",
+                  "Otonomi memberi ruang penyesuaian cara layanan dalam kerangka kewenangan dan standar.",
+                  "Pasal 18 dan Pasal 18A"
+                ],
+                [
+                  "**Pemda hendak membuka hubungan diplomatik atas nama negara.**",
+                  "Politik luar negeri merupakan urusan absolut pusat.",
+                  "Pasal 10 UU 23/2014"
+                ],
+                [
+                  "**Dua daerah ingin mengelola layanan lintas batas administratif bersama.**",
+                  "Kerja sama daerah dapat mengatur pelaksanaan layanan dan tanggung jawab masing-masing.",
+                  "PP Nomor 28 Tahun 2018"
+                ],
+                [
+                  "**Perda yang berlaku didalilkan bertentangan dengan UU.**",
+                  "Pengujian peraturan di bawah UU terhadap UU merupakan kewenangan MA.",
+                  "Pasal 24A ayat (1)"
+                ],
+                [
+                  "**Hak tradisional suatu masyarakat hukum adat dibahas dalam kasus.**",
+                  "Periksa pengakuan komunitas dan ketentuan spesifik mengenai objek atau hak yang dibahas.",
+                  "Pasal 18B ayat (2)"
+                ],
+                [
+                  "**Jadwal kapal utama dan angkutan lanjutan tidak tersambung.**",
+                  "Integrasi wilayah bergantung pada keterhubungan layanan hingga warga tujuan.",
+                  "Wawasan Nusantara dan konektivitas"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Pemetaan Inti Materi",
+        "teks": ""
+      },
+      {
+        "judul": "Bentuk negara, pemerintahan, dan kedaulatan",
+        "teks": ""
+      },
+      {
+        "judul": "Wilayah negara dan Wawasan Nusantara",
+        "teks": ""
+      },
+      {
+        "judul": "Tujuan dan fungsi negara dalam kerangka NKRI",
+        "teks": ""
+      },
+      {
+        "judul": "Otonomi daerah dan pembagian urusan",
+        "teks": ""
+      },
+      {
+        "judul": "Kekhususan daerah dan masyarakat hukum adat",
+        "teks": ""
+      },
+      {
+        "judul": "Integrasi nasional dan ancaman terhadap keutuhan NKRI",
+        "teks": ""
+      },
+      {
+        "judul": "Bedah Kata Kunci dan Cara Membedakannya",
+        "teks": ""
+      },
+      {
+        "judul": "Analisis Contoh Kasus dan Solusi Ideal",
+        "teks": ""
+      },
+      {
+        "judul": "Tabel Rangkuman",
+        "teks": ""
+      }
+    ],
+    "pesan": "NKRI menyatukan daerah dan masyarakat yang beragam dalam satu kerangka konstitusional. Bentuk negara kesatuan menjaga keutuhan negara, otonomi memungkinkan daerah merespons kebutuhan setempat, dan hukum membatasi serta mengarahkan tindakan pemerintah. Dalam kasus Natuna, integrasi terlihat dari jalur laut yang menjaga pasokan dan kerja sama antarpihak untuk menjaga keberlanjutan layanan. Bagian contoh soal akan menerapkan konsep ini pada contoh soal tentang kewenangan, konektivitas wilayah, dan persatuan."
+  }
+}

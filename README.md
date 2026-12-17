@@ -10,7 +10,7 @@ Dokumen materi di Google Docs bisa dikonversi otomatis menjadi naskah, lalu diti
 ## Alur kerja
 
 1. **Dokumen → naskah.** Dokumen materi (templat booklet SKD) diunduh sebagai `.docx` dan dikonversi oleh `generator/impor_katalog.py` menjadi `konten/*.json` beserta gambarnya di `konten/media/`.
-2. **Tinjau dan sunting.** Di dasbor web, tim akademik melihat 76 deck TIU (Verbal, Numerik, dan Figural; materi dan contoh soal), mengambil tugas tinjauan, memberi status dan catatan, lalu membuka editor untuk mengubah isi slide dengan pratinjau langsung.
+2. **Tinjau dan sunting.** Di dasbor web, tim akademik melihat deck SKD (TIU, TWK, dan TKP; materi dan contoh soal), mengambil tugas tinjauan, memberi status dan catatan, lalu membuka editor untuk mengubah isi slide dengan pratinjau langsung.
 3. **Ekspor.** Unduh PPTX dari dasbor atau editor. PDF dibuat di Windows lokal (butuh PowerPoint).
 
 ## Cara pakai (baris perintah)
@@ -43,7 +43,7 @@ pip install -r requirements-lokal.txt
 
 ## Situs unduhan statis (tanpa generator)
 
-Folder `situs/` adalah satu halaman unduhan untuk semua aplikasi. Tab di bagian atas memilih aplikasinya: **JadiASN · TIU** (77 deck: 28 Verbal, 42 Numerik termasuk Data & Deret, dan 7 Figural), **JadiOJK · PCAM OJK** (57 deck TKU PCAM OJK: 29 materi dan 28 contoh soal), dan **Cerebrum · UTBK** (254 deck UTBK-SNBT per Bab: 128 materi dan 126 contoh soal). Warna slide dan halaman mengikuti palet aplikasi itu. Setiap materi berbentuk General dengan sampul foto, dalam PPTX dan PDF. Pengunjung memasukkan sandi, memilih aplikasi, lalu mengunduh; tidak ada server atau generator yang berjalan. Tab terakhir yang dipilih diingat, dan tautan bisa langsung menuju satu aplikasi (`…/#ojk`). Slicer **Semua / Materi / Contoh soal** menyaring jenis deck bersama saringan kelompok dan pencarian; pilihannya ikut di alamat (`…/#tiu/soal`, `…/#ojk/materi`). Jenis deck ditentukan `jenis_deck` di `generator/buat_materi.py` dan disimpan sebagai `"jenis"` di `data.json`: deck dengan `bagian: "soal"`, berjudul "Contoh Soal …", atau yang seluruh isinya soal (Figural Serial dan Matriks) dihitung contoh soal.
+Folder `situs/` adalah satu halaman unduhan untuk semua aplikasi. Tab di bagian atas memilih aplikasinya: **JadiASN · SKD** (139 deck: 77 TIU, 44 TWK, dan 18 TKP), **JadiOJK · PCAM OJK** (57 deck TKU PCAM OJK: 29 materi dan 28 contoh soal), dan **Cerebrum · UTBK** (254 deck UTBK-SNBT per Bab: 128 materi dan 126 contoh soal). Warna slide dan halaman mengikuti palet aplikasi itu. Setiap materi berbentuk General dengan sampul foto, dalam PPTX dan PDF. Pengunjung memasukkan sandi, memilih aplikasi, lalu mengunduh; tidak ada server atau generator yang berjalan. Tab terakhir yang dipilih diingat, dan tautan bisa langsung menuju satu aplikasi (`…/#ojk`). Slicer **Semua / Materi / Contoh soal** menyaring jenis deck bersama saringan kelompok dan pencarian; pilihannya ikut di alamat (`…/#tiu/soal`, `…/#ojk/materi`). Jenis deck ditentukan `jenis_deck` di `generator/buat_materi.py` dan disimpan sebagai `"jenis"` di `data.json`: deck dengan `bagian: "soal"`, berjudul "Contoh Soal …", atau yang seluruh isinya soal (Figural Serial dan Matriks) dihitung contoh soal.
 
 Palet platform ada di `generator/palet.py` (warna dari proyek ICON Aplikasi generator, `catalog/brands.json`). Palet mengganti navy dan kuning template di semua bentuk, SVG, dan PNG berwarna brand; foto tidak diubah. Palet `cerebrum` memakai merah bata dan kuning untuk bidang dan judul, dan biru tua (`teks_biasa`) untuk teks isi yang tidak tebal. Generator biasa juga bisa memakainya: `python generator/buat_materi.py naskah.json --tema general --palet jadiasn`.
 
@@ -57,7 +57,7 @@ python generator/buat_situs.py --katalog konten/utbk/katalog.json --template-gen
 
 Setiap perintah membangun satu aplikasi ke `situs/<id>/` (id dari `"aplikasi"` di katalog) dan menambahkan tabnya ke `situs/aplikasi.json`; aplikasi lain tidak tersentuh. Palet diambil dari `"palet"` di katalog. Bawaannya `--tema general` (satu tampilan, jadi halaman tidak menampilkan pilihan). Pakai `--palet tanpa` untuk warna asli template, atau tambahkan `opsi-b` ke `--tema` (dengan `--template-opsi-b "path/Template Referensi Opsi B - Ceria & Membulat.pptx"`) untuk menyediakan Opsi B juga.
 
-Ukuran: TIU sekitar 198 MB, OJK sekitar 142 MB, dan UTBK sekitar 589 MB (254 deck per Bab), jadi seluruh situs sekitar 928 MB. Menurut dokumentasi Vercel (dicek November 2026), batas 100 MB di paket Hobby hanya untuk unggahan lewat CLI; untuk deploy dari GitHub tidak ada batas ukuran tertulis. Yang perlu dijaga adalah kuota 10 GB penyimpanan deployment per tim Hobby: bila terlampaui, deploy baru bisa ditolak sampai deployment lama dihapus.
+Ukuran: SKD sekitar 353 MB (TIU, TWK, TKP), OJK sekitar 142 MB, dan UTBK sekitar 589 MB (254 deck per Bab), jadi seluruh situs sekitar 1,08 GB. Menurut dokumentasi Vercel (dicek November 2026), batas 100 MB di paket Hobby hanya untuk unggahan lewat CLI; untuk deploy dari GitHub tidak ada batas ukuran tertulis. Yang perlu dijaga adalah kuota 10 GB penyimpanan deployment per tim Hobby: bila terlampaui, deploy baru bisa ditolak sampai deployment lama dihapus.
 
 Untuk memperbarui daftar saja (kelompok, tautan dokumen, jenis deck) tanpa membangun deck, jalankan perintah yang sama dengan `--hanya-data`; PowerPoint dan template tidak dibutuhkan.
 
@@ -69,7 +69,7 @@ Deploy di Vercel: buat proyek dari repo yang sama dengan Root Directory = `situs
 
 ## Impor dokumen Google Docs
 
-`konten/katalog.json` mendaftar 46 dokumen TIU di kolom D sheet "Kerangka Course" (Mapping SKD 2027) sebagai 75 deck: kelompok, bab, baris sheet, dan ID dokumen. Untuk membuat ulang naskah setelah dokumen diperbarui:
+`konten/katalog.json` mendaftar 47 dokumen TWK dan TKP (lihat di bawah) dan 46 dokumen TIU di kolom D sheet "Kerangka Course" (Mapping SKD 2027) sebagai 75 deck: kelompok, bab, baris sheet, dan ID dokumen. Untuk membuat ulang naskah setelah dokumen diperbarui:
 
 1. Unduh dokumen sebagai Word (File › Download › Microsoft Word) ke satu folder, beri nama `<doc_id>.docx`.
 2. Jalankan:
@@ -120,6 +120,31 @@ python generator/ekstrak_figural.py --pdf folder_pdf
 ```
 
 `folder_pdf` berisi `<doc_id>.pdf`. Teks dan kunci diambil dari PDF; gambar soal dan pembahasan dipotong dari halaman, jadi opsi A–E ada di dalam gambar dan `opsi` di naskah kosong. Letak potongan mengikuti susunan halaman PDF saat ini; bila PDF diganti, periksa lagi hasil potongannya. PDF tidak punya pendahuluan, tujuan, dan penutup, sehingga naskahnya diberi `"lewati_kosong": true` dan slide itu tidak dibuat sampai isinya dilengkapi.
+
+### Materi TWK dan TKP (JadiASN)
+
+47 dokumen di folder Drive TWK (29: 20 materi, 9 contoh soal) dan TKP (18: 12 materi, 6 contoh soal), **satu dokumen satu deck** kecuali dua dokumen di bawah, ada di `konten/katalog.json` yang sama dengan TIU (id `twk-…` dan `tkp-…`, naskah `konten/twk_*.json` dan `konten/tkp_*.json`). Sampul dan peta materinya diatur di `"subtes_lain"`. Dokumen yang judul berkasnya sudah berlabel ACC diberi `"acc": true`; yang lain dibuat dari versi dokumen per 17 Desember 2026 dan perlu diimpor ulang bila dokumennya berubah.
+
+Dokumen ditulis dengan tiga susunan, jadi setiap entri punya `"kerangka"` yang dipakai `generator/rapikan_skd.py`:
+
+- `umum`: bernomor "3.1 …" (Nasionalisme, Integritas, Bela Negara, semua TKP).
+- `konsensus`: "Isi Uraian Materi", "A. …" (Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika).
+- `bahasa`: "BAB 1. …" (Bahasa Indonesia).
+
+Dua materi Bahasa Indonesia yang panjang dipecah **per Bab** (`generator/pisah_bab.py`, seperti UTBK): Pemahaman Bacaan menjadi 6 deck (`twk-bi01-1` sampai `-6`) dan Kalimat menjadi 11 deck (`twk-bi03-1` sampai `-11`). Dokumennya terdaftar di `"sumber"` katalog; `"pengantar": "pertama"` membuat subbab "Landasan awal" hanya muncul di Bab pertama, dan `"tujuan"` di entri Bab memilih butir tujuan dokumen yang dipakai. Contoh soal keduanya dan Ejaan dan Kebakuan tetap satu deck.
+
+Aturan khususnya:
+
+- Daftar rujukan tidak masuk deck. Rujukan nomor subbab ("pada 3.2.1") diganti nama subbabnya karena nomor tidak tampil di slide.
+- Dokumen tanpa highlight masuk utuh. `"tanpa_tanda": true` memaksanya untuk dokumen yang sorotannya hanya satu tabel atau keterangan gambar (Pancasila, UUD NRI 1945).
+- Judul yang disorot tetapi isinya tidak ("Kaidah 1 – Perincian") membawa isinya sebagai tambahan bertanda.
+- Soal TKP: poin kelima opsi menjadi tabel di pembahasan, urut dari poin tertinggi, dan tandanya "Poin 5: B", bukan "Jawaban B". Importer mencetak "PERIKSA" bila poinnya tidak lengkap 1–5 atau tidak cocok dengan kuncinya.
+
+Template General asli sedang tidak ada di komputer ini. Deck TWK dan TKP memakai template yang disusun ulang dari deck JadiASN (`output/Template JadiASN (disusun ulang).pptx`, tidak ikut repo); hasilnya sudah dibandingkan dengan dua deck lama dan sama. Template itu hanya untuk palet JadiASN dan dipakai dengan:
+
+```bash
+python generator/buat_situs.py --template-general "output/Template JadiASN (disusun ulang).pptx" --template-berwarna --id twk-na01
+```
 
 ### Materi PCAM OJK (JadiOJK)
 

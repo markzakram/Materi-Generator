@@ -347,7 +347,7 @@ def _rapikan_kapital(t):
     if len(huruf) < 6 or not huruf.isupper():
         return t
     return " ".join(w.lower() if w.lower() in _KATA_KECIL else
-                    (w.capitalize() if len(re.sub(r"[^A-Za-z]", "", w)) > 3 else w) for w in t.split())
+                    (w.capitalize() if len(re.sub(r"[^A-Za-z]", "", w)) > 3 or w == "IDE" else w) for w in t.split())
 
 
 def _bersih(judul):
@@ -387,6 +387,9 @@ CATATAN_PRODUKSI = [(re.compile(p), g) for p, g in (
     (r"\s*\(Bukan Subbab Mapping\)", ""),
     (r" pada bank soal internal(?= digunakan)", ""),
     (r"\be-book ini memadukan", "materi ini memadukan"),
+    # TWK Bahasa Indonesia
+    (r"\s*Contoh ini mengikuti pola pada Bab [\d.]+ modul sumber\.", ""),
+    (r"\s*sebagaimana contoh dalam Soal [\d.]+ modul sumber(?=\.)", ""),
 )]
 
 
@@ -875,7 +878,7 @@ class Penyusun:
                     if polos.startswith("↓ ") and blok and blok[-1].get("tingkat") == 2 and blok[-1]["jenis"] == "subjudul":
                         blok[-1] = {k: v for k, v in dict(blok[-1], jenis="sorot").items() if k != "tingkat"}
                     blok.append({"jenis": "sorot", "teks": polos})
-                elif el["tebal"] and len(polos) <= 90:
+                elif el["tebal"] and (len(polos) <= 90 or el.get("judul_pasti")):
                     blok.append({"jenis": "subjudul", "teks": polos.rstrip(":"), "tingkat": 2})
                 elif LANGKAH_KALIMAT.match(polos):  # labelnya saja yang tebal
                     blok.append({"jenis": "paragraf", "teks": re.sub(

@@ -4,9 +4,11 @@ Dipakai impor_katalog.py untuk entri katalog yang punya "sumber" (lihat katalog[
 
 - Subbab yang namanya sama dengan Bab masuk deck Bab itu. Subbab pengantar yang tidak bernama Bab (mis. "Penalaran
   Induktif") ikut di awal setiap deck Bab sesudahnya, sampai ada subbab pengantar berikutnya.
+  "pengantar": "pertama" di katalog["sumber"]: hanya di deck Bab pertama sesudahnya.
 - Subbab "Rangkuman": butir, paragraf, atau baris tabel yang diawali nama Bab masuk deck Bab itu; sisanya ke semua deck.
 - Tujuan pembelajaran: butir berawalan nama Bab ("Generalisasi: membedakan …; menyimpulkan …") masuk deck Bab itu dan
-  dipecah per kata kerja; tanpa awalan, butir dibagi rata menurut urutan Bab.
+  dipecah per kata kerja; tanpa awalan, butir dibagi rata menurut urutan Bab, atau menurut "tujuan" di entri katalog
+  (nomor butir di dokumen, mulai 1).
 - Pendahuluan dan pesan penutup tetap utuh (teksnya membahas seluruh materi); ringkasan penutup berisi subbab deck,
   atau judul bagian di dalam Bab bila deck hanya punya satu subbab.
 - Contoh soal: label soal (nama subbab di samping judul) menentukan Bab; bila label tidak ada, nama Bab di judul soal,
@@ -138,7 +140,7 @@ def bab_soal(contoh, daftar, nomor=None):
     return hasil
 
 
-def bagi(materi, contoh, entri, awalan):
+def bagi(materi, contoh, entri, awalan, pengantar_sekali=False):
     """[(entri katalog, naskah)] untuk setiap entri Bab (materi dan "bagian": "soal") dari satu dokumen."""
     bab_entri = [m for m in entri if m.get("bagian") != "soal"]
     daftar = [kunci(m["bab"]) for m in bab_entri]
@@ -152,6 +154,8 @@ def bagi(materi, contoh, entri, awalan):
             i = daftar.index(k)
             isi[i] += pengantar + [sub] if not isi[i] else [sub]
             baru = True
+            if pengantar_sekali:
+                pengantar = []
         elif k.startswith("rangkuman"):
             rangkuman.append(sub)
         else:
@@ -211,14 +215,17 @@ def bagi(materi, contoh, entri, awalan):
             continue
         n_ = copy.deepcopy(materi)
         n_["materi"] = copy.deepcopy(isi[i])
-        n_["meta"].update(judul=m["bab"], nama_file=nama)
-        n_["tujuan"]["butir"] = _tujuan_bab(materi["tujuan"]["butir"], daftar, i, n)
+        n_["meta"].update(judul=m.get("judul") or m["bab"], nama_file=nama)
+        butir = materi["tujuan"]["butir"]
+        n_["tujuan"]["butir"] = [butir[x - 1] for x in m["tujuan"]] if m.get("tujuan") else _tujuan_bab(butir, daftar, i, n)
         if n_["tujuan"].get("tambahan"):  # catatan 'tujuan di luar highlight' hanya untuk butir Bab ini
             asli = _tujuan_asli(materi["tujuan"]["butir"], daftar, i, n)
             n_["tujuan"]["tambahan"] = [t for t in n_["tujuan"]["tambahan"] if kunci(t["isi"]) in asli]
             if not n_["tujuan"]["tambahan"]:
                 n_["tujuan"].pop("tambahan")
         subbab = [s for s in n_["materi"] if not kunci(s["subbab"]).startswith("rangkuman")]
+        if pengantar_sekali:
+            subbab = subbab[-1:]
         judul = [s["subbab"] for s in subbab] if len(subbab) > 1 else _judul_dalam(subbab[0]) if subbab else []
         n_["penutup"]["ringkasan"] = [{"judul": j, "teks": ""} for j in judul[:10]]
         hasil.append((m, n_))

@@ -119,10 +119,26 @@ def _pdf_dan_sampul(daftar):
             app.Quit()
 
 
+def _template_berwarna(path):
+    """Template hasil susun ulang dari deck JadiASN: gambarnya sudah berwarna dan sudah kecil, jangan diproses lagi."""
+    import zipfile
+
+    import palet as PL
+    import tema_general as TG
+
+    with zipfile.ZipFile(path) as z:
+        sudah = {z.read(n) for n in z.namelist() if "/media/" in n}
+    warnai, kecil = PL._warnai_png, TG._perkecil
+    PL._warnai_png = lambda blob, rona: None if blob in sudah else warnai(blob, rona)
+    TG._perkecil = lambda blob, jenis: blob if blob in sudah else kecil(blob, jenis)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--template-opsi-b", default=BM.TEMPLATE_TEMA["opsi-b"])
     ap.add_argument("--template-general", default=BM.TEMPLATE_TEMA["general"])
+    ap.add_argument("--template-berwarna", action="store_true",
+                    help="Template General sudah berwarna palet JadiASN (susunan ulang); hanya untuk palet jadiasn")
     ap.add_argument("--katalog", default=os.path.join(KONTEN, "katalog.json"),
                     help="Katalog materi (bawaan TIU; OJK: konten/ojk/katalog.json). Naskah dibaca dari foldernya.")
     ap.add_argument("--keluar", default=os.path.join(AKAR, "situs"),
@@ -150,6 +166,10 @@ def main(argv=None):
     utama = os.path.samefile(konten, KONTEN)
     palet = a.palet or katalog.get("palet", "jadiasn")
     palet = None if palet == "tanpa" else palet
+    if a.template_berwarna:
+        if palet != "jadiasn":
+            sys.exit("--template-berwarna hanya untuk palet jadiasn.")
+        _template_berwarna(a.template_general)
     app = katalog.get("aplikasi") or {"id": "tiu" if utama else os.path.basename(konten),
                                       "nama": katalog.get("judul", "Materi"), "urutan": 99}
     entri = [dict(m, url=m.get("url") or f"https://docs.google.com/document/d/{m['doc_id']}/edit") for m in katalog["materi"]]
