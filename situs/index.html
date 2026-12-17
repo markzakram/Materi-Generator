@@ -4,339 +4,432 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
 <title>Materi Cerebrum</title>
+<link rel="preload" href="font/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face { font-family: "Poppins"; src: url("font/Poppins-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Poppins"; src: url("font/Poppins-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
-/* Warna bawaan: palet JadiASN (ICON Aplikasi generator, catalog/brands.json). Warna tiap aplikasi (css di
-   <aplikasi>/data.json, dari generator/palet.py) dipasang ke #tema-app saat tabnya dibuka. */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("font/PlusJakartaSans.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+/* Kerangka (menu kiri putih, garis tipis, huruf, warna netral) sama dengan generator lain. Warna merek tiap
+   aplikasi berasal dari aplikasi.json (generator/palet.py) dan dipasang saat aplikasinya dibuka. */
 :root {
-  --header: #052C5F; --header-aksen: #E8B41E; --header-redup: #C9D6E6;
-  --kuning: #E8B41E; --kuning-teks: #052C5F;
-  --bg: #F3F6FA; --kartu: #FFFFFF; --teks: #0E2440; --redup: #46597A; --samar: #7D8CA3; --garis: #DDE4EE;
-  --sorot: #E8EFF7; --aksen: #052C5F; --aksen-teks: #FFFFFF; --fokus: #3D6E99; --pilih: #3D6E99;
-  --pdf-bg: #E8B41E; --pdf-teks: #052C5F; --pdf-garis: #E8B41E;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #031C3D; --kartu: #0A2A52; --teks: #E9EFF7; --redup: #B5C3D6; --garis: #1C3F6B; --sorot: #0F335F;
-    --aksen: #E8B41E; --aksen-teks: #052C5F; --fokus: #E8B41E; --pilih: #E8B41E;
-    --pdf-bg: transparent; --pdf-teks: #E8B41E;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #031C3D; --kartu: #0A2A52; --teks: #E9EFF7; --redup: #B5C3D6; --garis: #1C3F6B; --sorot: #0F335F;
-  --aksen: #E8B41E; --aksen-teks: #052C5F; --fokus: #E8B41E; --pilih: #E8B41E;
-  --pdf-bg: transparent; --pdf-teks: #E8B41E;
+  --merek: #052C5F; --merek-tint: #EAF1F8; --merek-garis: #B9CDE2; --aksen: #E8B41E; --aksen-teks: #052C5F;
+  --latar: #FFFFFF; --latar-2: #F7F8FA; --garis: #E4E7EC; --garis-2: #CDD3DB;
+  --tinta: #1B2430; --tinta-2: #3A4553; --redup: #5D6878;
+  --kolom: 176px;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--teks); font: 400 14px/1.55 "Poppins", system-ui, sans-serif; }
+body { margin: 0; background: var(--latar); color: var(--tinta); font: 400 14px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
 a { color: inherit; }
-:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--merek); outline-offset: 2px; }
+.angka { font-variant-numeric: tabular-nums; }
 
-.atas { background: var(--header); color: #fff; }
-.atas-isi { max-width: 1240px; margin: 0 auto; padding: 22px 16px 26px; }
-.merek { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 13px; letter-spacing: .04em;
-  text-transform: uppercase; color: var(--header-aksen); }
-.merek i { width: 22px; height: 22px; border-radius: 50%; background: var(--header-aksen); position: relative; display: inline-block; }
-.merek i::after { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: var(--header); }
-h1 { margin: 10px 0 4px; font-size: 30px; line-height: 1.2; }
-.atas p { margin: 0; color: var(--header-redup); max-width: 70ch; }
+.kerangka { display: grid; grid-template-columns: 252px minmax(0, 1fr) 384px; min-height: 100vh; }
 
-main { max-width: 1240px; margin: 0 auto; padding: 0 16px 56px; }
-.alat { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 16px 0 12px; display: grid; gap: 12px; }
-.baris-alat { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-.label { font-size: 12px; font-weight: 700; color: var(--redup); }
-.tema { display: flex; gap: 8px; flex-wrap: wrap; }
-.tema label { position: relative; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 5px 14px 5px 5px;
-  background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; }
-.tema input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.tema img { width: 64px; aspect-ratio: 16 / 11.25; object-fit: cover; border-radius: 7px; display: block; background: var(--sorot); }
-.tema span { font-weight: 700; font-size: 13px; color: var(--redup); }
-.tema label:has(input:checked) { border-color: var(--pilih); box-shadow: inset 0 0 0 1px var(--pilih); }
-.tema label:has(input:checked) span { color: var(--teks); }
-.tema label:has(input:focus-visible) { outline: 3px solid var(--fokus); outline-offset: 2px; }
-input[type=search] { flex: 1 1 260px; min-width: 0; border: 1px solid var(--garis); background: var(--kartu); color: var(--teks);
-  border-radius: 999px; padding: 9px 16px; font: inherit; }
-.jenis { display: inline-flex; background: var(--kartu); border: 1px solid var(--garis); border-radius: 999px; padding: 3px; }
-.jenis label { position: relative; cursor: pointer; border-radius: 999px; padding: 6px 14px; display: flex; align-items: center; gap: 7px;
-  font-weight: 700; font-size: 13px; line-height: 1.4; color: var(--redup); white-space: nowrap; }
-.jenis input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.jenis b { font-weight: 400; font-size: 12px; font-variant-numeric: tabular-nums; }
-.jenis label:has(input:checked) { background: var(--aksen); color: var(--aksen-teks); }
-.jenis label:has(input:focus-visible) { outline: 3px solid var(--fokus); outline-offset: 2px; }
-.kelompok-saring { display: flex; gap: 6px; flex-wrap: wrap; }
-.kelompok-saring button { border: 1px solid var(--garis); background: var(--kartu); color: var(--redup); border-radius: 999px;
-  padding: 5px 12px; font: 700 12px/1.4 "Poppins", sans-serif; cursor: pointer; }
-.kelompok-saring button[aria-pressed="true"] { background: var(--kuning); border-color: var(--kuning); color: var(--kuning-teks); }
+/* menu kiri */
+.menu { position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--garis); padding: 20px 14px 24px;
+  display: flex; flex-direction: column; gap: 22px; scrollbar-width: thin; }
+.situs { font-weight: 800; font-size: 16px; letter-spacing: -.2px; padding: 0 10px; }
+.program { display: grid; gap: 4px; }
+.program button { display: flex; align-items: center; gap: 11px; width: 100%; text-align: left; border: 1px solid transparent; background: none;
+  border-radius: 12px; padding: 8px 10px; }
+.program button:hover { background: var(--latar-2); }
+.program button[aria-current="true"] { border-color: var(--garis-2); background: var(--latar); }
+.tanda { flex: none; width: 42px; height: 34px; border-radius: 9px; background: var(--m); color: #fff; display: grid; place-items: center;
+  font-size: 11.5px; font-weight: 800; border-bottom: 4px solid var(--a); padding-top: 2px; }
+.program b { display: block; font-weight: 700; font-size: 13.5px; line-height: 1.3; }
+.program small { color: var(--redup); font-size: 12px; }
+.rumpun + .rumpun { margin-top: 14px; }
+.rumpun h2 { font-size: 13px; font-weight: 800; padding: 0 10px 4px; }
+.bagian button { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; border: 0; background: none; border-radius: 8px;
+  padding: 6px 10px; font-weight: 500; font-size: 13.5px; line-height: 1.4; color: var(--tinta-2); }
+.bagian button span { margin-left: auto; font-size: 12px; color: var(--redup); }
+.bagian button:hover { background: var(--latar-2); }
+.bagian button[aria-current="true"] { background: var(--merek-tint); color: var(--merek); font-weight: 700; }
+.bagian button[aria-current="true"] span { color: var(--merek); }
 
-h2 { font-size: 18px; margin: 26px 0 12px; display: flex; align-items: center; gap: 10px; }
-h2 span { font-size: 12px; font-weight: 700; color: var(--redup); background: var(--sorot); border-radius: 999px; padding: 2px 10px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 16px; }
-.kartu { background: var(--kartu); border: 1px solid var(--garis); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
-.sampul { aspect-ratio: 16 / 11.25; background: var(--sorot); display: block; width: 100%; object-fit: cover; border-bottom: 1px solid var(--garis); }
-.isi { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.isi h3 { margin: 0; font-size: 16px; line-height: 1.3; }
-.meta { font-size: 12px; color: var(--redup); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.meta a { color: var(--redup); }
-.unduh { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 6px; }
-.tombol { display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; border-radius: 12px;
-  padding: 8px 6px; font-weight: 700; font-size: 13px; line-height: 1.25; border: 1px solid transparent; }
-.tombol small { font-weight: 400; font-size: 11px; opacity: .8; }
-.tombol.pptx { background: var(--aksen); color: var(--aksen-teks); }
-.tombol.pdf { background: var(--pdf-bg); color: var(--pdf-teks); border-color: var(--pdf-garis); }
-.tombol[aria-disabled="true"] { opacity: .45; pointer-events: none; }
-.kosong { padding: 40px 0; text-align: center; color: var(--redup); }
-.aplikasi { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
-.aplikasi button { border: 1px solid rgba(255,255,255,.4); background: transparent; color: #fff; border-radius: 999px;
-  padding: 7px 16px; font: 700 13px/1.3 "Poppins", sans-serif; cursor: pointer; }
-.aplikasi button:hover { background: rgba(255,255,255,.12); }
-.aplikasi button[aria-selected="true"] { background: #fff; color: var(--header); border-color: #fff; }
-/* HP: pilihan sampul dan pencarian ikut tergulir; hanya slicer dan kelompok (satu baris) yang menempel di atas. */
-@media (max-width: 640px) {
-  .alat { display: contents; }
-  .alat > .baris-alat:first-child { padding-top: 16px; }
-  #label-tema, #label-jenis { display: none; }
-  .tema { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
-  .tema label { padding-right: 8px; gap: 8px; }
-  .tema img { width: 48px; }
-  .tema span { font-size: 12px; line-height: 1.3; }
-  input[type=search] { flex-basis: 100%; }
-  .saringan { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 0 10px; gap: 10px; }
-  .jenis { display: grid; grid-template-columns: 1fr 1fr 1.35fr; width: 100%; }
-  .jenis label { justify-content: center; padding: 8px 6px; }
-  .kelompok-saring { flex-wrap: nowrap; overflow-x: auto; width: calc(100% + 32px); margin: 0 -16px; padding: 3px 16px; scrollbar-width: none; }
-  .kelompok-saring::-webkit-scrollbar { display: none; }
-  .kelompok-saring button { flex: none; padding: 7px 13px; }
-  h2 { margin-top: 16px; scroll-margin-top: 120px; }
+/* daftar topik */
+main { min-width: 0; padding: 28px 32px 64px; }
+.kepala h1 { font-size: 28px; line-height: 1.2; font-weight: 800; letter-spacing: -.5px; text-wrap: balance; }
+.kepala p { color: var(--redup); margin-top: 4px; }
+.alat { display: flex; gap: 12px; flex-wrap: wrap; margin: 20px 0 8px; }
+.cari { flex: 1 1 240px; position: relative; }
+.cari svg { position: absolute; left: 13px; top: 50%; translate: 0 -50%; width: 17px; height: 17px; color: var(--redup); pointer-events: none; }
+.cari input { width: 100%; height: 42px; border: 1px solid var(--garis-2); background: var(--latar); border-radius: 10px; padding: 0 14px 0 38px; }
+.cari input::placeholder { color: var(--redup); }
+.jenis { display: inline-flex; background: var(--latar-2); border: 1px solid var(--garis); border-radius: 10px; padding: 3px; }
+.jenis label { position: relative; display: flex; align-items: center; justify-content: center; border-radius: 7px; padding: 0 14px; min-height: 34px;
+  font-weight: 600; font-size: 13.5px; color: var(--redup); cursor: pointer; white-space: nowrap; }
+.jenis input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.jenis label:has(:checked) { background: var(--latar); color: var(--merek); font-weight: 700; box-shadow: 0 0 0 1px var(--garis-2); }
+.jenis label:has(:focus-visible) { outline: 2px solid var(--merek); outline-offset: 1px; }
+.pilih { height: 42px; border: 1px solid var(--garis-2); border-radius: 10px; background: var(--latar); padding: 0 12px; }
+#pilih-bagian { display: none; }
+
+.kepala-bagian, .topik { display: grid; grid-template-columns: minmax(0, 1fr) var(--kolom) var(--kolom); align-items: center; }
+.satu .kepala-bagian, .satu .topik { grid-template-columns: minmax(0, 1fr) var(--kolom); }
+.kepala-bagian { position: sticky; top: 0; z-index: 2; background: var(--latar); padding: 22px 0 10px 12px; border-bottom: 2px solid var(--merek); }
+.kepala-bagian h2 { font-size: 18px; font-weight: 800; letter-spacing: -.2px; line-height: 1.3; }
+.kepala-bagian span { font-size: 13px; font-weight: 700; color: var(--tinta-2); padding-left: 14px; }
+.topik-judul { font-size: 14px; font-weight: 700; color: var(--merek); padding: 20px 0 6px 12px; border-bottom: 1px solid var(--garis); }
+.topik { border-bottom: 1px solid var(--garis); min-height: 56px; }
+.topik:hover { background: var(--latar-2); }
+.topik.terpilih { background: var(--merek-tint); }
+.topik h3 { font-size: 14.5px; font-weight: 600; line-height: 1.4; align-self: stretch; }
+.topik h3 button { width: 100%; height: 100%; text-align: left; border: 0; background: none; padding: 10px 14px 10px 12px; font-weight: 600; border-radius: 6px; }
+.topik.terpilih h3 button { color: var(--merek); font-weight: 700; }
+.sel { display: flex; align-items: center; gap: 4px; padding-left: 14px; }
+.sel .slide { font-size: 12.5px; color: var(--redup); min-width: 50px; }
+.sel .nama-sel { display: none; }
+.unduh-kecil { display: inline-grid; place-items: center; min-height: 32px; padding: 0 8px; border-radius: 7px; font-size: 12.5px; font-weight: 700;
+  color: var(--merek); text-decoration: none; }
+.unduh-kecil:hover { background: var(--merek); color: #fff; }
+.kosong { padding: 56px 12px; color: var(--redup); }
+.kosong button { border: 0; background: none; padding: 0; color: var(--merek); font-weight: 700; text-decoration: underline; }
+footer { margin-top: 40px; font-size: 12.5px; color: var(--redup); }
+
+/* panel deck terpilih */
+.panel { position: sticky; top: 0; height: 100vh; overflow-y: auto; border-left: 1px solid var(--garis); background: var(--latar-2); padding: 28px 24px; }
+.panel-isi { display: flex; flex-direction: column; gap: 16px; }
+.sampul { position: relative; display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--garis); background: var(--latar); aspect-ratio: 960 / 675; }
+.sampul img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sampul span { position: absolute; left: 12px; bottom: 12px; background: var(--aksen); color: var(--aksen-teks); font-weight: 700; font-size: 13.5px;
+  border-radius: 9px; padding: 8px 14px; }
+.panel h2 { font-size: 20px; line-height: 1.3; font-weight: 800; letter-spacing: -.3px; text-wrap: balance; }
+.panel .letak { color: var(--redup); font-size: 13px; margin-top: 4px; }
+.panel .jenis { display: grid; grid-template-columns: 1fr 1fr; background: var(--latar); }
+.panel .jenis label:has(:checked) { background: var(--merek); color: #fff; box-shadow: none; }
+.tombol { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; border-radius: 10px; font-weight: 700;
+  text-decoration: none; border: 1px solid var(--garis-2); background: var(--latar); }
+.tombol small { font-weight: 500; font-size: 13px; }
+.tombol:hover { border-color: var(--merek); }
+.tombol.utama { background: var(--merek); border-color: var(--merek); color: #fff; }
+.tombol.utama:hover { filter: brightness(1.12); }
+[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.unduhan { display: grid; gap: 8px; }
+.sumber { font-size: 13.5px; font-weight: 600; color: var(--merek); align-self: flex-start; }
+.tutup { display: none; }
+
+/* slide dibuka besar */
+dialog { border: 0; padding: 0; width: min(1180px, 94vw); height: 92vh; border-radius: 14px; overflow: hidden; background: var(--latar); }
+dialog::backdrop { background: rgba(18, 26, 38, .6); }
+dialog[open] { display: flex; flex-direction: column; }
+dialog header { display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; border-bottom: 1px solid var(--garis); }
+dialog h2 { font-size: 15px; font-weight: 700; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
+.biasa { border: 1px solid var(--garis-2); background: var(--latar); border-radius: 9px; min-height: 38px; padding: 0 14px; font-weight: 700; }
+
+/* layar sedang: panel menjadi lembar yang dibuka dari judul topik */
+@media (max-width: 1239px) {
+  .kerangka { grid-template-columns: 236px minmax(0, 1fr); }
+  .panel { position: fixed; inset: 0 0 0 auto; width: min(400px, 100vw); z-index: 10; visibility: hidden; translate: 100% 0; transition: translate .2s, visibility .2s; }
+  .panel.buka { visibility: visible; translate: 0 0; box-shadow: 0 0 0 100vmax rgba(18, 26, 38, .45); }
+  .tutup { display: block; align-self: flex-end; }
+  .topik.terpilih:not(:hover) { background: none; }
 }
-footer { max-width: 1240px; margin: 0 auto; padding: 0 16px 32px; font-size: 12px; color: var(--samar); }
+/* HP: program satu baris, menu kelompok menjadi pilihan, kolom menjadi baris */
+@media (max-width: 860px) {
+  .kerangka { display: block; }
+  .menu { position: static; height: auto; border: 0; border-bottom: 1px solid var(--garis); padding: 14px 16px; gap: 12px; }
+  .situs { padding: 0; }
+  .program { display: flex; overflow-x: auto; margin: 0 -16px; padding: 2px 16px; gap: 8px; scrollbar-width: none; }
+  .program button { width: auto; flex: none; padding: 7px 12px 7px 8px; border-color: var(--garis); }
+  .program button[aria-current="true"] { border-color: var(--merek); background: var(--merek-tint); }
+  .program small, #menu-bagian { display: none; }
+  main { padding: 20px 16px 48px; }
+  .kepala h1 { font-size: 24px; }
+  .alat { gap: 10px; margin-top: 16px; }
+  .cari, .alat > .jenis, #pilih-bagian { display: flex; flex: 1 1 100%; min-width: 0; width: 100%; }
+  .cari { display: block; }
+  .alat > .jenis label { flex: 1; min-height: 38px; padding: 0 8px; }
+  .cari input, .pilih { height: 46px; font-size: 16px; }
+  .kepala-bagian, .satu .kepala-bagian { grid-template-columns: 1fr; padding: 16px 0 8px; }
+  .kepala-bagian span { display: none; }
+  .topik-judul { padding-left: 0; }
+  .topik, .satu .topik { grid-template-columns: 1fr; padding: 12px 0 8px; }
+  .topik:hover { background: none; }
+  .topik h3 button { padding: 0 0 4px; }
+  .sel { padding: 0; min-height: 44px; }
+  .sel.tanpa { display: none; }
+  .sel .nama-sel { display: inline; font-size: 13.5px; color: var(--tinta-2); }
+  .sel .slide { flex: 1; padding-left: 4px; }
+  .unduh-kecil { min-height: 40px; min-width: 62px; border: 1px solid var(--merek-garis); margin-left: 4px; }
+  .panel { width: 100vw; padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .panel { transition: none; } }
 </style>
-<style id="tema-app"></style>
 </head>
 <body>
-<header class="atas"><div class="atas-isi">
-  <div class="aplikasi" role="tablist" aria-label="Pilih aplikasi" id="aplikasi"></div>
-  <div class="merek"><i aria-hidden="true"></i><span id="merek">Cerebrum · Materi</span></div>
-  <h1 id="judul">Materi</h1>
-  <p id="ringkas">Memuat daftar materi…</p>
-</div></header>
-<main>
-  <div class="alat">
-    <div class="baris-alat">
-      <span class="label" id="label-tema">Sampul</span>
-      <div class="tema" role="radiogroup" aria-labelledby="label-tema" id="pilih-tema"></div>
-      <input type="search" id="cari" placeholder="Cari judul…" aria-label="Cari judul materi atau contoh soal">
+<div class="kerangka">
+  <aside class="menu">
+    <div class="situs">Materi Cerebrum</div>
+    <nav class="program" id="program" aria-label="Program"></nav>
+    <nav id="menu-bagian" aria-label="Kelompok materi"></nav>
+  </aside>
+  <main>
+    <div class="kepala"><h1 id="judul">Materi</h1><p id="ringkas">Memuat daftar materi…</p></div>
+    <div class="alat">
+      <div class="cari">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4"/></svg>
+        <input type="search" id="cari" placeholder="Cari topik" aria-label="Cari topik di program ini">
+      </div>
+      <select class="pilih" id="pilih-bagian" aria-label="Kelompok materi"></select>
+      <div class="jenis" role="radiogroup" aria-label="Tampilkan" id="pilih-jenis"></div>
+      <select class="pilih" id="pilih-tema" aria-label="Sampul" hidden></select>
     </div>
-    <div class="baris-alat saringan">
-      <span class="label" id="label-jenis">Tampilkan</span>
-      <div class="jenis" role="radiogroup" aria-labelledby="label-jenis" id="pilih-jenis"></div>
-      <div class="kelompok-saring" id="kelompok" role="group" aria-label="Saring kelompok"></div>
-    </div>
-  </div>
-  <div id="daftar"></div>
-</main>
-<footer id="kaki"></footer>
+    <div id="daftar" aria-live="polite"></div>
+    <footer id="kaki"></footer>
+  </main>
+  <aside class="panel" id="panel" aria-label="Deck terpilih"><div class="panel-isi" id="panel-isi"></div></aside>
+</div>
+<dialog id="lihat" aria-labelledby="lihat-judul">
+  <header><h2 id="lihat-judul"></h2><button type="button" class="biasa" id="lihat-tutup">Tutup</button></header>
+</dialog>
 
 <script>
 (() => {
-  // Satu situs untuk semua aplikasi: aplikasi.json = daftar tab; <id>/data.json = materi, sampul,
-  // ukuran berkas, dan warna halaman (css) aplikasi itu. Dibuat oleh generator/buat_situs.py.
+  // aplikasi.json = daftar program dan warnanya; <id>/data.json = deck program itu (rumpun > kelompok > topik,
+  // sampul, ukuran berkas). Keduanya dibuat oleh generator/buat_situs.py.
   const $ = (id) => document.getElementById(id);
+  const el = (tag, isi = {}, ...anak) => { const e = Object.assign(document.createElement(tag), isi); e.append(...anak); return e; };
   const baca = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   const tulis = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
-  const mb = (b) => b == null ? "" : (b >= 1e6 ? (b / 1e6).toFixed(1).replace(".", ",") + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB");
+  const mb = (b) => b >= 1e6 ? (b / 1e6).toFixed(1).replace(".", ",") + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
   const ambil = (url) => fetch(url, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  const pesan = (teks) => { const p = document.createElement("p"); p.className = "kosong"; p.textContent = teks; $("daftar").replaceChildren(p); };
+  const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const JENIS = [["", "Semua"], ["materi", "Materi"], ["soal", "Contoh soal"]];
+  const sempit = matchMedia("(max-width: 1239px)"), hp = matchMedia("(max-width: 860px)");
 
   const cache = {};
-  let daftarApp = [], app = null, D = null, tema = null, kelompok = "", daftarKelompok = [];
-  // Slicer jenis deck: "" (semua), "materi", atau "soal". Ikut di alamat (#tiu/soal) supaya bisa dibagikan.
-  const JENIS = [["", "Semua"], ["materi", "Materi"], ["soal", "Contoh soal"]];
-  let jenis = "";
-  const jenisDeck = (m) => m.jenis || (/^Contoh Soal/.test(m.judul) ? "soal" : "materi");
-  const sebut = (daftar) => {  // "17 materi · 11 contoh soal"
-    const soal = daftar.filter((m) => jenisDeck(m) === "soal").length, materi = daftar.length - soal;
-    return [materi && `${materi} materi`, soal && `${soal} contoh soal`].filter(Boolean).join(" · ");
-  };
-  const bacaAlamat = () => { const [id, j] = location.hash.slice(1).split("/"); return { id, jenis: JENIS.some(([k]) => k && k === j) ? j : "" }; };
-  const tulisAlamat = () => { const h = "#" + app + (jenis ? "/" + jenis : ""); if (location.hash !== h) history.replaceState(null, "", h); };
+  let daftarApp = [], app = null, D = null, topik = [], bagian = [];
+  let pilihan = { bagian: "", jenis: "" }, tema = null, terpilih = null, jenisPanel = "materi", asalPanel = null;
 
-  function slicer() {
-    JENIS.forEach(([k, label]) => {
-      const lab = document.createElement("label");
-      const inp = document.createElement("input");
-      inp.type = "radio"; inp.name = "jenis"; inp.value = k;
-      inp.addEventListener("change", () => { jenis = k; tulisAlamat(); if (D) { gambar(); keAwal(); } });
-      lab.append(inp, label, document.createElement("b"));
-      $("pilih-jenis").append(lab);
-    });
+  // Alamat: #<program>[/materi|soal][/<kelompok>], jadi tautan bisa langsung menuju satu kelompok.
+  function bacaAlamat() {
+    const [id, ...sisa] = location.hash.slice(1).split("/");
+    const jenis = sisa.find((x) => x === "materi" || x === "soal") || "";
+    return { id, jenis, bagian: sisa.find((x) => x && x !== jenis) || "" };
+  }
+  function tulisAlamat() {
+    const h = "#" + [app, pilihan.jenis, pilihan.bagian].filter(Boolean).join("/");
+    if (location.hash !== h) history.replaceState(null, "", h);
   }
 
-  function keAwal() {  // setelah menyaring, mulai lagi dari awal daftar (di bawah bilah yang menempel)
-    const bilah = document.querySelector(matchMedia("(max-width: 640px)").matches ? ".saringan" : ".alat");
-    const y = $("daftar").getBoundingClientRect().top + scrollY - bilah.offsetHeight;
-    if (scrollY > y) scrollTo({ top: y });
-  }
-
-  function tab() {
-    const wadah = $("aplikasi");
-    wadah.hidden = daftarApp.length < 2;
-    daftarApp.forEach((a, i) => {
-      const b = document.createElement("button");
-      b.type = "button"; b.setAttribute("role", "tab"); b.id = "tab-" + a.id; b.textContent = a.nama;
-      b.addEventListener("click", () => buka(a.id));
-      b.addEventListener("keydown", (e) => {
-        const arah = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-        if (!arah) return;
-        const lain = daftarApp[(i + arah + daftarApp.length) % daftarApp.length];
-        buka(lain.id); $("tab-" + lain.id).focus();
-      });
-      wadah.append(b);
-    });
-  }
-
-  async function buka(id) {
-    if (!daftarApp.some((a) => a.id === id)) id = daftarApp[0].id;
-    app = id;
-    tulis("situs.aplikasi", id);
-    tulisAlamat();
-    daftarApp.forEach((a) => {
-      const b = $("tab-" + a.id);
-      b.setAttribute("aria-selected", String(a.id === id)); b.tabIndex = a.id === id ? 0 : -1;
-    });
-    let data;
-    try {
-      data = cache[id] || (cache[id] = await ambil(`${id}/data.json`));
-    } catch {
-      if (app === id) pesan("Daftar materi aplikasi ini belum tersedia.");
-      return;
+  // Satu baris = satu topik: deck materi dan contoh soalnya (id "<materi>-soal" atau judul "Contoh Soal <materi>").
+  function susunTopik(materi) {
+    const hasil = [], perId = {}, perJudul = {};
+    for (const m of materi.filter((m) => m.jenis !== "soal")) {
+      const t = { id: m.id, judul: m.judul, deck: m, materi: m };
+      perId[m.id] = perJudul[m.rumpun + m.kelompok + m.judul] = t;
     }
-    if (app !== id) return;  // tab lain sudah dipilih selama memuat
-    D = data;
-    $("tema-app").textContent = D.css || "";
-    $("judul").textContent = D.judul; document.title = D.judul;
-    $("merek").textContent = D.merek || "Cerebrum · Materi";
-    const kunciTema = "situs.tema." + id;
-    tema = D.tema.some((t) => t.id === baca(kunciTema)) ? baca(kunciTema) : D.tema[0].id;
-    kelompok = "";
-    const satuTema = D.tema.length < 2;
-    const jumlah = sebut(D.materi).replace(" · ", " dan ");
-    $("ringkas").textContent = satuTema
-      ? `${jumlah}, siap diunduh dalam PPTX atau PDF.`
-      : `${jumlah} dengan ${D.tema.length} pilihan sampul. Pilih sampul, lalu unduh PPTX atau PDF.`;
-    $("label-tema").hidden = satuTema; $("pilih-tema").hidden = satuTema;
-    const tgl = new Date(D.dibuat + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
-    $("kaki").textContent = `Diperbarui ${tgl}. © PT Cerebrum Edukanesia Nusantara.`;
-
-    const pilih = $("pilih-tema"); pilih.replaceChildren();
-    D.tema.forEach((t) => {
-      const lab = document.createElement("label");
-      const inp = document.createElement("input");
-      inp.type = "radio"; inp.name = "tema"; inp.value = t.id; inp.checked = t.id === tema;
-      inp.addEventListener("change", () => { tema = t.id; tulis(kunciTema, tema); gambar(); });
-      const contoh = D.materi[0] && D.materi[0].tema[t.id];  // sampul materi pertama sebagai pratinjau
-      const img = document.createElement("img");
-      img.alt = ""; if (contoh) img.src = `${id}/${contoh.sampul}${versi(contoh)}`;
-      img.onerror = () => { img.removeAttribute("src"); };
-      const s = document.createElement("span"); s.textContent = t.nama;
-      lab.append(inp, img, s); pilih.append(lab);
-    });
-    daftarKelompok = [...new Set(D.materi.map((m) => m.kelompok))];
-    const kel = $("kelompok"); kel.replaceChildren();
-    ["", ...daftarKelompok].forEach((k) => {
-      const b = document.createElement("button");
-      b.type = "button"; b.textContent = k || "Semua kelompok";
-      b.addEventListener("click", () => { kelompok = k; gambar(); keAwal(); });
-      kel.append(b);
-    });
-    gambar();
+    for (const m of materi) {
+      if (m.jenis !== "soal") { hasil.push(perId[m.id]); continue; }
+      const t = perId[m.id.replace(/-soal$/, "")] || perJudul[m.rumpun + m.kelompok + m.judul.replace(/^Contoh Soal /, "")];
+      if (t && !t.soal) t.soal = m; else hasil.push({ id: m.id, judul: m.judul, deck: m, soal: m });
+    }
+    return hasil;
   }
-
+  const kunciBagian = (d) => slug(`${d.rumpun} ${d.kelompok}`);
   // Penanda versi di alamat berkas: browser tidak memakai simpanan lama setelah deck dibangun ulang.
-  const versi = (t) => `?v=${D.dibuat}-${t.ukuran_pptx || 0}`;
+  const alamat = (t, apa) => `${app}/${t[apa]}?v=${D.dibuat}-${t.ukuran_pptx || 0}`;
 
-  function tombol(jenis, t) {
-    const a = document.createElement("a");
-    a.className = "tombol " + jenis;
-    a.href = `${app}/${t[jenis]}${versi(t)}`;
-    a.download = t.nama + "." + jenis;
-    const ukuran = t["ukuran_" + jenis];
+  function tautUnduh(d, apa, kelas) {
+    const t = d.tema[tema], ukuran = t["ukuran_" + apa], nama = apa.toUpperCase();
+    const a = el("a", { className: kelas, href: alamat(t, apa), download: `${t.nama}.${apa}` });
     if (ukuran == null) a.setAttribute("aria-disabled", "true");
-    a.innerHTML = `Unduh ${jenis.toUpperCase()}<small></small>`;
-    a.querySelector("small").textContent = ukuran == null ? "belum tersedia" : mb(ukuran);
+    if (kelas === "unduh-kecil") {
+      a.textContent = nama; a.title = `Unduh ${nama}${ukuran ? ", " + mb(ukuran) : ""}`;
+      a.setAttribute("aria-label", `Unduh ${nama}: ${d.judul}`);
+    } else a.append(`Unduh ${nama}`, el("small", { className: "angka", textContent: ukuran == null ? "belum tersedia" : mb(ukuran) }));
     return a;
   }
 
-  function gambar() {
-    const cari = $("cari").value.trim().toLowerCase();
-    const sejenis = (m) => !jenis || jenisDeck(m) === jenis;
-    // kelompok yang tidak punya deck jenis ini disembunyikan
-    if (kelompok && !D.materi.some((m) => m.kelompok === kelompok && sejenis(m))) kelompok = "";
-    [...$("kelompok").children].forEach((b, i) => {
-      const k = i === 0 ? "" : daftarKelompok[i - 1];
-      b.setAttribute("aria-pressed", String(k === kelompok));
-      b.hidden = k !== "" && !D.materi.some((m) => m.kelompok === k && sejenis(m));
-    });
-    const tersaring = D.materi.filter((m) => (!kelompok || m.kelompok === kelompok) &&
-      (!cari || (m.judul + " " + m.bab + " " + m.kelompok).toLowerCase().includes(cari)));
-    [...$("pilih-jenis").children].forEach((lab, i) => {  // angka di slicer mengikuti kelompok dan pencarian
-      const k = JENIS[i][0];
-      lab.querySelector("input").checked = k === jenis;
-      lab.querySelector("b").textContent = tersaring.filter((m) => !k || jenisDeck(m) === k).length;
-    });
-    const cocok = tersaring.filter(sejenis);
-    const wadah = $("daftar"); wadah.replaceChildren();
-    if (!cocok.length) {
-      const apa = jenis === "soal" ? "contoh soal" : jenis === "materi" ? "materi" : "materi atau contoh soal";
-      pesan(`Tidak ada ${apa} yang cocok.` + (jenis && tersaring.length ? " Coba pilih Semua." : "")); return;
-    }
-    for (const k of daftarKelompok) {
-      const isi = cocok.filter((m) => m.kelompok === k);
-      if (!isi.length) continue;
-      const h = document.createElement("h2"); h.textContent = k;
-      const n = document.createElement("span"); n.textContent = sebut(isi); h.append(n);
-      const grid = document.createElement("div"); grid.className = "grid";
-      for (const m of isi) {
-        const t = m.tema[tema];
-        const kartu = document.createElement("article"); kartu.className = "kartu";
-        const img = document.createElement("img");
-        img.className = "sampul"; img.loading = "lazy"; img.alt = `Sampul ${m.judul}`;
-        img.src = `${app}/${t.sampul}${versi(t)}`;
-        img.onerror = () => { img.removeAttribute("src"); };
-        const isiKartu = document.createElement("div"); isiKartu.className = "isi";
-        const h3 = document.createElement("h3"); h3.textContent = m.judul;
-        const meta = document.createElement("div"); meta.className = "meta";
-        meta.append(`${t.slide} slide`);
-        if (m.dokumen) { const a = document.createElement("a"); a.href = m.dokumen; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Dokumen sumber ↗"; meta.append(" · ", a); }
-        const unduh = document.createElement("div"); unduh.className = "unduh";
-        unduh.append(tombol("pptx", t), tombol("pdf", t));
-        isiKartu.append(h3, meta, unduh);
-        kartu.append(img, isiKartu);
-        grid.append(kartu);
-      }
-      wadah.append(h, grid);
-    }
+  function radio(wadah, nama, daftar, nilai, saatGanti) {
+    wadah.replaceChildren(...daftar.map(([k, teks]) => {
+      const inp = el("input", { type: "radio", name: nama, value: k, checked: k === nilai });
+      inp.addEventListener("change", () => saatGanti(k));
+      return el("label", {}, inp, teks);
+    }));
   }
 
+  function gambarProgram() {
+    $("program").replaceChildren(...daftarApp.map((a) => {
+      const tanda = el("span", { className: "tanda", textContent: a.tanda });
+      tanda.style.setProperty("--m", a.warna.merek); tanda.style.setProperty("--a", a.warna.aksen);
+      tanda.setAttribute("aria-hidden", "true");
+      const b = el("button", { type: "button" }, tanda,
+        el("span", {}, el("b", { textContent: a.nama }), el("small", { className: "angka", textContent: `${a.jumlah} deck` })));
+      b.dataset.id = a.id;
+      b.addEventListener("click", () => { pilihan = { bagian: "", jenis: pilihan.jenis }; buka(a.id); });
+      return b;
+    }));
+  }
+
+  function gambarMenu() {
+    const jumlah = (k) => topik.filter((t) => !k || kunciBagian(t.deck) === k).length;
+    const butir = (k, nama) => {
+      const b = el("button", { type: "button" }, nama, el("span", { className: "angka", textContent: jumlah(k) }));
+      b.dataset.k = k; b.addEventListener("click", () => pilihBagian(k));
+      return el("li", {}, b);
+    };
+    const rumpun = [...new Set(bagian.map((b) => b.rumpun))];
+    $("menu-bagian").replaceChildren(
+      el("div", { className: "rumpun" }, el("ul", { className: "bagian" }, butir("", "Semua topik"))),
+      ...rumpun.map((r) => el("div", { className: "rumpun" }, ...(r ? [el("h2", { textContent: r })] : []),
+        el("ul", { className: "bagian" }, ...bagian.filter((b) => b.rumpun === r).map((b) => butir(b.k, b.nama))))));
+    const opsi = (b) => el("option", { value: b.k, textContent: b.nama });
+    $("pilih-bagian").replaceChildren(el("option", { value: "", textContent: "Semua kelompok" }),
+      ...rumpun.flatMap((r) => { const isi = bagian.filter((b) => b.rumpun === r).map(opsi); return r ? [el("optgroup", { label: r }, ...isi)] : isi; }));
+  }
+
+  function pilihBagian(k) {
+    pilihan.bagian = k; $("cari").value = "";
+    tulisAlamat(); gambar();
+    if (!hp.matches) scrollTo({ top: 0 });
+  }
+
+  async function buka(id) {
+    const a = daftarApp.find((x) => x.id === id) || daftarApp[0];
+    app = a.id;
+    tulis("situs.aplikasi", app);
+    for (const [k, v] of Object.entries(a.warna)) document.documentElement.style.setProperty("--" + k, v);
+    [...$("program").children].forEach((b) => b.setAttribute("aria-current", String(b.dataset.id === app)));
+    let data;
+    try { data = cache[app] || (cache[app] = await ambil(`${a.id}/data.json`)); }
+    catch { if (app === a.id) $("daftar").replaceChildren(el("p", { className: "kosong", textContent: "Daftar materi program ini gagal dimuat. Muat ulang halaman." })); return; }
+    if (app !== a.id) return;  // program lain sudah dipilih selama memuat
+    D = data;
+    tema = D.tema.some((t) => t.id === baca("situs.tema." + app)) ? baca("situs.tema." + app) : D.tema[0].id;
+    topik = susunTopik(D.materi);
+    bagian = [...new Map(topik.map((t) => [kunciBagian(t.deck), { k: kunciBagian(t.deck), rumpun: t.deck.rumpun, nama: t.deck.kelompok }])).values()];
+    bagian.sort((x, y) => bagian.findIndex((b) => b.rumpun === x.rumpun) - bagian.findIndex((b) => b.rumpun === y.rumpun));
+    if (!bagian.some((b) => b.k === pilihan.bagian)) pilihan.bagian = "";
+    terpilih = null; $("cari").value = "";
+    $("judul").textContent = document.title = D.judul;
+    const soal = D.materi.filter((m) => m.jenis === "soal").length;
+    $("ringkas").textContent = `${D.materi.length - soal} materi dan ${soal} contoh soal, dalam PPTX dan PDF.`;
+    $("kaki").textContent = `Diperbarui ${new Date(D.dibuat + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}. PT Cerebrum Edukanesia Nusantara.`;
+    $("pilih-tema").hidden = D.tema.length < 2;
+    $("pilih-tema").replaceChildren(...D.tema.map((t) => el("option", { value: t.id, textContent: "Sampul " + t.nama, selected: t.id === tema })));
+    tulisAlamat(); gambarMenu(); gambar(); scrollTo({ top: 0 });
+  }
+
+  function sel(d, nama) {
+    if (!d) return el("div", { className: "sel tanpa" }, el("span", { className: "slide", textContent: "–", title: `Belum ada ${nama.toLowerCase()}` }));
+    return el("div", { className: "sel" }, el("span", { className: "nama-sel", textContent: nama }),
+      el("span", { className: "slide angka", textContent: `${d.tema[tema].slide} slide` }), tautUnduh(d, "pptx", "unduh-kecil"), tautUnduh(d, "pdf", "unduh-kecil"));
+  }
+
+  function gambar() {
+    const cari = $("cari").value.trim().toLowerCase(), { jenis } = pilihan;
+    [...$("menu-bagian").querySelectorAll("button")].forEach((b) => b.setAttribute("aria-current", String(!cari && b.dataset.k === pilihan.bagian)));
+    $("pilih-bagian").value = cari ? "" : pilihan.bagian;
+    radio($("pilih-jenis"), "jenis", JENIS, jenis, (k) => { pilihan.jenis = k; tulisAlamat(); gambar(); $("pilih-jenis").querySelector(":checked").focus(); });
+    // pencarian berlaku untuk seluruh program, bukan hanya kelompok yang sedang dibuka
+    const cocok = topik.filter((t) => (!jenis || t[jenis]) && (cari
+      ? [t.judul, t.deck.bab, t.deck.rumpun, t.deck.kelompok, t.deck.topik].join(" ").toLowerCase().includes(cari)
+      : !pilihan.bagian || kunciBagian(t.deck) === pilihan.bagian));
+    const wadah = $("daftar"); wadah.className = jenis ? "satu" : "";
+    if (!cocok.length) {
+      const b = el("button", { type: "button", textContent: "Tampilkan semua topik" });
+      b.addEventListener("click", () => { pilihan = { bagian: "", jenis: "" }; $("cari").value = ""; tulisAlamat(); gambar(); });
+      wadah.replaceChildren(el("p", { className: "kosong" }, cari ? `Tidak ada topik yang cocok dengan “${$("cari").value.trim()}”. ` : "Belum ada deck jenis ini di kelompok ini. ", b));
+      gambarPanel(); return;
+    }
+    if (!cocok.includes(terpilih)) { terpilih = cocok[0]; jenisPanel = jenis || (terpilih.materi ? "materi" : "soal"); }
+    else if (jenis) jenisPanel = jenis;
+    const isi = [];
+    for (const b of bagian) {
+      const milik = cocok.filter((t) => kunciBagian(t.deck) === b.k);
+      if (!milik.length) continue;
+      const kol = JENIS.filter(([k]) => k && (!jenis || k === jenis));
+      const bagianEl = el("section", {}, el("div", { className: "kepala-bagian" },
+        el("h2", { textContent: b.rumpun ? `${b.rumpun}: ${b.nama}` : b.nama }), ...kol.map(([, n]) => el("span", { textContent: n }))));
+      let sub = "";
+      for (const t of milik) {
+        if (t.deck.topik && t.deck.topik !== sub) bagianEl.append(el("div", { className: "topik-judul", textContent: sub = t.deck.topik }));
+        const tombol = el("button", { type: "button", textContent: t.judul });
+        const baris = el("div", { className: "topik" }, el("h3", {}, tombol), ...kol.map(([k, n]) => sel(t[k], n)));
+        t.baris = baris;
+        tombol.addEventListener("click", () => { pilihTopik(t); asalPanel = tombol; if (sempit.matches) { $("panel").classList.add("buka"); $("panel").querySelector(".tutup").focus(); } });
+        bagianEl.append(baris);
+      }
+      isi.push(bagianEl);
+    }
+    wadah.replaceChildren(...isi);
+    pilihTopik(terpilih);
+  }
+
+  function pilihTopik(t) {
+    terpilih?.baris?.classList.remove("terpilih");
+    terpilih = t; t.baris.classList.add("terpilih");
+    if (pilihan.jenis) jenisPanel = pilihan.jenis;
+    if (!t[jenisPanel]) jenisPanel = t.materi ? "materi" : "soal";
+    gambarPanel();
+  }
+
+  function gambarPanel() {
+    const isi = $("panel-isi");
+    if (!terpilih) { isi.replaceChildren(); return; }
+    const d = terpilih[jenisPanel], t = d.tema[tema];
+    const tutup = el("button", { type: "button", className: "biasa tutup", textContent: "Tutup" });
+    tutup.addEventListener("click", tutupPanel);
+    const sampul = el("a", { className: "sampul", href: alamat(t, "pdf"), target: "_blank", rel: "noopener" },
+      el("img", { src: alamat(t, "sampul"), alt: `Sampul ${d.judul}` }), el("span", { textContent: `Lihat ${t.slide} slide` }));
+    if (t.ukuran_pdf == null) sampul.setAttribute("aria-disabled", "true");
+    sampul.addEventListener("click", (e) => {  // HP memakai pembaca PDF-nya sendiri di tab baru
+      if (hp.matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); lihat(d, t);
+    });
+    const bagianIsi = [tutup, sampul, el("div", {}, el("h2", { textContent: d.judul }),
+      el("p", { className: "letak", textContent: [d.rumpun, d.kelompok, d.topik].filter(Boolean).join(", ") }))];
+    if (terpilih.materi && terpilih.soal) {
+      const pilih = el("div", { className: "jenis" });
+      pilih.setAttribute("role", "radiogroup"); pilih.setAttribute("aria-label", "Deck");
+      radio(pilih, "deck", JENIS.slice(1), jenisPanel, (k) => { jenisPanel = k; gambarPanel(); $("panel").querySelector(".jenis :checked").focus(); });
+      bagianIsi.push(pilih);
+    }
+    bagianIsi.push(el("div", { className: "unduhan" }, tautUnduh(d, "pptx", "tombol utama"), tautUnduh(d, "pdf", "tombol")));
+    if (d.dokumen) bagianIsi.push(el("a", { className: "sumber", href: d.dokumen, target: "_blank", rel: "noopener", textContent: "Buka dokumen sumber" }));
+    isi.replaceChildren(...bagianIsi);
+  }
+  function tutupPanel() { if ($("panel").classList.contains("buka")) { $("panel").classList.remove("buka"); if (asalPanel?.isConnected) asalPanel.focus(); } }
+
+  function lihat(d, t) {
+    $("lihat-judul").textContent = d.judul;
+    $("lihat").querySelector("iframe")?.remove();
+    $("lihat").append(el("iframe", { src: alamat(t, "pdf") + "#toolbar=0&navpanes=0&view=FitH", title: `Slide ${d.judul}` }));
+    $("lihat").showModal();
+  }
+  $("lihat-tutup").addEventListener("click", () => $("lihat").close());
+  $("lihat").addEventListener("click", (e) => { if (e.target === $("lihat")) $("lihat").close(); });
+  $("lihat").addEventListener("close", () => $("lihat").querySelector("iframe")?.remove());
+
   $("cari").addEventListener("input", () => { if (D) gambar(); });
-  window.addEventListener("hashchange", () => {
+  $("pilih-bagian").addEventListener("change", (e) => pilihBagian(e.target.value));
+  $("pilih-tema").addEventListener("change", (e) => { tema = e.target.value; tulis("situs.tema." + app, tema); gambar(); });
+  addEventListener("keydown", (e) => { if (e.key === "Escape") tutupPanel(); });
+  document.addEventListener("click", (e) => {  // klik di luar lembar menutupnya
+    if ($("panel").classList.contains("buka") && e.target.isConnected && !$("panel").contains(e.target) && !$("lihat").contains(e.target) && !e.target.closest(".topik h3")) tutupPanel();
+  });
+  addEventListener("hashchange", () => {
     const tuju = bacaAlamat();
-    if (!tuju.id || (tuju.id === app && tuju.jenis === jenis)) return;
-    jenis = tuju.jenis;
-    if (tuju.id !== app) buka(tuju.id); else if (D) gambar();
+    if (!tuju.id) return;
+    pilihan = { bagian: tuju.bagian, jenis: tuju.jenis };
+    if (tuju.id !== app) buka(tuju.id); else if (D) { if (!bagian.some((b) => b.k === pilihan.bagian)) pilihan.bagian = ""; gambar(); }
   });
 
   ambil("aplikasi.json").then((daftar) => {
-    daftarApp = daftar;
-    if (!daftarApp.length) { pesan("Belum ada materi. Jalankan generator/buat_situs.py."); return; }
-    tab(); slicer();
+    daftarApp = daftar; gambarProgram();
     const tuju = bacaAlamat();
-    jenis = tuju.jenis;
+    pilihan = { bagian: tuju.bagian, jenis: tuju.jenis };
     buka(tuju.id || baca("situs.aplikasi") || daftarApp[0].id);
-  }).catch(() => pesan("aplikasi.json tidak ditemukan. Jalankan generator/buat_situs.py."));
+  }).catch(() => { $("ringkas").textContent = "Daftar program gagal dimuat. Muat ulang halaman."; });
 })();
 </script>
 </body>

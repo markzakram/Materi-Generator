@@ -180,13 +180,16 @@ def main(argv=None):
     # Satu situs untuk semua aplikasi: index.html memuat aplikasi.json (daftar tab) dan
     # <aplikasi>/data.json; berkas unduhan di <keluar>/<aplikasi>/unduh dan /sampul.
     folder_app = os.path.join(a.keluar, app["id"])
-    lama = {}
+    lama, tanggal_lama = {}, None
     if sebagian:  # bangun sebagian: materi lain diambil dari data.json yang ada
         path_data = os.path.join(folder_app, "data.json")
         if not os.path.exists(path_data):
             sys.exit(f"--id butuh {path_data} dari build sebelumnya; jalankan dulu tanpa --id.")
         with open(path_data, encoding="utf-8") as f:
-            lama = {x["id"]: x for x in json.load(f)["materi"]}
+            data_lama = json.load(f)
+        lama = {x["id"]: x for x in data_lama["materi"]}
+        if a.hanya_data:  # tidak ada deck baru: tanggal dan versi berkas tetap
+            tanggal_lama = data_lama["dibuat"]
         tidak_ada = set(a.id) - {m["id"] for m in entri}
         if tidak_ada:
             sys.exit(f"Tidak ada di katalog (atau naskahnya belum ada): {', '.join(sorted(tidak_ada))}")
@@ -197,8 +200,7 @@ def main(argv=None):
         os.makedirs(os.path.join(folder_app, "unduh", tema), exist_ok=True)
         os.makedirs(os.path.join(folder_app, "sampul", tema), exist_ok=True)
     os.makedirs(os.path.join(a.keluar, "font"), exist_ok=True)
-    for f in ("Poppins-Regular.ttf", "Poppins-Bold.ttf"):
-        shutil.copy(os.path.join(D.ASET, "fonts", f), os.path.join(a.keluar, "font", f))
+    shutil.copy(os.path.join(D.ASET, "fonts", "PlusJakartaSans.woff2"), os.path.join(a.keluar, "font"))
 
     data, ekspor = [], []
     for m in entri:
@@ -207,14 +209,14 @@ def main(argv=None):
         if sebagian and m["id"] not in a.id:
             if m["id"] in lama and set(template) <= set(lama[m["id"]]["tema"]):
                 lama[m["id"]]["tema"] = {t: lama[m["id"]]["tema"][t] for t in template}
-                data.append(dict(lama[m["id"]], kelompok=m["kelompok"], bab=m["bab"], dokumen=m["url"],
-                                 jenis=BM.jenis_deck(naskah)))
+                data.append(dict(lama[m["id"]], bab=m["bab"], dokumen=m["url"], jenis=BM.jenis_deck(naskah),
+                                 **susunan(m, katalog)))
             else:
                 print(f"Lewati {m['id']}: belum pernah dibangun (jalankan tanpa --id)")
             continue
         slug = _slug(m["naskah"])
-        item = {"id": m["id"], "kelompok": m["kelompok"], "bab": m["bab"], "judul": naskah["meta"]["judul"],
-                "dokumen": m["url"], "jenis": BM.jenis_deck(naskah), "tema": {}}
+        item = {"id": m["id"], "bab": m["bab"], "judul": naskah["meta"]["judul"], "dokumen": m["url"],
+                "jenis": BM.jenis_deck(naskah), **susunan(m, katalog), "tema": {}}
         for tema, path in template.items():
             prs, b = BM.buat_deck(naskah, path, konten, tema, palet=palet)
             nama = _nama_aman(BM.nama_file(naskah)) + VARIAN[tema][1]
@@ -240,7 +242,7 @@ def main(argv=None):
 
     manifest = {"judul": katalog.get("judul", "Materi"), "merek": katalog.get("merek", "Cerebrum · Materi"),
                 "sumber_sheet": katalog.get("sumber_sheet"),
-                "dibuat": datetime.date.today().isoformat(), "palet": palet,
+                "dibuat": tanggal_lama or datetime.date.today().isoformat(), "palet": palet,
                 "tema": [{"id": t, "nama": VARIAN[t][0]} for t in template], "materi": data}
     simpan_aplikasi(a.keluar, app, manifest)
     ukuran = lambda d: sum(os.path.getsize(os.path.join(r, n)) for r, _, fs in os.walk(d) for n in fs)  # noqa: E731
@@ -249,11 +251,22 @@ def main(argv=None):
           f"seluruh situs {ukuran(a.keluar) / 1e6:.1f} MB)")
 
 
+def susunan(m, katalog):
+    """Letak deck di menu situs: rumpun (judul menu, mis. TWK) > kelompok (isi menu) > topik (subjudul daftar)."""
+    nama = katalog.get("nama_subtes") or {}
+    if m.get("subtes") in nama:  # UTBK: satu menu per subtes, topik dari kolom Materi di sheet
+        return {"rumpun": "", "kelompok": nama[m["subtes"]], "topik": m.get("materi", "")}
+    rumpun, pisah, kelompok = m["kelompok"].partition(" · ")
+    if pisah:
+        return {"rumpun": rumpun, "kelompok": kelompok, "topik": ""}
+    return {"rumpun": katalog.get("rumpun", ""), "kelompok": m["kelompok"], "topik": ""}
+
+
 def simpan_aplikasi(situs, app, manifest):
     """Tulis <situs>/<id>/data.json (dengan warna halaman dari palet) dan perbarui daftar tab aplikasi.json."""
     import palet as PL
 
-    manifest = dict(manifest, css=PL.css_situs(manifest.get("palet") or "jadiasn"))
+    warna = PL.warna_situs(manifest.get("palet") or "jadiasn")
     folder = os.path.join(situs, app["id"])
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, "data.json"), "w", encoding="utf-8") as f:
@@ -265,7 +278,9 @@ def simpan_aplikasi(situs, app, manifest):
         with open(path, encoding="utf-8") as f:
             daftar = json.load(f)
     daftar = [x for x in daftar if x["id"] != app["id"]]
-    daftar.append({"id": app["id"], "nama": app["nama"], "urutan": app.get("urutan", 99)})
+    daftar.append({"id": app["id"], "nama": app["nama"], "tanda": app.get("tanda") or app["id"].upper(),
+                   "judul": manifest["judul"], "jumlah": len(manifest["materi"]), "warna": warna,
+                   "urutan": app.get("urutan", 99)})
     daftar.sort(key=lambda x: (x["urutan"], x["id"]))
     with open(path, "w", encoding="utf-8") as f:
         json.dump(daftar, f, ensure_ascii=False, indent=1)

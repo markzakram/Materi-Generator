@@ -70,46 +70,19 @@ PALET = {
 }
 
 
-PALET["jadiasn"]["situs"] = {
-    "terang": {"header": "#052C5F", "header-aksen": "#E8B41E", "header-redup": "#C9D6E6",
-               "aksen": "#052C5F", "aksen-teks": "#FFFFFF", "kuning": "#E8B41E", "kuning-teks": "#052C5F",
-               "pdf-bg": "#E8B41E", "pdf-teks": "#052C5F", "pdf-garis": "#E8B41E",
-               "pilih": "#3D6E99", "fokus": "#3D6E99", "bg": "#F3F6FA", "teks": "#0E2440", "redup": "#46597A",
-               "samar": "#7D8CA3", "garis": "#DDE4EE", "sorot": "#E8EFF7"},
-    "gelap": {"aksen": "#E8B41E", "aksen-teks": "#052C5F", "pdf-bg": "transparent", "pdf-teks": "#E8B41E",
-              "pilih": "#E8B41E", "fokus": "#E8B41E", "bg": "#031C3D", "kartu": "#0A2A52", "teks": "#E9EFF7",
-              "redup": "#B5C3D6", "garis": "#1C3F6B", "sorot": "#0F335F"},
-}
-PALET["jadiojk"]["situs"] = {
-    "terang": {"header": "#821517", "header-aksen": "#FFFFFF", "header-redup": "#F6D4D4",
-               "aksen": "#821517", "aksen-teks": "#FFFFFF", "kuning": "#ED2224", "kuning-teks": "#FFFFFF",
-               "pdf-bg": "#ED2224", "pdf-teks": "#FFFFFF", "pdf-garis": "#ED2224",
-               "pilih": "#ED2224", "fokus": "#B01818", "bg": "#FAF6F6", "teks": "#2A1213", "redup": "#6B4A4B",
-               "samar": "#9B8384", "garis": "#EDDDDD", "sorot": "#FBECEC"},
-    "gelap": {"aksen": "#ED2224", "aksen-teks": "#FFFFFF", "pdf-bg": "transparent", "pdf-teks": "#F58A8B",
-              "pdf-garis": "#ED2224", "pilih": "#F58A8B", "fokus": "#F58A8B", "bg": "#1C0708", "kartu": "#2C0E10",
-              "teks": "#F7ECEC", "redup": "#D8BDBE", "garis": "#4A1B1D", "sorot": "#3A1315"},
-}
-PALET["cerebrum"]["situs"] = {
-    "terang": {"header": "#A9292D", "header-aksen": "#F7BB2A", "header-redup": "#F6DAD2",
-               "aksen": "#A9292D", "aksen-teks": "#FFFFFF", "kuning": "#F7BB2A", "kuning-teks": "#133744",
-               "pdf-bg": "#F7BB2A", "pdf-teks": "#133744", "pdf-garis": "#F7BB2A",
-               "pilih": "#DE2C2C", "fokus": "#133744", "bg": "#FBF6F2", "teks": "#133744", "redup": "#4A606A",
-               "samar": "#84949B", "garis": "#EBDFD9", "sorot": "#FBEDE9"},
-    "gelap": {"aksen": "#F7BB2A", "aksen-teks": "#133744", "pdf-bg": "transparent", "pdf-teks": "#F7BB2A",
-              "pilih": "#F7BB2A", "fokus": "#F7BB2A", "bg": "#0B222B", "kartu": "#133744", "teks": "#F4EEE7",
-              "redup": "#B8C7CC", "garis": "#2A5060", "sorot": "#1B4655"},
-}
+# Warna halaman situs unduhan. Kerangkanya putih dan netral (sama dengan generator lain); tiap aplikasi
+# hanya menyumbang empat warna: merek (pilihan aktif, tombol utama), tint (latar pilihan aktif), dan aksen.
+PALET["jadiasn"]["situs"] = {"merek": "#052C5F", "merek-tint": "#EAF1F8", "merek-garis": "#B9CDE2",
+                             "aksen": "#E8B41E", "aksen-teks": "#052C5F"}
+PALET["jadiojk"]["situs"] = {"merek": "#821517", "merek-tint": "#FBEDED", "merek-garis": "#E9BDBE",
+                             "aksen": "#ED2224", "aksen-teks": "#FFFFFF"}
+PALET["cerebrum"]["situs"] = {"merek": "#A9292D", "merek-tint": "#FCEFE9", "merek-garis": "#EDC3B8",
+                              "aksen": "#F7BB2A", "aksen-teks": "#133744"}
 
 
-def css_situs(nama):
-    """Isi tema.css untuk situs unduhan: variabel warna halaman sesuai palet (terang dan gelap)."""
-    s = PALET[nama]["situs"]
-    baris = lambda d: " ".join(f"--{k}: {v};" for k, v in d.items())  # noqa: E731
-    return (f"/* Dibuat oleh generator/buat_situs.py dari palet '{nama}' (generator/palet.py). */\n"
-            f":root {{ {baris(s['terang'])} }}\n"
-            f"@media (prefers-color-scheme: dark) {{ :root:not([data-theme=\"light\"]) {{ {baris(s['gelap'])} }} }}\n"
-            f":root[data-theme=\"dark\"] {{ {baris(s['gelap'])} }}\n")
+def warna_situs(nama):
+    """Warna merek dan aksen aplikasi untuk aplikasi.json (tanda di daftar program) dan data.json."""
+    return PALET[nama]["situs"]
 
 
 def pakai_token(nama):
