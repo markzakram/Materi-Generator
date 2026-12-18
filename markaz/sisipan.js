@@ -42,7 +42,30 @@
     .mz-bar { height: 8px; border-radius: 99px; background: var(--garis); overflow: hidden; } .mz-bar i { display: block; height: 100%; width: 0; background: var(--aksen); transition: width .3s; }
     .mz-log { font-size: 12px; max-height: 260px; overflow: auto; white-space: pre-wrap; background: var(--latar); border: 1px solid var(--garis); border-radius: 10px; padding: 10px; }
     .mz-kecil { font-size: 12.5px; color: var(--redup); }
-    @media (max-width: 860px) { .mz-tabel .kepala-bagian, .mz-tabel .topik { grid-template-columns: 32px minmax(0, 1fr); } .mz-tabel .topik > :nth-child(n+3) { grid-column: 2; padding-top: 0; } }
+    dialog.mz-tanya { width: min(480px, 92vw); height: auto; max-height: 86vh; padding: 22px; display: none; overflow: auto; }
+    dialog.mz-tanya[open] { display: flex; flex-direction: column; gap: 12px; }
+    dialog.mz-tanya h2 { font-size: 19px; font-weight: 800; } dialog.mz-tanya ul { list-style: disc; padding-left: 20px; font-size: 13.5px; }
+    .mz-pilih-course { margin-top: 20px; display: grid; gap: 8px; }
+    .mz-course-daftar { max-height: 320px; overflow-y: auto; border: 1px solid var(--garis); border-radius: 10px; padding: 4px; scrollbar-width: thin; }
+    .mz-course-daftar .mz-kat { font-size: 11.5px; font-weight: 800; color: var(--redup); text-transform: uppercase; letter-spacing: .3px; padding: 10px 10px 4px; }
+    .mz-course-daftar button { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; border: 0; background: none; border-radius: 8px; padding: 8px 10px; }
+    .mz-course-daftar button:hover, .mz-course-daftar button:focus-visible { background: var(--merek-tint); color: var(--merek); }
+    .mz-course-daftar button b { font-weight: 600; } .mz-course-daftar button span { margin-left: auto; font-size: 12px; color: var(--redup); white-space: nowrap; }
+    .mz-label { font-style: normal; font-size: 10.5px; font-weight: 800; border-radius: 999px; padding: 1px 7px; background: var(--latar-2); color: var(--redup); border: 1px solid var(--garis); align-self: center; }
+    .mz-label.baru { background: #E3F4E8; color: #1F7A3A; border-color: transparent; } .mz-label.aktif { color: #1F7A3A; }
+    .mz-course-daftar button.terakhir b { color: var(--merek); font-weight: 700; }
+    .mz-terpilih { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border: 1px solid var(--merek-garis); background: var(--merek-tint); border-radius: 10px; padding: 10px 12px; }
+    .mz-terpilih > div { flex: 1; min-width: 200px; display: grid; } .mz-terpilih b { color: var(--merek); }
+    .mz-terpilih .mz-tombol { height: 36px; }
+    .mz-pil { border: 1px solid var(--garis-2); background: var(--latar); border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700; color: var(--tinta-2); }
+    .mz-pil:hover { border-color: var(--merek); color: var(--merek); } .mz-pil:disabled { opacity: .4; cursor: not-allowed; }
+    .mz-ada { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .mz-lihat { border: 1px solid var(--merek-garis); background: var(--latar); color: var(--merek); border-radius: 7px; padding: 2px 10px; font-size: 12.5px; font-weight: 700; }
+    .mz-lihat:hover { background: var(--merek); color: #fff; }
+    .mz-centang { display: grid; justify-items: center; gap: 2px; cursor: pointer; } .mz-centang em { font-style: normal; font-size: 10.5px; font-weight: 700; color: var(--redup); }
+    .mz-tabel .topik.timpa { background: #FFF8E6; } .mz-tabel .topik.timpa .mz-centang em { color: #8A5A00; }
+    .mz-tabel .kepala-bagian, .mz-tabel .topik { grid-template-columns: 44px minmax(0, 1fr) 210px 210px !important; }
+    @media (max-width: 860px) { .mz-tabel .kepala-bagian, .mz-tabel .topik { grid-template-columns: 40px minmax(0, 1fr) !important; } .mz-tabel .topik > :nth-child(n+3) { grid-column: 2; padding-top: 0; } }
   ` }));
 
   // menu kiri: satu bagian "Markaz" di bawah kelompok materi
@@ -109,48 +132,104 @@
       return;
     }
     $("mz").innerHTML = `<div class="kepala"><h1>Upload ke Markaz</h1><p>PDF program ini dikirim ke item Summary di Composer Course v2 platform ${esc(nama)}.</p></div>
-      <div class="mz-alat"><label>Course di ${esc(nama)}<select id="mz-course"><option>Memuat…</option></select></label>
-      <button class="mz-tombol" id="mz-periksa">Periksa</button></div><div id="mz-pesan"></div><div id="mz-aksi" class="mz-aksi"></div>
+      <div class="mz-pilih-course">
+        <div class="mz-terpilih" id="mz-terpilih" hidden></div>
+        <div id="mz-cari-wadah"><div class="cari"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4"/></svg>
+          <input type="search" id="mz-cari" placeholder="Cari course tujuan, misalnya: materi twk" aria-label="Cari course tujuan di ${esc(nama)}" autocomplete="off"></div>
+          <div class="mz-course-daftar" id="mz-course-daftar" role="listbox" aria-label="Course di ${esc(nama)}"><p class="mz-kecil">Memuat daftar course…</p></div></div>
+      </div>
+      <div id="mz-pesan"></div><div id="mz-aksi" class="mz-aksi"></div>
       <div id="mz-proses" hidden><div class="mz-bar"><i id="mz-bar"></i></div><p class="mz-kecil" id="mz-proses-teks"></p><div class="mz-log" id="mz-log" hidden></div></div>
       <div id="mz-daftar" class="mz-tabel"></div>`;
-    $("mz-periksa").onclick = periksa;
+    $("mz-cari").oninput = gambarCourse;
+    $("mz-cari").onkeydown = (e) => { if (e.key === "Enter") { const b = $("mz-course-daftar").querySelector("button"); if (b) b.click(); } };
     gambarPanel();
     muatCourse(pf);
-    if (DATA && DATA.platform === pf) gambarDaftar();
+    if (DATA && DATA.platform === pf) { tampilTerpilih(); gambarDaftar(); }
   }
 
+  // ---- pilih course: kotak cari + daftar yang tersaring -------------------------------------------
+  let COURSE = [];
   async function muatCourse(pf) {
     try {
       const { course } = await api("/api/course?platform=" + pf);
-      const s = $("mz-course"); if (!s) return;
-      s.innerHTML = course.map((c) => `<option value="${c.id}">${esc(c.kategori ? c.kategori + " › " : "")}${esc(c.nama)} (#${c.id})</option>`).join("") || "<option value=''>Tidak ada course</option>";
-      const simpan = localStorage.getItem("markaz.course." + pf);
-      if (DATA && DATA.platform === pf) s.value = DATA.course; else if (simpan && course.some((c) => String(c.id) === simpan)) s.value = simpan;
+      if (pf !== platform()[0]) return;
+      COURSE = course; gambarCourse();
     } catch (e) { pesan("galat", e.message); }
   }
-
-  // ringkasan, tombol unggah, dan kemajuan ada di kolom tengah supaya tetap terlihat di layar sempit;
-  // panel kanan hanya berisi akun.
-  function gambarPanel() {
-    const b = DATA ? DATA.baris : [];
-    const n = dipilih().length, timpa = dipilih(true).length;
-    const timpaLama = $("mz-timpa")?.checked;
-    $("mz-aksi").innerHTML = DATA ? `<div class="mz-ringkas"><span class="mz-chip">${b.length} item</span>
-        <span class="mz-chip ok">${b.filter(bisa).length} Summary punya PDF generator</span>
-        <span class="mz-chip">${b.filter((r) => r.pdf_markaz).length} sudah ada PDF di Markaz</span>
-        <span class="mz-chip amber">${b.filter((r) => r.summary && !bisa(r)).length} Summary tanpa PDF cocok</span></div>
-      <div class="mz-baris-aksi"><label class="mz-kecil"><input type="checkbox" id="mz-timpa" ${timpaLama ? "checked" : ""}> Timpa PDF yang sudah ada</label>
-        <button class="mz-tombol" id="mz-unggah" ${n && !sibuk ? "" : "disabled"}>Unggah ${n} item${timpa ? ` (${timpa} menimpa)` : ""}</button></div>` : "";
-    panel.innerHTML = `<div><h2>Akun Markaz</h2><p class="letak">${esc(email)}</p></div>
-      <p class="mz-kecil">Periksa mencocokkan setiap item Summary di Composer dengan PDF program ini berdasarkan nama. PDF yang sudah ada di Markaz tidak ditimpa, kecuali Anda memintanya.</p>
-      <button class="tombol" id="mz-keluar">Keluar dari Markaz</button>`;
-    $("mz-keluar").onclick = async () => { await api("/api/logout", {}); email = null; DATA = null; gambar(); };
-    if ($("mz-unggah")) $("mz-unggah").onclick = unggah;
-    if ($("mz-timpa")) $("mz-timpa").onchange = gambarPanel;
+  function gambarCourse() {
+    const w = $("mz-course-daftar"); if (!w) return;
+    const kata = ($("mz-cari").value || "").toLowerCase().split(/\s+/).filter(Boolean);
+    const simpan = localStorage.getItem("markaz.course." + platform()[0]);
+    const cocok = COURSE.filter((c) => { const t = `${c.kategori} ${c.nama} #${c.id} ${c.id} ${c.baru ? "new baru" : ""} ${c.status}`.toLowerCase(); return kata.every((k) => t.includes(k)); });
+    if (!cocok.length) { w.innerHTML = `<p class="mz-kecil">${COURSE.length ? "Tidak ada course yang cocok." : "Tidak ada course."}</p>`; return; }
+    let kat = null, html = "";
+    for (const c of cocok) {
+      if (c.kategori !== kat) { kat = c.kategori; html += `<div class="mz-kat">${esc(kat || "Tanpa kategori")}</div>`; }
+      html += `<button type="button" role="option" data-id="${c.id}" class="${String(c.id) === simpan ? "terakhir" : ""}"><b>${esc(c.nama)}</b>${c.baru ? `<i class="mz-label baru">NEW</i>` : ""}${c.status ? `<i class="mz-label ${c.status === "Aktif" ? "aktif" : ""}">${esc(c.status)}</i>` : ""}<span>#${c.id}${String(c.id) === simpan ? " · terakhir dipakai" : ""}</span></button>`;
+    }
+    w.innerHTML = html;
+    w.querySelectorAll("button").forEach((b) => b.onclick = () => periksa(+b.dataset.id));
+  }
+  function tampilTerpilih() {
+    const c = COURSE.find((x) => x.id === DATA?.course) || { nama: DATA?.judul, kategori: "", id: DATA?.course };
+    $("mz-terpilih").hidden = false; $("mz-cari-wadah").hidden = true;
+    $("mz-terpilih").innerHTML = `<div><span class="mz-kecil">Course tujuan</span><b>${esc(c.kategori ? c.kategori + " › " : "")}${esc(c.nama)} <span class="mz-kecil">#${c.id}${c.baru ? " · NEW" : ""}${c.status ? " · " + esc(c.status) : ""}</span></b></div>
+      <button type="button" class="mz-tombol dua" id="mz-ulang">Periksa ulang</button><button type="button" class="mz-tombol dua" id="mz-ganti">Ganti course</button>`;
+    $("mz-ganti").onclick = () => { $("mz-terpilih").hidden = true; $("mz-cari-wadah").hidden = false; $("mz-cari").focus(); gambarCourse(); };
+    $("mz-ulang").onclick = () => periksa(DATA.course);
   }
 
+  // ---- ringkasan + tombol unggah (kolom tengah) dan akun (panel kanan) ------------------------------
   const bisa = (r) => r.summary && r.status === "cocok" && r.deck && r.deck.ada;
-  const dipilih = (hanyaAda) => [...document.querySelectorAll("#mz-daftar input:checked")].filter((i) => !hanyaAda || i.dataset.ada === "1").map((i) => +i.dataset.id);
+  const terpilih = () => [...document.querySelectorAll("#mz-daftar input:checked")].map((i) => DATA.baris.find((r) => r.id === +i.dataset.id));
+
+  function gambarPanel() {
+    if (!$("mz-aksi")) return;
+    const b = DATA ? DATA.baris : [], pilih = DATA ? terpilih() : [];
+    const ada = b.filter((r) => r.pdf_markaz), sama = ada.filter((r) => r.sama === true), beda = ada.filter((r) => r.sama === false && bisa(r));
+    const nTimpa = pilih.filter((r) => r.pdf_markaz).length;
+    $("mz-aksi").innerHTML = DATA ? `<div class="mz-ringkas"><span class="mz-chip">${b.length} item</span>
+        <span class="mz-chip">${b.filter((r) => r.summary).length} Summary</span>
+        <span class="mz-chip ${ada.length ? "ok" : ""}">${ada.length} sudah ada PDF</span>
+        ${ada.length ? `<span class="mz-chip">${sama.length} sama dengan generator</span><span class="mz-chip ${beda.length ? "amber" : ""}">${beda.length} berbeda</span>` : ""}
+        <span class="mz-chip">${b.filter((r) => r.summary && !r.pdf_markaz && bisa(r)).length} belum ada PDF</span>
+        ${b.filter((r) => r.summary && !bisa(r)).length ? `<span class="mz-chip amber">${b.filter((r) => r.summary && !bisa(r)).length} tanpa PDF cocok</span>` : ""}</div>
+      <div class="mz-baris-aksi">
+        <span class="mz-kecil">Pilih cepat:</span>
+        <button type="button" class="mz-pil" data-pil="belum">Yang belum ada PDF</button>
+        <button type="button" class="mz-pil" data-pil="beda" ${beda.length ? "" : "disabled"}>+ Timpa yang berbeda</button>
+        <button type="button" class="mz-pil" data-pil="kosong">Kosongkan</button>
+        <button class="mz-tombol" id="mz-unggah" ${pilih.length && !sibuk ? "" : "disabled"}>Unggah ${pilih.length} item${nTimpa ? ` (${nTimpa} menimpa)` : ""}</button></div>` : "";
+    $("mz-aksi").querySelectorAll(".mz-pil").forEach((t) => t.onclick = () => pilihCepat(t.dataset.pil));
+    if ($("mz-unggah")) $("mz-unggah").onclick = unggah;
+    panel.innerHTML = `<div><h2>Akun Markaz</h2><p class="letak">${esc(email)}</p></div>
+      <p class="mz-kecil">Setelah course dipilih, setiap item Summary diperiksa: sudah ada PDF atau belum, dan apakah PDF itu sama persis dengan PDF generator. Item yang sudah punya PDF tidak dicentang otomatis; centang sendiri kalau mau menimpanya.</p>
+      <button class="tombol" id="mz-keluar">Keluar dari Markaz</button>`;
+    $("mz-keluar").onclick = async () => { await api("/api/logout", {}); email = null; DATA = null; gambar(); };
+  }
+
+  function pilihCepat(jenis) {
+    document.querySelectorAll("#mz-daftar input:not(:disabled)").forEach((i) => {
+      const r = DATA.baris.find((x) => x.id === +i.dataset.id);
+      if (jenis === "kosong") i.checked = false;
+      else if (jenis === "belum") i.checked = !r.pdf_markaz && !r.deck.sembunyi;
+      else if (jenis === "beda" && r.pdf_markaz && r.sama === false) i.checked = true;
+      tandaiBaris(i);
+    });
+    gambarPanel();
+  }
+  function tandaiBaris(i) { i.closest(".topik").classList.toggle("timpa", i.checked && i.dataset.ada === "1"); }
+
+  // ---- tabel isi course --------------------------------------------------------------------------
+  function lihatPdf(judul, url) {
+    const d = $("lihat");
+    $("lihat-judul").textContent = judul;
+    d.querySelector("iframe")?.remove();
+    d.append(Object.assign(document.createElement("iframe"), { src: url + "#toolbar=0&navpanes=0&view=FitH", title: judul }));
+    d.showModal();
+  }
+  const tgl = (s) => s ? new Date(s).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" }) : "";
 
   function gambarDaftar() {
     let bab = null, html = "";
@@ -158,17 +237,24 @@
       if (r.chapter !== bab) {
         if (bab !== null) html += "</section>";
         bab = r.chapter;
-        html += `<section><div class="kepala-bagian"><h2>${esc(bab)}</h2><span>Di Markaz</span><span>PDF generator</span></div>`;
+        html += `<section><div class="kepala-bagian"><h2>${esc(bab)}</h2><span>Sudah ada di Markaz</span><span>PDF generator</span></div>`;
       }
       const ok = bisa(r), centang = ok && !r.pdf_markaz && !r.deck.sembunyi;
-      const markaz = r.pdf_markaz ? `<span class="mz-chip ok">Ada</span>` : r.summary ? `<span class="mz-chip">Belum</span>` : `<span class="mz-kecil">${esc(r.tipe)}</span>`;
-      const gen = r.deck ? `${esc(r.deck.berkas)}<small>${mb(r.deck.ukuran)}${r.deck.ada ? "" : " · berkas tidak ada"}${r.deck.sembunyi ? " · disembunyikan di situs" : ""}</small>`
-        : r.summary ? `<span class="mz-chip amber">${esc(r.catatan)}</span>` : `<span class="mz-kecil">bukan Summary</span>`;
-      html += `<div class="topik ${ok ? "" : "mati"}"><div><input type="checkbox" data-id="${r.id}" data-ada="${r.pdf_markaz ? 1 : 0}" ${ok ? "" : "disabled"} ${centang ? "checked" : ""} aria-label="Pilih ${esc(r.nama)}"></div>
+      let markaz;
+      if (r.pdf_markaz) {
+        const status = r.sama === true ? `<span class="mz-chip ok">Sama dengan generator</span>` : r.sama === false ? `<span class="mz-chip amber">Berbeda dari generator</span>` : "";
+        markaz = `<div class="mz-ada"><button type="button" class="mz-lihat" data-url="${esc(r.pdf_url)}" data-judul="Markaz: ${esc(r.nama)}">Lihat PDF</button>${status}</div>
+          <small>${[mb(r.pdf_ukuran), tgl(r.pdf_tanggal)].filter(Boolean).join(" · ")}</small>`;
+      } else markaz = r.summary ? `<span class="mz-chip">Belum ada PDF</span>` : `<span class="mz-kecil">${esc(r.tipe)}, dilewati</span>`;
+      const gen = r.deck && r.summary ? `<div class="mz-ada"><button type="button" class="mz-lihat" data-url="${esc(r.deck.url)}" data-judul="Generator: ${esc(r.nama)}">Lihat PDF</button></div>
+          <small>${esc(r.deck.berkas)} · ${mb(r.deck.ukuran)}${r.deck.ada ? "" : " · berkas tidak ada"}${r.deck.sembunyi ? " · disembunyikan di situs" : ""}</small>`
+        : r.summary ? `<span class="mz-chip amber">${esc(r.catatan)}</span>` : "";
+      html += `<div class="topik ${ok ? "" : "mati"}"><label class="mz-centang">${ok ? `<input type="checkbox" data-id="${r.id}" data-ada="${r.pdf_markaz ? 1 : 0}" ${centang ? "checked" : ""} aria-label="Pilih ${esc(r.nama)}">` : ""}${ok && r.pdf_markaz ? "<em>Timpa</em>" : ""}</label>
         <div class="nama"><b>${esc(r.nomor)}. ${esc(r.nama)}</b>${r.deck && r.catatan ? `<small>${esc(r.catatan)}</small>` : ""}</div><div>${markaz}</div><div>${gen}</div></div>`;
     }
     $("mz-daftar").innerHTML = html + "</section>";
-    $("mz-daftar").onchange = () => gambarPanel();
+    $("mz-daftar").onchange = (e) => { if (e.target.matches("input")) tandaiBaris(e.target); gambarPanel(); };
+    $("mz-daftar").onclick = (e) => { const b = e.target.closest(".mz-lihat"); if (b) lihatPdf(b.dataset.judul, b.dataset.url); };
     gambarPanel();
   }
 
@@ -186,29 +272,49 @@
     }
   }
 
-  async function periksa() {
-    const pf = platform()[0], c = $("mz-course").value; if (!c) return;
-    localStorage.setItem("markaz.course." + pf, c);
-    sibuk = true; $("mz-periksa").disabled = true; $("mz-daftar").innerHTML = ""; DATA = null; gambarPanel(); pesan("", "Memeriksa item di Composer…");
-    try { const { job } = await api("/api/periksa", { platform: pf, course: c, aplikasi: aplikasi() }); DATA = await tunggu(job, false); pesan(); sibuk = false; $("mz-proses").hidden = true; gambarDaftar(); }
-    catch (e) { pesan("galat", e.message); sibuk = false; gambarPanel(); }
-    if ($("mz-periksa")) $("mz-periksa").disabled = false;
+  async function periksa(id) {
+    const pf = platform()[0];
+    localStorage.setItem("markaz.course." + pf, id);
+    const c = COURSE.find((x) => x.id === id);
+    sibuk = true; $("mz-daftar").innerHTML = ""; DATA = null; gambarPanel();
+    $("mz-cari-wadah").hidden = true; $("mz-terpilih").hidden = false;
+    $("mz-terpilih").innerHTML = `<div><span class="mz-kecil">Course tujuan</span><b>${esc(c ? (c.kategori ? c.kategori + " › " : "") + c.nama : "#" + id)}</b></div>`;
+    pesan("", "Membuka setiap item di Composer untuk melihat isinya…");
+    try {
+      const { job } = await api("/api/periksa", { platform: pf, course: id });
+      DATA = await tunggu(job, false); pesan(); sibuk = false; $("mz-proses").hidden = true; tampilTerpilih(); gambarDaftar();
+    } catch (e) { pesan("galat", e.message); sibuk = false; $("mz-proses").hidden = true; $("mz-terpilih").hidden = true; $("mz-cari-wadah").hidden = false; gambarPanel(); }
+  }
+
+  // Konfirmasi di dalam halaman (confirm() bawaan browser tidak bisa dijawab di beberapa browser tertanam).
+  const dlg = document.createElement("dialog");
+  dlg.className = "mz-tanya";
+  document.body.append(dlg);
+  function tanya(judul, isi, peringatan, daftar) {
+    dlg.innerHTML = `<h2>${esc(judul)}</h2><p>${esc(isi)}</p>${peringatan ? `<p class="mz-pesan amber">${esc(peringatan)}</p><ul>${daftar.slice(0, 15).map((n) => `<li>${esc(n)}</li>`).join("")}${daftar.length > 15 ? `<li>dan ${daftar.length - 15} lainnya</li>` : ""}</ul>` : ""}
+      <div class="mz-baris-aksi"><button type="button" class="mz-tombol dua" value="tidak">Batal</button><button type="button" class="mz-tombol" value="ya">Ya, unggah</button></div>`;
+    return new Promise((selesai) => {
+      dlg.querySelectorAll("button").forEach((b) => b.onclick = () => { dlg.close(); selesai(b.value === "ya"); });
+      dlg.oncancel = () => selesai(false);
+      dlg.showModal(); dlg.querySelector('[value="ya"]').focus();
+    });
   }
 
   async function unggah() {
-    const ids = dipilih(), timpa = $("mz-timpa").checked, nTimpa = dipilih(true).length;
-    if (nTimpa && !timpa) { pesan("amber", `${nTimpa} item terpilih sudah punya PDF di Markaz. Centang "Timpa PDF yang sudah ada" atau hapus centangnya.`); return; }
-    if (!confirm(`Unggah PDF ke ${ids.length} item di "${DATA.judul}"?` + (nTimpa ? `\n${nTimpa} PDF lama akan diganti.` : ""))) return;
-    sibuk = true; $("mz-periksa").disabled = true; $("mz-unggah").disabled = true; pesan();
+    const pilih = terpilih(), nTimpa = pilih.filter((r) => r.pdf_markaz).length;
+    const timpaNama = pilih.filter((r) => r.pdf_markaz).map((r) => r.nama);
+    if (!await tanya(`Unggah PDF ke ${pilih.length} item?`, `Course tujuan: ${DATA.judul} (#${DATA.course}).`,
+      timpaNama.length ? `${timpaNama.length} item sudah punya PDF dan akan ditimpa:` : "", timpaNama)) return;
+    sibuk = true; $("mz-unggah").disabled = true; $("mz-ulang") && ($("mz-ulang").disabled = true); pesan();
     try {
-      const { job } = await api("/api/unggah", { platform: DATA.platform, course: DATA.course, items: ids, timpa, aplikasi: aplikasi() });
+      const { job } = await api("/api/unggah", { platform: DATA.platform, course: DATA.course, items: pilih.map((r) => r.id), timpa: nTimpa > 0 });
       const h = await tunggu(job, true), n = (s) => h.hasil.filter((x) => x.status === s).length;
-      for (const x of h.hasil) { const r = DATA.baris.find((b) => b.id === x.id); if (r && x.pdf_markaz) r.pdf_markaz = x.pdf_markaz; }
+      for (const x of h.hasil) { const r = DATA.baris.find((b) => b.id === x.id); if (r && x.pdf_markaz) Object.assign(r, { pdf_markaz: x.pdf_markaz, pdf_url: x.pdf_url, pdf_ukuran: x.pdf_ukuran, pdf_tanggal: x.pdf_tanggal, sama: x.sama }); }
       const log = $("mz-log").textContent;
       sibuk = false; gambarDaftar(); $("mz-log").textContent = log;
       pesan(n("gagal") ? "amber" : "ok", `Selesai: ${n("ok")} terunggah, ${n("lewat")} dilewati, ${n("gagal")} gagal.`);
     } catch (e) { sibuk = false; pesan("galat", e.message); gambarPanel(); }
-    $("mz-periksa").disabled = false;
+    if ($("mz-ulang")) $("mz-ulang").disabled = false;
   }
 
   api("/api/saya?cek=1").then((j) => { email = j.email; if (new URLSearchParams(location.search).has("markaz")) masuk(); }).catch(() => {});

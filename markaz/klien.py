@@ -70,6 +70,7 @@ class Composer:
     komponen: dict
     csrf: str
     items: list[Item] = field(default_factory=list)
+    storage: str = ""   # alamat dasar berkas (storageUrl), mis. https://st-3.cerehub.id/v3/jadiasn
 
 
 def _teks(el) -> str:
@@ -123,8 +124,11 @@ def baca_daftar_course(html: str) -> list[dict]:
             continue
         nama = tr[0].xpath(".//*[contains(concat(' ', @class, ' '), ' fw-semibold ')]")
         kat = tr[0].xpath(".//span[contains(@class, 'badge')]")
+        sel = [_teks(td) for td in tr[0].xpath("./td")]
         out[int(m.group(1))] = {"id": int(m.group(1)), "nama": _teks(nama[0]) if nama else f"Course {m.group(1)}",
-                                "kategori": _teks(kat[0]) if kat else ""}
+                                "kategori": _teks(kat[0]) if kat else "",
+                                "baru": any(_teks(x).upper() == "NEW" for x in kat),
+                                "status": next((t for t in sel if t in ("Aktif", "Nonaktif")), "")}
     return list(out.values())
 
 
@@ -222,7 +226,8 @@ class KlienMarkaz:
         if not komp or not csrf:
             raise GagalMarkaz("Halaman Composer tidak dikenali (komponen Livewire tidak ditemukan)")
         judul, items = baca_pohon(html)
-        c = Composer(platform, course_id, judul, komp, csrf, items)
+        c = Composer(platform, course_id, judul, komp, csrf, items,
+                     (komp["serverMemo"]["data"].get("storageUrl") or "").rstrip("/"))
         if cek_item:
             for it in items:
                 self.muat_item(c, it)
@@ -236,8 +241,21 @@ class KlienMarkaz:
         it.tipe, it.pdf = ed.get("type"), ed.get("file_content")
         return ed
 
-    def unggah_pdf(self, c: Composer, it: Item, path: str) -> str:
-        """Unggah satu PDF ke item Summary lalu simpan. Mengembalikan file_content baru."""
+    def unggah_pdf(self, c: Composer, it: Item, path: str, ulang: int = 1) -> str:
+        """Unggah satu PDF ke item Summary lalu simpan. Mengembalikan file_content baru.
+
+        Sesekali Markaz menyimpan item tanpa PDF-nya (pernah terjadi 1 dari 23); dalam kasus itu
+        seluruh langkah diulang sekali.
+        """
+        try:
+            return self._unggah_sekali(c, it, path)
+        except GagalMarkaz as e:
+            if ulang > 0 and "belum tercatat" in str(e):
+                time.sleep(2)
+                return self.unggah_pdf(c, it, path, ulang - 1)
+            raise
+
+    def _unggah_sekali(self, c: Composer, it: Item, path: str) -> str:
         ukuran = os.path.getsize(path)
         if ukuran > BATAS_PDF:
             raise GagalMarkaz(f"PDF lebih dari 5 MB ({ukuran / 1e6:.1f} MB)")
@@ -284,6 +302,16 @@ class KlienMarkaz:
         if not ed.get("file_content"):
             raise GagalMarkaz("Sudah disimpan, tetapi PDF belum tercatat di item")
         return ed["file_content"]
+
+    def info_berkas(self, url: str) -> dict:
+        """Ukuran, tanggal, dan MD5 (ETag Google Cloud Storage) PDF yang sudah ada di Markaz."""
+        r = self.s.head(url, timeout=30)
+        if r.status_code >= 400:
+            return {}
+        etag = (r.headers.get("ETag") or "").strip('"')
+        return {"ukuran": int(r.headers.get("Content-Length") or 0) or None,
+                "tanggal": r.headers.get("Last-Modified"),
+                "md5": etag if re.fullmatch(r"[0-9a-f]{32}", etag) else None}
 
     @staticmethod
     def _galat(eff: dict) -> str | None:

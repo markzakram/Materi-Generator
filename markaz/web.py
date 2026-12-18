@@ -12,6 +12,7 @@ Markaz, supaya tidak perlu login lagi setelah server atau komputer dinyalakan ul
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import secrets
@@ -215,13 +216,49 @@ def _mulai(fungsi, *arg) -> str:
     return jid
 
 
-def _baris(it, c) -> dict:
+_md5: dict[tuple, str] = {}
+
+
+def _md5_lokal(path: str) -> str | None:
+    if not os.path.exists(path):
+        return None
+    kunci = (path, os.path.getmtime(path), os.path.getsize(path))
+    if kunci not in _md5:
+        h = hashlib.md5()
+        with open(path, "rb") as f:
+            for blok in iter(lambda: f.read(1 << 20), b""):
+                h.update(blok)
+        _md5[kunci] = h.hexdigest()
+    return _md5[kunci]
+
+
+def _info_markaz(k: KlienMarkaz, comp, it, deck) -> dict:
+    """Keterangan PDF yang sudah ada di item: alamat, ukuran, tanggal, dan sama/tidak dengan PDF generator."""
+    if not it.pdf:
+        return {"pdf_url": None, "pdf_ukuran": None, "pdf_tanggal": None, "sama": None}
+    url = f"{comp.storage}/{it.pdf}" if comp.storage and not it.pdf.startswith("http") else it.pdf
+    try:
+        info = k.info_berkas(url)
+    except Exception:  # noqa: BLE001
+        info = {}
+    sama = None
+    if deck and info.get("md5"):
+        sama = info["md5"] == _md5_lokal(deck["pdf"])
+    return {"pdf_url": url, "pdf_ukuran": info.get("ukuran"), "pdf_tanggal": info.get("tanggal"), "sama": sama}
+
+
+def _url_lokal(path: str) -> str:
+    rel = os.path.relpath(path, SITUS).replace(os.sep, "/")
+    return "/" + rel + f"?v={int(os.path.getmtime(path))}" if os.path.exists(path) else ""
+
+
+def _baris(it, c, info) -> dict:
     d = c.get("deck")
     return {"id": it.id, "nomor": it.nomor, "nama": it.nama, "chapter": it.chapter,
-            "tipe": TIPE_ITEM.get(it.tipe, "?"), "summary": it.tipe == 3, "pdf_markaz": it.pdf,
+            "tipe": TIPE_ITEM.get(it.tipe, "?"), "summary": it.tipe == 3, "pdf_markaz": it.pdf, **info,
             "status": c["status"], "catatan": c["catatan"],
             "deck": d and {"id": d["id"], "nama": d["nama"], "berkas": os.path.basename(d["pdf"]),
-                           "ukuran": d["ukuran"], "ada": os.path.exists(d["pdf"]),
+                           "ukuran": d["ukuran"], "ada": os.path.exists(d["pdf"]), "url": _url_lokal(d["pdf"]),
                            "sembunyi": d["sembunyi"]}}
 
 
@@ -234,7 +271,7 @@ def _periksa(st, k: KlienMarkaz, platform: str, course_id: int):
         st["maju"] += 1
     peta = CK.cocokkan(comp.items, CK.muat_deck(platform))
     return {"judul": comp.judul, "platform": platform, "course": course_id,
-            "baris": [_baris(it, peta[it.id]) for it in comp.items]}
+            "baris": [_baris(it, peta[it.id], _info_markaz(k, comp, it, peta[it.id]["deck"])) for it in comp.items]}
 
 
 def _unggah(st, k: KlienMarkaz, platform: str, course_id: int, ids: list[int], timpa: bool):
@@ -256,7 +293,8 @@ def _unggah(st, k: KlienMarkaz, platform: str, course_id: int, ids: list[int], t
                 baris.update(status="lewat", pesan="Sudah ada PDF; dilewati")
             else:
                 pdf = k.unggah_pdf(comp, it, c["deck"]["pdf"])
-                baris.update(status="ok", pesan=os.path.basename(c["deck"]["pdf"]), pdf_markaz=pdf)
+                baris.update(status="ok", pesan=os.path.basename(c["deck"]["pdf"]), pdf_markaz=pdf,
+                             **_info_markaz(k, comp, it, c["deck"]))
         except SesiHabis:
             raise
         except Exception as e:  # noqa: BLE001
