@@ -69,6 +69,21 @@ Isi `situs/`: `index.html` (halaman), `aplikasi.json` (daftar program dan warnan
 
 Deploy di Vercel: buat proyek dari repo yang sama dengan Root Directory = `situs`, Framework Preset = Other, tanpa perintah build. Isi satu env variable, `MATERI_SANDI`, dengan sandi akses. `middleware.ts` meminta sandi itu (kotak login bawaan browser, nama pengguna bebas) sebelum halaman atau berkas apa pun dibuka; tanpa `MATERI_SANDI` situs menjawab 503. Vercel Authentication di Settings › Deployment Protection boleh dimatikan karena aksesnya sudah dijaga sandi. Server lokal (`python -m http.server`) tidak memakai sandi.
 
+## Upload ke Markaz (lokal)
+
+Situs yang sama dengan di Vercel, ditambah menu **Upload ke Markaz** di kiri. Fitur ini hanya ada saat dijalankan lokal, karena PDF yang diunggah diambil dari folder `situs/` di komputer ini:
+
+```powershell
+.\jalankan-lokal.bat        # atau: python markaz\web.py, lalu buka http://127.0.0.1:5070
+```
+
+1. Klik **Upload ke Markaz**, lalu login dengan akun Markaz sendiri. Password tidak disimpan. Yang disimpan hanya cookie sesi Markaz di `data/markaz/` (tidak ikut git, berlaku 30 hari sejak terakhir dipakai), jadi setelah server atau komputer dinyalakan ulang Anda tetap masuk. Kalau sesi di Markaz sudah habis, halaman meminta login lagi. **Keluar dari Markaz** menghapus sesi yang tersimpan.
+2. Pilih program di kiri (JadiASN → platform `jadiasn`, JadiOJK → `jadiojk`, UTBK → `cerebrum`), lalu pilih course Composer (Course v2).
+3. **Periksa** membuka setiap item di Composer dan mencocokkan nama item Summary dengan PDF program itu (`bab` di `data.json`, tanpa awalan seperti "TWK Nasionalisme -"). Item Video/Quiz dilewati. Deck yang disembunyikan di situs tidak dicentang otomatis.
+4. Centang item lalu **Unggah**. Caranya sama dengan memilih berkas di Editor Summary (PDF) lalu menekan Simpan: `selectItem` → `startUpload("pdfFile")` → kirim berkas → `finishUpload` → `saveItemEditor`. PDF yang sudah ada di Markaz tidak ditimpa, kecuali "Timpa PDF yang sudah ada" dicentang. Setelah disimpan, item dibuka lagi untuk memastikan PDF-nya tercatat.
+
+Batas dari Composer: PDF maksimal 5 MB dan lebar halaman maksimal 16 inci (deck General tepat 16 inci). Kode ada di `markaz/` (`klien.py` untuk Markaz, `cocok.py` untuk pencocokan nama, `web.py` untuk server, `sisipan.js` untuk tampilan yang disisipkan ke `situs/index.html`). Klien membaca HTML Markaz, jadi bisa rusak bila tampilan Composer diubah.
+
 ## Impor dokumen Google Docs
 
 `konten/katalog.json` mendaftar 49 dokumen TWK dan TKP (lihat di bawah) dan 46 dokumen TIU di kolom D sheet "Kerangka Course" (Mapping SKD 2027) sebagai 75 deck: kelompok, bab, baris sheet, dan ID dokumen. Untuk membuat ulang naskah setelah dokumen diperbarui:

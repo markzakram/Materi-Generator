@@ -2,3 +2,4 @@
 -r requirements.txt
 PyMuPDF>=1.26
 pywin32>=306; sys_platform == "win32"
+requests>=2.31        # Upload ke Markaz (markaz/web.py)
