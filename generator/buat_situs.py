@@ -193,6 +193,12 @@ def main(argv=None):
     # <aplikasi>/data.json; berkas unduhan di <keluar>/<aplikasi>/unduh dan /sampul.
     folder_app = os.path.join(a.keluar, app["id"])
     lama, tanggal_lama = {}, None
+    # Tanggal tiap deck untuk tanda "Baru/Diperbarui hari ini" di situs (index.html), memakai tanggal WIB.
+    hari_ini = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).date().isoformat()
+    path_lama, pernah = os.path.join(folder_app, "data.json"), None
+    if os.path.exists(path_lama):
+        with open(path_lama, encoding="utf-8") as f:
+            pernah = {x["id"]: x for x in json.load(f)["materi"]}
     if sebagian:  # bangun sebagian: materi lain diambil dari data.json yang ada
         path_data = os.path.join(folder_app, "data.json")
         if not os.path.exists(path_data):
@@ -229,7 +235,11 @@ def main(argv=None):
             continue
         slug = _slug(m["naskah"])
         item = {"id": m["id"], "bab": m["bab"], "judul": naskah["meta"]["judul"], "dokumen": m["url"],
-                "jenis": BM.jenis_deck(naskah), **susunan(m, katalog), "tema": {}}
+                "jenis": BM.jenis_deck(naskah), **susunan(m, katalog), "diperbarui": hari_ini, "tema": {}}
+        if pernah is not None and m["id"] not in pernah:
+            item["dibuat"] = hari_ini
+        elif (pernah or {}).get(m["id"], {}).get("dibuat"):
+            item["dibuat"] = pernah[m["id"]]["dibuat"]
         for tema, path in template.items():
             prs, b = BM.buat_deck(naskah, path, konten, tema, palet=palet)
             nama = _nama_aman(BM.nama_file(naskah)) + VARIAN[tema][1]
@@ -255,7 +265,7 @@ def main(argv=None):
 
     manifest = {"judul": katalog.get("judul", "Materi"), "merek": katalog.get("merek", "Cerebrum · Materi"),
                 "sumber_sheet": katalog.get("sumber_sheet"),
-                "dibuat": tanggal_lama or datetime.date.today().isoformat(), "palet": palet,
+                "dibuat": tanggal_lama or hari_ini, "palet": palet,
                 "tema": [{"id": t, "nama": VARIAN[t][0]} for t in template], "materi": data}
     simpan_aplikasi(a.keluar, app, manifest)
     ukuran = lambda d: sum(os.path.getsize(os.path.join(r, n)) for r, _, fs in os.walk(d) for n in fs)  # noqa: E731

@@ -33,6 +33,12 @@
     .mz-tabel .topik.mati { color: var(--redup); }
     .mz-tabel .nama b { font-weight: 600; } .mz-tabel small { display: block; color: var(--redup); font-size: 12px; overflow-wrap: anywhere; }
     .mz-chip { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--latar-2); color: var(--redup); border: 1px solid var(--garis); }
+    .mz-chip.merah { background: #FDE5E3; color: #A3261B; border-color: transparent; text-decoration: none; }
+    .mz-peringatan { display: block; margin-top: 4px; color: #A3261B; font-weight: 600; }
+    .mz-belum { background: #FFF8F7; border-radius: 12px; padding: 0 12px 6px; margin-bottom: 14px; }
+    .mz-belum > p { margin: 6px 0 4px; }
+    .mz-tambahan { margin-bottom: 14px; } .mz-tambahan summary { cursor: pointer; font-weight: 700; color: var(--redup); padding: 6px 0; }
+    .mz-mirip { color: #8A5A00 !important; }
     .mz-chip.ok { background: #E3F4E8; color: #1F7A3A; border-color: transparent; } .mz-chip.amber { background: #FFF1D0; color: #8A5A00; border-color: transparent; }
     .mz-ringkas { display: flex; flex-wrap: wrap; gap: 6px; }
     .mz-aksi { position: sticky; top: 0; z-index: 3; background: var(--latar); display: grid; gap: 10px; }
@@ -64,6 +70,7 @@
     .mz-lihat:hover { background: var(--merek); color: #fff; }
     .mz-centang { display: grid; justify-items: center; gap: 2px; cursor: pointer; } .mz-centang em { font-style: normal; font-size: 10.5px; font-weight: 700; color: var(--redup); }
     .mz-tabel .topik.timpa { background: #FFF8E6; } .mz-tabel .topik.timpa .mz-centang em { color: #8A5A00; }
+    .mz-hari { display: inline-block; border-radius: 999px; padding: 1px 9px; margin-left: 6px; background: #E3F4E8; color: #1F7A3A; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
     .mz-tabel .kepala-bagian, .mz-tabel .topik { grid-template-columns: 44px minmax(0, 1fr) 210px 210px !important; }
     @media (max-width: 860px) { .mz-tabel .kepala-bagian, .mz-tabel .topik { grid-template-columns: 40px minmax(0, 1fr) !important; } .mz-tabel .topik > :nth-child(n+3) { grid-column: 2; padding-top: 0; } }
   ` }));
@@ -181,7 +188,7 @@
   }
 
   // ---- ringkasan + tombol unggah (kolom tengah) dan akun (panel kanan) ------------------------------
-  const bisa = (r) => r.summary && r.status === "cocok" && r.deck && r.deck.ada;
+  const bisa = (r) => r.summary && (r.status === "cocok" || r.status === "mirip") && r.deck && r.deck.ada;
   const terpilih = () => [...document.querySelectorAll("#mz-daftar input:checked")].map((i) => DATA.baris.find((r) => r.id === +i.dataset.id));
 
   function gambarPanel() {
@@ -193,8 +200,12 @@
         <span class="mz-chip">${b.filter((r) => r.summary).length} Summary</span>
         <span class="mz-chip ${ada.length ? "ok" : ""}">${ada.length} sudah ada PDF</span>
         ${ada.length ? `<span class="mz-chip">${sama.length} sama dengan generator</span><span class="mz-chip ${beda.length ? "amber" : ""}">${beda.length} berbeda</span>` : ""}
+        ${b.filter((r) => tandaHari(r).length).length ? `<span class="mz-chip ok">${b.filter((r) => tandaHari(r).length).length} update hari ini</span>` : ""}
         <span class="mz-chip">${b.filter((r) => r.summary && !r.pdf_markaz && bisa(r)).length} belum ada PDF</span>
-        ${b.filter((r) => r.summary && !bisa(r)).length ? `<span class="mz-chip amber">${b.filter((r) => r.summary && !bisa(r)).length} tanpa PDF cocok</span>` : ""}</div>
+        ${b.filter((r) => r.summary && !bisa(r)).length ? `<span class="mz-chip amber">${b.filter((r) => r.summary && !bisa(r)).length} tanpa PDF cocok</span>` : ""}
+        ${wajib().length ? `<a class="mz-chip merah" href="#mz-belum-item">${wajib().length} deck di mapping belum punya item</a>` : ""}
+        ${b.filter((r) => r.status === "mirip").length ? `<span class="mz-chip amber">${b.filter((r) => r.status === "mirip").length} item bernama beda (dipasangkan)</span>` : ""}
+        ${nPembahasan() ? `<span class="mz-chip merah">${nPembahasan()} PDF berisi soal tanpa pembahasan</span>` : ""}</div>
       <div class="mz-baris-aksi">
         <span class="mz-kecil">Pilih cepat:</span>
         <button type="button" class="mz-pil" data-pil="belum">Yang belum ada PDF</button>
@@ -209,11 +220,22 @@
     $("mz-keluar").onclick = async () => { await api("/api/logout", {}); email = null; DATA = null; gambar(); };
   }
 
+  const wajib = () => (DATA.belum_ada_item || []).filter((d) => d.di_mapping);
+  // Deck (di tabel atau di daftar "belum punya item") yang punya contoh soal tanpa pembahasan.
+  function nPembahasan() {
+    const id = new Set();
+    for (const r of DATA.baris) if (r.summary && r.deck && r.deck.tanpa_pembahasan?.length) id.add(r.deck.id);
+    for (const d of DATA.belum_ada_item || []) if (d.tanpa_pembahasan?.length) id.add(d.id);
+    return id.size;
+  }
+  const peringatanSoal = (daftar) => daftar?.length
+    ? `<small class="mz-peringatan">Soal tanpa pembahasan (hanya kunci): ${daftar.map(esc).join("; ")}</small>` : "";
+
   function pilihCepat(jenis) {
     document.querySelectorAll("#mz-daftar input:not(:disabled)").forEach((i) => {
       const r = DATA.baris.find((x) => x.id === +i.dataset.id);
       if (jenis === "kosong") i.checked = false;
-      else if (jenis === "belum") i.checked = !r.pdf_markaz && !r.deck.sembunyi;
+      else if (jenis === "belum") i.checked = !r.pdf_markaz && !r.deck.sembunyi && r.status === "cocok";
       else if (jenis === "beda" && r.pdf_markaz && r.sama === false) i.checked = true;
       tandaiBaris(i);
     });
@@ -231,6 +253,13 @@
   }
   const tgl = (s) => s ? new Date(s).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" }) : "";
 
+  // Tanda "hari ini" (tanggal WIB), hilang sendiri saat ganti hari: item baru dibuat, atau PDF-nya baru diunggah.
+  const wib = (t) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta", year: "numeric", month: "2-digit", day: "2-digit" }).format(t);
+  function tandaHari(r) {
+    const kini = wib(new Date()), pdf = r.pdf_markaz && r.pdf_tanggal && wib(new Date(r.pdf_tanggal)) === kini;
+    return [r.dibuat === kini && "Item baru hari ini", pdf && "PDF diunggah hari ini", !pdf && r.dibuat !== kini && r.diubah === kini && "Diubah hari ini"].filter(Boolean);
+  }
+
   function gambarDaftar() {
     let bab = null, html = "";
     for (const r of DATA.baris) {
@@ -239,7 +268,7 @@
         bab = r.chapter;
         html += `<section><div class="kepala-bagian"><h2>${esc(bab)}</h2><span>Sudah ada di Markaz</span><span>PDF generator</span></div>`;
       }
-      const ok = bisa(r), centang = ok && !r.pdf_markaz && !r.deck.sembunyi;
+      const ok = bisa(r), centang = ok && !r.pdf_markaz && !r.deck.sembunyi && r.status === "cocok";
       let markaz;
       if (r.pdf_markaz) {
         const status = r.sama === true ? `<span class="mz-chip ok">Sama dengan generator</span>` : r.sama === false ? `<span class="mz-chip amber">Berbeda dari generator</span>` : "";
@@ -247,12 +276,21 @@
           <small>${[mb(r.pdf_ukuran), tgl(r.pdf_tanggal)].filter(Boolean).join(" · ")}</small>`;
       } else markaz = r.summary ? `<span class="mz-chip">Belum ada PDF</span>` : `<span class="mz-kecil">${esc(r.tipe)}, dilewati</span>`;
       const gen = r.deck && r.summary ? `<div class="mz-ada"><button type="button" class="mz-lihat" data-url="${esc(r.deck.url)}" data-judul="Generator: ${esc(r.nama)}">Lihat PDF</button></div>
-          <small>${esc(r.deck.berkas)} · ${mb(r.deck.ukuran)}${r.deck.ada ? "" : " · berkas tidak ada"}${r.deck.sembunyi ? " · disembunyikan di situs" : ""}</small>`
+          <small>${esc(r.deck.berkas)} · ${mb(r.deck.ukuran)}${r.deck.ada ? "" : " · berkas tidak ada"}${r.deck.sembunyi ? " · disembunyikan di situs" : ""}</small>${peringatanSoal(r.deck.tanpa_pembahasan)}`
         : r.summary ? `<span class="mz-chip amber">${esc(r.catatan)}</span>` : "";
       html += `<div class="topik ${ok ? "" : "mati"}"><label class="mz-centang">${ok ? `<input type="checkbox" data-id="${r.id}" data-ada="${r.pdf_markaz ? 1 : 0}" ${centang ? "checked" : ""} aria-label="Pilih ${esc(r.nama)}">` : ""}${ok && r.pdf_markaz ? "<em>Timpa</em>" : ""}</label>
-        <div class="nama"><b>${esc(r.nomor)}. ${esc(r.nama)}</b>${r.deck && r.catatan ? `<small>${esc(r.catatan)}</small>` : ""}</div><div>${markaz}</div><div>${gen}</div></div>`;
+        <div class="nama"><b>${esc(r.nomor)}. ${esc(r.nama)}${tandaHari(r).map((t) => `<span class="mz-hari">${t}</span>`).join("")}</b>${r.deck && r.catatan ? `<small class="${r.status === "mirip" ? "mz-mirip" : ""}">${esc(r.catatan)}</small>` : ""}</div><div>${markaz}</div><div>${gen}</div></div>`;
     }
-    $("mz-daftar").innerHTML = html + "</section>";
+    const belum = DATA.belum_ada_item || [], tambahan = belum.filter((d) => !d.di_mapping);
+    const barisDeck = (d) => `<div class="topik"><span></span><div class="nama"><b>${esc(d.judul || d.bab)}</b><small>${esc(d.kelompok)} · ${d.jenis === "soal" ? "contoh soal" : "materi"}</small></div><div></div>
+        <div><div class="mz-ada"><button type="button" class="mz-lihat" data-url="${esc(d.url)}" data-judul="Generator: ${esc(d.judul || d.bab)}">Lihat PDF</button></div><small>${esc(d.berkas)} · ${mb(d.ukuran)}</small>${peringatanSoal(d.tanpa_pembahasan)}</div></div>`;
+    const atas = (wajib().length ? `<section id="mz-belum-item" class="mz-belum"><div class="kepala-bagian"><h2>Ada di mapping, belum punya item</h2><span></span><span>PDF generator</span></div>
+      <p class="mz-kecil">Deck ini punya baris di mapping dan sekelompok dengan materi di course ini, tetapi tidak ada item Summary yang cocok, walau dengan nama yang berbeda sekalipun. Buat item Summary di Composer dengan nama di bawah, lalu tekan Periksa ulang.</p>
+      ${wajib().map(barisDeck).join("")}</section>` : "")
+      + (tambahan.length ? `<details class="mz-tambahan"><summary>${tambahan.length} contoh soal tambahan tanpa baris di mapping (tidak wajib punya item)</summary>
+      <p class="mz-kecil">Contoh soal ini ditulis di dokumen materi, jadi generator membuatnya sebagai deck sendiri, tetapi mapping tidak punya barisnya (mis. kolom F "Contoh soal tidak perlu"). Buat item hanya kalau tim memutuskan contoh soal ini ikut ditampilkan.</p>
+      ${tambahan.map(barisDeck).join("")}</details>` : "");
+    $("mz-daftar").innerHTML = atas + html + "</section>";
     $("mz-daftar").onchange = (e) => { if (e.target.matches("input")) tandaiBaris(e.target); gambarPanel(); };
     $("mz-daftar").onclick = (e) => { const b = e.target.closest(".mz-lihat"); if (b) lihatPdf(b.dataset.judul, b.dataset.url); };
     gambarPanel();

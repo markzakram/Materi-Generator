@@ -50,6 +50,7 @@ AKAR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AKAR, "generator"))
 import buat_materi as BM  # noqa: E402
 import desain as D  # noqa: E402
+import periksa_soal as PS  # noqa: E402
 import pratinjau as PR  # noqa: E402
 
 import penyimpanan  # noqa: E402
@@ -209,6 +210,9 @@ def ringkas_naskah(n):
         perlu.append("level Bloom")
     if any(not r.get("teks") for r in (n.get("penutup") or {}).get("ringkasan", [])):
         perlu.append("teks ringkasan penutup")
+    tanpa = PS.tanpa_pembahasan(n)
+    if tanpa:
+        perlu.append("pembahasan soal (" + "; ".join(tanpa) + ")")
     return {"judul": (n.get("meta") or {}).get("judul", ""), "jenis": BM.jenis_deck(n),
             "slide_isi": sum(1 for s in isi if s.get("tipe") != "contoh_soal"),
             "contoh_soal": sum(1 for s in isi if s.get("tipe") == "contoh_soal"),

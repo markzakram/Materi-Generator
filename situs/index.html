@@ -89,6 +89,11 @@ main { min-width: 0; padding: 28px 32px 64px; }
 .unduh-kecil { display: inline-grid; place-items: center; min-height: 32px; padding: 0 8px; border-radius: 7px; font-size: 12.5px; font-weight: 700;
   color: var(--merek); text-decoration: none; }
 .unduh-kecil:hover { background: var(--merek); color: #fff; }
+.hari-ini { display: inline-block; border-radius: 999px; padding: 1px 9px; background: #E3F4E8; color: #1F7A3A; font-size: 11.5px; font-weight: 700; line-height: 1.6; }
+.topik h3 .hari-ini { margin-left: 8px; }
+.panel .hari-ini { margin-top: 8px; }
+.saring { height: 42px; border: 1px solid #A9D8B8; border-radius: 10px; background: var(--latar); color: #1F7A3A; padding: 0 14px; font-weight: 700; font-size: 13.5px; }
+.saring[aria-pressed="true"] { background: #1F7A3A; border-color: #1F7A3A; color: #fff; }
 .kosong { padding: 56px 12px; color: var(--redup); }
 .kosong button { border: 0; background: none; padding: 0; color: var(--merek); font-weight: 700; text-decoration: underline; }
 footer { margin-top: 40px; font-size: 12.5px; color: var(--redup); }
@@ -180,6 +185,7 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
       </div>
       <select class="pilih" id="pilih-bagian" aria-label="Kelompok materi"></select>
       <div class="jenis" role="radiogroup" aria-label="Tampilkan" id="pilih-jenis"></div>
+      <button type="button" class="saring" id="saring-hari" aria-pressed="false" hidden></button>
       <select class="pilih" id="pilih-tema" aria-label="Sampul" hidden></select>
     </div>
     <div id="daftar" aria-live="polite"></div>
@@ -205,9 +211,17 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
   const JENIS = [["", "Semua"], ["materi", "Materi"], ["soal", "Contoh soal"]];
   const sempit = matchMedia("(max-width: 1239px)"), hp = matchMedia("(max-width: 860px)");
 
+  // Tanda "hari ini": tanggal deck (data.json) dibandingkan dengan tanggal WIB sekarang, jadi hilang sendiri saat ganti hari.
+  const hariIni = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  const tandaDeck = (d) => !d ? "" : d.dibuat === hariIni() ? "Baru" : d.diperbarui === hariIni() ? "Diperbarui" : "";
+  const tandaTopik = (t) => ["materi", "soal"].filter((k) => tandaDeck(t[k]) && (!pilihan.jenis || pilihan.jenis === k)).map((k) => {
+    const nama = t.materi && t.soal ? (k === "soal" ? "Contoh soal " : "Materi ") : "", isi = tandaDeck(t[k]);
+    return el("span", { className: "hari-ini", textContent: `${nama}${nama ? isi.toLowerCase() : isi} hari ini` });
+  });
+
   const cache = {};
   let daftarApp = [], app = null, D = null, topik = [], bagian = [];
-  let pilihan = { bagian: "", jenis: "" }, tema = null, terpilih = null, jenisPanel = "materi", asalPanel = null;
+  let pilihan = { bagian: "", jenis: "" }, hanyaHariIni = false, tanggalTampil = "", tema = null, terpilih = null, jenisPanel = "materi", asalPanel = null;
 
   // Alamat: #<program>[/materi|soal][/<kelompok>], jadi tautan bisa langsung menuju satu kelompok.
   function bacaAlamat() {
@@ -288,7 +302,7 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
   }
 
   function pilihBagian(k) {
-    pilihan.bagian = k; $("cari").value = "";
+    pilihan.bagian = k; hanyaHariIni = false; $("cari").value = "";
     tulisAlamat(); gambar();
     if (!hp.matches) scrollTo({ top: 0 });
   }
@@ -310,7 +324,7 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
     bagian = [...new Map(topik.map((t) => [kunciBagian(t.deck), { k: kunciBagian(t.deck), rumpun: t.deck.rumpun, nama: t.deck.kelompok }])).values()];
     bagian.sort((x, y) => bagian.findIndex((b) => b.rumpun === x.rumpun) - bagian.findIndex((b) => b.rumpun === y.rumpun));
     if (!bagian.some((b) => b.k === pilihan.bagian)) pilihan.bagian = "";
-    terpilih = null; $("cari").value = "";
+    terpilih = null; hanyaHariIni = false; $("cari").value = "";
     $("judul").textContent = document.title = D.judul;
     const soal = D.materi.filter((m) => m.jenis === "soal").length;
     $("ringkas").textContent = `${D.materi.length - soal} materi dan ${soal} contoh soal, dalam PPTX dan PDF.`;
@@ -328,17 +342,23 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
 
   function gambar() {
     const cari = $("cari").value.trim().toLowerCase(), { jenis } = pilihan;
-    [...$("menu-bagian").querySelectorAll("button")].forEach((b) => b.setAttribute("aria-current", String(!cari && b.dataset.k === pilihan.bagian)));
-    $("pilih-bagian").value = cari ? "" : pilihan.bagian;
+    [...$("menu-bagian").querySelectorAll("button")].forEach((b) => b.setAttribute("aria-current", String(!cari && !hanyaHariIni && b.dataset.k === pilihan.bagian)));
+    $("pilih-bagian").value = cari || hanyaHariIni ? "" : pilihan.bagian;
     radio($("pilih-jenis"), "jenis", JENIS, jenis, (k) => { pilihan.jenis = k; tulisAlamat(); gambar(); $("pilih-jenis").querySelector(":checked").focus(); });
+    tanggalTampil = hariIni();
+    const nHari = D.materi.filter(tandaDeck).length;
+    if (!nHari) hanyaHariIni = false;
+    $("saring-hari").hidden = !nHari;
+    $("saring-hari").textContent = `Update hari ini (${nHari})`;
+    $("saring-hari").setAttribute("aria-pressed", String(hanyaHariIni));
     // pencarian berlaku untuk seluruh program, bukan hanya kelompok yang sedang dibuka
-    const cocok = topik.filter((t) => (!jenis || t[jenis]) && (cari
+    const cocok = topik.filter((t) => (!jenis || t[jenis]) && (!hanyaHariIni || tandaTopik(t).length) && (cari
       ? [t.judul, t.deck.bab, t.deck.rumpun, t.deck.kelompok, t.deck.topik].join(" ").toLowerCase().includes(cari)
-      : !pilihan.bagian || kunciBagian(t.deck) === pilihan.bagian));
+      : hanyaHariIni || !pilihan.bagian || kunciBagian(t.deck) === pilihan.bagian));
     const wadah = $("daftar"); wadah.className = jenis ? "satu" : "";
     if (!cocok.length) {
       const b = el("button", { type: "button", textContent: "Tampilkan semua topik" });
-      b.addEventListener("click", () => { pilihan = { bagian: "", jenis: "" }; $("cari").value = ""; tulisAlamat(); gambar(); });
+      b.addEventListener("click", () => { pilihan = { bagian: "", jenis: "" }; hanyaHariIni = false; $("cari").value = ""; tulisAlamat(); gambar(); });
       wadah.replaceChildren(el("p", { className: "kosong" }, cari ? `Tidak ada topik yang cocok dengan “${$("cari").value.trim()}”. ` : "Belum ada deck jenis ini di kelompok ini. ", b));
       gambarPanel(); return;
     }
@@ -354,7 +374,7 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
       let sub = "";
       for (const t of milik) {
         if (t.deck.topik && t.deck.topik !== sub) bagianEl.append(el("div", { className: "topik-judul", textContent: sub = t.deck.topik }));
-        const tombol = el("button", { type: "button", textContent: t.judul });
+        const tombol = el("button", { type: "button" }, t.judul, ...tandaTopik(t));
         const baris = el("div", { className: "topik" }, el("h3", {}, tombol), ...kol.map(([k, n]) => sel(t[k], n)));
         t.baris = baris;
         tombol.addEventListener("click", () => { pilihTopik(t); asalPanel = tombol; if (sempit.matches) { $("panel").classList.add("buka"); $("panel").querySelector(".tutup").focus(); } });
@@ -388,7 +408,8 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
       e.preventDefault(); lihat(d, t);
     });
     const bagianIsi = [tutup, sampul, el("div", {}, el("h2", { textContent: d.judul }),
-      el("p", { className: "letak", textContent: [d.rumpun, d.kelompok, d.topik].filter(Boolean).join(", ") }))];
+      el("p", { className: "letak", textContent: [d.rumpun, d.kelompok, d.topik].filter(Boolean).join(", ") }),
+      ...(tandaDeck(d) ? [el("span", { className: "hari-ini", textContent: `${tandaDeck(d)} hari ini` })] : []))];
     if (terpilih.materi && terpilih.soal) {
       const pilih = el("div", { className: "jenis" });
       pilih.setAttribute("role", "radiogroup"); pilih.setAttribute("aria-label", "Deck");
@@ -412,6 +433,8 @@ dialog iframe { flex: 1; border: 0; width: 100%; background: var(--latar-2); }
   $("lihat").addEventListener("close", () => $("lihat").querySelector("iframe")?.remove());
 
   $("cari").addEventListener("input", () => { if (D) gambar(); });
+  $("saring-hari").addEventListener("click", () => { hanyaHariIni = !hanyaHariIni; gambar(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && D && tanggalTampil !== hariIni()) gambar(); });
   $("pilih-bagian").addEventListener("change", (e) => pilihBagian(e.target.value));
   $("pilih-tema").addEventListener("change", (e) => { tema = e.target.value; tulis("situs.tema." + app, tema); gambar(); });
   addEventListener("keydown", (e) => { if (e.key === "Escape") tutupPanel(); });

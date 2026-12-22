@@ -67,6 +67,41 @@
             {
               "jenis": "kunci",
               "teks": "**Kunci jawaban: D**"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ada tiga pola yang berjalan bersamaan:"
+            },
+            {
+              "jenis": "poin",
+              "butir": [
+                "**Segitiga hitam di sudut** bertambah satu searah jarum jam: kiri bawah (1), kiri atas (2), kanan atas (3). Kotak keempat memiliki 4 segitiga, dengan tambahan di kanan bawah.",
+                "**Lengan bintang yang berwarna hitam** berputar 90° berlawanan arah jarum jam: bawah, kanan, atas. Pada kotak keempat, lengan hitam berada di kiri.",
+                "**Lingkaran hitam di belakang bintang** muncul berselang-seling: ada, tidak ada, ada. Pada kotak keempat, lingkaran tidak ada."
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar yang memenuhi ketiga pola adalah **D**: 4 segitiga, lengan kiri hitam, dan tanpa lingkaran."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi lain salah"
+            },
+            {
+              "jenis": "poin",
+              "butir": [
+                "**A:** segitiga hanya 3, tidak ada di kanan bawah.",
+                "**B:** masih ada lingkaran dan tidak ada lengan yang hitam.",
+                "**C:** segitiga hanya 2 dan tidak ada lengan yang hitam.",
+                "**E:** segitiga hanya 3, masih ada lingkaran, dan lengan hitam berada di bawah."
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Hitung segitiganya dulu. Hanya B dan D yang memiliki 4 segitiga. B gugur karena masih ada lingkaran, jadi jawabannya D."
             }
           ],
           "soal": [

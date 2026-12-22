@@ -1,0 +1,2555 @@
+{
+  "meta": {
+    "judul": "Kalimat",
+    "subtes": "Tes Wawasan Kebangsaan",
+    "nama_file": "SKD - TWK Bahasa Indonesia - Kalimat",
+    "sumber": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
+    "id_katalog": "twk-bi03"
+  },
+  "peta_subtes": {
+    "judul": "Tes Wawasan Kebangsaan",
+    "subjudul": "Peta Materi Subtes TWK",
+    "kartu": [
+      {
+        "judul": "Nasionalisme",
+        "deskripsi": "Konsep, sejarah, identitas, dan era digital",
+        "ikon": "globe"
+      },
+      {
+        "judul": "Integritas",
+        "deskripsi": "Dasar hukum, nilai, tokoh, dan dilema etika",
+        "ikon": "checklist"
+      },
+      {
+        "judul": "Bela Negara",
+        "deskripsi": "Dasar hukum, nilai, keikutsertaan, dan pertahanan",
+        "ikon": "strategi"
+      },
+      {
+        "judul": "Empat Konsensus",
+        "deskripsi": "Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika",
+        "ikon": "roket"
+      },
+      {
+        "judul": "Bahasa Indonesia",
+        "deskripsi": "Pemahaman bacaan, kalimat, dan ejaan",
+        "ikon": "presenter"
+      }
+    ],
+    "aktif": 4
+  },
+  "pendahuluan": {
+    "paragraf": [
+      "Dalam kehidupan sehari-hari, seseorang menggunakan kalimat untuk menyampaikan informasi, menjelaskan suatu keadaan, mengemukakan pendapat, atau memberikan petunjuk. Akan tetapi, kalimat yang panjang, lengkap, dan menggunakan kata-kata baku belum tentu mampu menyampaikan pesan secara tepat. Kesalahan susunan unsur, pemilihan kata, atau hubungan makna dapat membuat pembaca memahami pesan secara berbeda dari maksud penulis. Oleh karena itu, pembelajaran kalimat efektif tidak hanya menuntut penguasaan tata bahasa, tetapi juga kemampuan menilai kejelasan, ketepatan, dan kelogisan informasi. Keterampilan tersebut mendukung persiapan TWK Bahasa Indonesia serta penggunaan bahasa dalam komunikasi resmi dan pelayanan publik.",
+      "**Capaian pembelajaran:** Peserta mampu menganalisis unsur dan struktur kalimat, mengidentifikasi penyebab ketidakefektifan, serta memperbaiki kalimat dengan mempertahankan informasi yang dimaksud."
+    ],
+    "pemantik": "",
+    "ikon": "presenter"
+  },
+  "tujuan": {
+    "pengantar": "Setelah mempelajari materi ini, peserta mampu:",
+    "butir": [
+      {
+        "level": "",
+        "kko": "Membedakan",
+        "teks": "fungsi subjek, predikat, objek, pelengkap, dan keterangan."
+      },
+      {
+        "level": "",
+        "kko": "Mengenali",
+        "teks": "pola kalimat dan hubungan antarklausa."
+      },
+      {
+        "level": "",
+        "kko": "Menjelaskan",
+        "teks": "delapan prinsip keefektifan."
+      },
+      {
+        "level": "",
+        "kko": "Menemukan",
+        "teks": "kesalahan tunggal maupun majemuk."
+      },
+      {
+        "level": "",
+        "kko": "Mengevaluasi",
+        "teks": "alternatif perbaikan berdasarkan konteks."
+      }
+    ]
+  },
+  "materi": [
+    {
+      "subbab": "Landasan awal: apa yang dimaksud dengan kalimat efektif?",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Landasan awal: apa yang dimaksud dengan kalimat efektif?",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Kalimat efektif adalah kalimat yang menyampaikan maksud penulis secara jelas, tepat, logis, dan sesuai dengan kebutuhan komunikasi.**"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perhatikan dua kalimat berikut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat pertama",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para peserta-peserta diwajibkan untuk membawa kartu identitas masing-masing."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat kedua",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap peserta wajib membawa kartu identitasnya."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat kedua lebih hemat dan tetap mempertahankan kewajiban setiap peserta. Penggunaan para dan pengulangan peserta pada kalimat pertama sama-sama menandai jumlah jamak. Namun, kehematan bukan berarti semua kalimat harus sesingkat mungkin. Keterangan yang membatasi waktu, tempat, atau syarat tetap diperlukan apabila berpengaruh terhadap pesan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Unsur Kalimat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Mengenal fungsi sintaksis",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Sebelum memperbaiki kalimat, kita perlu mengenali bagian yang membentuknya. Fungsi sintaksis menunjukkan kedudukan suatu unsur dalam hubungan gramatikal dengan unsur lain. Lima fungsi yang dipelajari ialah subjek (S), predikat (P), objek (O), pelengkap (Pel), dan keterangan (K). Fungsi berbeda dari kelas kata. Nomina, verba, dan adjektiva merupakan kelas kata; subjek dan predikat merupakan fungsi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa dokumen di loket."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Subjek (S)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek merupakan unsur yang menjadi pokok hubungan predikatif dalam klausa. Pada kalimat aktif, subjek sering menjadi pelaku tindakan, tetapi tidak selalu. Pada kalimat pasif, subjek dapat menjadi pihak yang dikenai tindakan. Pada kalimat yang menyatakan keadaan, subjek merupakan pihak atau hal yang diterangkan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Subjek sebagai pelaku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Relawan membagikan paket makanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Relawan melakukan tindakan membagikan sehingga berfungsi sebagai subjek."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Subjek sebagai sasaran tindakan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Paket makanan dibagikan oleh relawan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Paket makanan merupakan subjek kalimat pasif. Relawan tetap menjadi pelaku secara makna, tetapi bukan subjek."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Subjek sebagai hal yang diterangkan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Persediaan air bersih sangat terbatas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Persediaan air bersih adalah subjek, sedangkan sangat terbatas menyatakan keadaan subjek."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek dapat berupa kata, frasa, atau konstruksi yang lebih kompleks. Dalam “Petugas yang berjaga di pintu memeriksa kartu peserta”, keseluruhan petugas yang berjaga di pintu merupakan subjek. Kata yang memperkenalkan klausa pewatas yang menjelaskan petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Jangan menentukan subjek hanya dengan mencari siapa yang melakukan tindakan. Tentukan unsur yang diterangkan oleh predikat dalam klausa yang sedang dianalisis.**"
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Predikat (P)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Predikat menyatakan tindakan, keadaan, identitas, jumlah, atau informasi lain mengenai subjek. Predikat menjadi pusat hubungan gramatikal dan sering membantu menentukan unsur yang harus atau dapat menyertainya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Predikat verbal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Warga sedang menunggu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sedang menunggu merupakan predikat berupa frasa verbal. Kata sedang menyatakan aspek berlangsungnya tindakan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Predikat adjektival",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jalur menuju kantor cukup sempit."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Cukup sempit merupakan predikat berupa frasa adjektival."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Predikat numeral",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jumlah peserta tiga puluh orang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga puluh orang menerangkan jumlah peserta dan berfungsi sebagai predikat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Predikat verbal dapat bersifat transitif atau intransitif. Verba transitif seperti memeriksa memerlukan objek dalam penggunaan lengkapnya. Verba intransitif seperti tiba tidak mengambil objek langsung."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Objek (O)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Objek merupakan unsur yang menyertai predikat verbal transitif. Dalam konstruksi aktif yang dapat dipasifkan, objek dapat menjadi subjek kalimat pasif. Uji perubahan aktif ke pasif merupakan petunjuk yang kuat untuk mengenali objek."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa kartu peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kartu peserta diperiksa oleh petugas."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pelengkap (Pel)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pelengkap menyempurnakan makna predikat, tetapi tidak dapat begitu saja menjadi subjek melalui perubahan aktif ke pasif pada konstruksi yang sama. Pelengkap dapat mengikuti predikat intransitif atau berada setelah objek dalam konstruksi tertentu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rani menjadi ketua panitia."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketua panitia merupakan pelengkap dari menjadi. Bentuk “Ketua panitia dijadi oleh Rani” bukan perubahan pasif yang sah."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Keterangan (K)",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Keterangan memberi informasi tambahan, seperti waktu, tempat, cara, tujuan, sebab, alat, atau syarat. Banyak keterangan bersifat relatif bebas letaknya. Namun, tidak semua keterangan dapat dihilangkan tanpa memengaruhi kelengkapan pesan. Sebagian predikat membutuhkan informasi lokasi atau arah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Keterangan waktu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rapat dimulai pada pukul sembilan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada pukul sembilan menjelaskan waktu dimulainya rapat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Keterangan tempat dan cara",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa berkas dengan teliti di ruang pelayanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dengan teliti menyatakan cara, sedangkan di ruang pelayanan menyatakan tempat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Keterangan tujuan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Warga datang ke kantor untuk mengurus surat pindah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ke kantor menyatakan arah atau tujuan tempat, sedangkan untuk mengurus surat pindah menyatakan tujuan tindakan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Membedakan objek, pelengkap, dan keterangan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Ketiga fungsi ini sering muncul setelah predikat sehingga mudah tertukar. Perhatikan hubungan dengan verba, kemungkinan perubahan pasif, dan kebebasan letak unsur. Jangan hanya mengandalkan pertanyaan apa, siapa, atau di mana karena unsur yang berbeda dapat menjawab pertanyaan serupa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan 1 – objek",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas membawa kotak."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kotak adalah O karena dapat menjadi subjek pada “Kotak dibawa petugas.”"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan 2 – pelengkap",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kotak itu berisi dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen melengkapi predikat berisi; bentuk “Dokumen diberisi kotak itu” tidak mempertahankan konstruksi asli."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbandingan 3 – keterangan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas membawa kotak ke gudang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kotak adalah O, sedangkan ke gudang menjelaskan arah. Bentuk “Ke gudang, petugas membawa kotak” tetap mempertahankan fungsi dasar unsur, meskipun penekanannya berubah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Struktur Kalimat",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pola dasar kalimat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pola dasar menunjukkan susunan fungsi utama dalam klausa. Pola S–P merupakan bentuk paling sederhana, sedangkan pola lain dapat memuat objek, pelengkap, atau keterangan sesuai tuntutan predikat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta hadir."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta adalah S; hadir adalah P."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P–O",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia membuka pendaftaran."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia adalah S; membuka adalah P; pendaftaran adalah O."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P–Pel",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rudi menjadi moderator."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rudi adalah S; menjadi adalah P; moderator adalah Pel."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P–K",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pertemuan berlangsung di aula."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pertemuan adalah S; berlangsung adalah P; di aula adalah K tempat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P–O–Pel",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas mengirimi pemohon surat pemberitahuan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas adalah S; mengirimi adalah P; pemohon adalah O; surat pemberitahuan adalah Pel. Bentuk pasifnya ialah “Pemohon dikirimi surat pemberitahuan.”"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "S–P–O–K",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim menyusun laporan di ruang kerja."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim adalah S; menyusun adalah P; laporan adalah O; di ruang kerja adalah K."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kalimat tunggal",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat tunggal atau simpleks mengandung satu klausa utama. Jumlah kata bukan ukuran jumlah klausa. Kalimat yang panjang dapat tetap tunggal jika hanya memiliki satu hubungan predikatif utama tanpa klausa tambahan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Seluruh peserta pelatihan dari tiga kecamatan mengikuti kegiatan di gedung serbaguna."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun subjek dan keterangan panjang, hanya terdapat satu predikat utama, yaitu mengikuti."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa kartu identitas dan surat undangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kartu identitas dan surat undangan merupakan objek majemuk, bukan dua klausa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kondisi ruang tunggu cukup nyaman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Satu hubungan predikatif menghubungkan kondisi ruang tunggu dengan cukup nyaman."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kalimat majemuk setara",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat majemuk setara menghubungkan dua klausa yang berkedudukan sejajar. Hubungannya dapat berupa penambahan, pilihan, pertentangan, atau urutan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penambahan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa berkas dan pemohon menunggu panggilan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kedua klausa memiliki subjek dan predikat sendiri. Dan menghubungkan dua tindakan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pertentangan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pendaftaran telah ditutup, tetapi layanan informasi masih tersedia."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tetapi menghubungkan dua keadaan yang berlawanan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kalimat majemuk bertingkat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat majemuk bertingkat mempunyai hubungan antara klausa utama dan klausa subordinatif. Klausa subordinatif dapat menyatakan waktu, sebab, syarat, tujuan, konsesi, atau hubungan lain."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hubungan waktu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketika rapat berakhir, peserta mengisi formulir evaluasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketika rapat berakhir merupakan anak kalimat waktu. Peserta mengisi formulir evaluasi merupakan induk kalimat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hubungan sebab",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pelayanan ditunda karena sistem mengalami gangguan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena sistem mengalami gangguan menjelaskan penyebab penundaan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hubungan syarat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika berkas telah lengkap, petugas akan memproses permohonan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika berkas telah lengkap menyatakan syarat, bukan kepastian bahwa permohonan sudah diproses."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kalimat aktif dan pasif",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat aktif dan pasif berbeda dalam penempatan peran semantis pada fungsi sintaksis. Dalam aktif transitif, pelaku atau sumber tindakan umumnya menjadi subjek dan sasaran menjadi objek. Dalam pasif, sasaran tindakan menjadi subjek. Tidak semua verba berawalan me- merupakan verba transitif."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Aktif transitif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas mengirim surat pemberitahuan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pasif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Surat pemberitahuan dikirim oleh petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi tindakan tetap sama, tetapi fokus berpindah dari petugas ke surat pemberitahuan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pasif dengan pronomina",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laporan itu telah saya periksa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk saya periksa merupakan konstruksi pasif dengan pelaku pronomina persona. Bentuk ini tidak memerlukan awalan di- pada periksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Aktif intransitif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta beristirahat di halaman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Beristirahat tidak memiliki objek langsung sehingga kalimat tidak dapat dipasifkan melalui pola pertukaran subjek dan objek."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kelengkapan struktur dan konteks",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat deklaratif formal yang berdiri sendiri umumnya membutuhkan hubungan subjek dan predikat yang jelas. Namun, kalimat perintah, jawaban singkat, dan pelesapan unsur dalam konteks tertentu dapat diterima. Jangan menerapkan aturan kelengkapan secara mekanis terhadap semua jenis tuturan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak lengkap sebagai kalimat mandiri",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena petugas belum menerima berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena memperkenalkan klausa sebab, tetapi akibat atau induk kalimat belum disebutkan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Permohonan belum diproses karena petugas belum menerima berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kedua klausa memiliki hubungan sebab-akibat yang lengkap."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bentuk yang tetap tepat dalam konteks",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Silakan menunggu di ruang pelayanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek yang diajak bicara dipahami dari situasi komunikasi. Tidak perlu menambahkan subjek hanya untuk memenuhi pola S–P."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kesepadanan",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian dan fungsi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kesepadanan merupakan keselarasan antara gagasan yang hendak disampaikan dan struktur yang digunakan. Dalam kalimat deklaratif formal, hubungan subjek dan predikat perlu jelas sehingga pembaca dapat mengetahui hal yang diterangkan serta informasi yang disampaikan mengenai hal tersebut."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kata depan yang mengaburkan subjek",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kata depan seperti bagi, kepada, untuk, dari, dan dalam dapat membentuk frasa preposisional. Frasa tersebut umumnya bukan subjek nominal pada pola deklaratif biasa. Kesalahan muncul apabila penulis menambahkan kata depan sebelum unsur yang seharusnya menjadi subjek tanpa menyediakan subjek lain."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bagi seluruh peserta wajib membawa kartu identitas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Seluruh peserta wajib membawa kartu identitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Frasa bagi seluruh peserta tidak berfungsi sebagai subjek yang jelas untuk predikat wajib membawa. Penghilangan bagi mengembalikan peserta sebagai subjek."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam rapat tersebut membahas rencana kerja tahunan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam rapat tersebut, panitia membahas rencana kerja tahunan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keterangan dalam rapat tersebut dipertahankan. Panitia ditambahkan jika konteks memang memastikan bahwa panitia adalah pelaku. Jika pelaku tidak diketahui, gunakan “Dalam rapat tersebut dibahas rencana kerja tahunan.”"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kepada para pemohon harus mengisi formulir ini."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para pemohon harus mengisi formulir ini."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kepada tidak diperlukan sebelum subjek para pemohon. Namun, kata kepada tetap benar dalam “Petugas memberikan formulir kepada para pemohon.”"
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Subjek ganda dan pengulangan subjek",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pelesapan subjek yang tidak tepat"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak efektif: Saat membaca buku, anjingnya menggonggong."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan: Saat Rina membaca buku, anjingnya menggonggong."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Analisis: Pelesapan subjek anak kalimat hanya tepat jika pelakunya dapat dipulihkan secara jelas. Pada kalimat awal, pelaku membaca tidak disebutkan sehingga pembaca dapat mengaitkannya dengan subjek induk kalimat, yaitu anjing. Jika Rina yang membaca, subjek Rina wajib dinyatakan agar pelaku kedua tindakan jelas."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Konjungsi yang tidak tepat",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Prinsip pemeriksaan: identifikasi predikat utama, temukan subjeknya, lalu pastikan konjungsi tidak menjadikan seluruh klausa bergantung tanpa induk kalimat.**"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penggunaan di mana sebagai penghubung relatif"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Di mana digunakan untuk menanyakan tempat, misalnya “Di mana rapat berlangsung?” atau dalam pertanyaan tidak langsung, misalnya “Kami belum mengetahui di mana rapat berlangsung.” Dalam ragam formal, di mana tidak digunakan sebagai penghubung relatif untuk menerangkan nomina."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak efektif: Gedung di mana kami bekerja sedang direnovasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Efektif: Gedung tempat kami bekerja sedang direnovasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tidak efektif: Panitia menetapkan aturan di mana peserta wajib membawa identitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Efektif: Panitia menetapkan aturan yang mewajibkan peserta membawa identitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Analisis: Pada contoh pertama, tempat menghubungkan gedung dengan kegiatan bekerja. Pada contoh kedua, yang menghubungkan aturan dengan isinya. Pilih penghubung sesuai hubungan makna. Jangan menghapus atau mengganti di mana secara mekanis tanpa memeriksa kesepadanan struktur dan makna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Keparalelan",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Keparalelan atau kesejajaran adalah kesesuaian bentuk dan fungsi unsur yang berkedudukan sejajar. Tujuannya agar pembaca dapat mengikuti hubungan perincian tanpa harus menafsirkan perubahan bentuk yang tidak diperlukan. Keparalelan tidak berarti setiap kata harus memiliki awalan yang sama; yang penting adalah keselarasan fungsi dan hubungan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kesejajaran kata dan imbuhan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tugas petugas meliputi pencatatan, memeriksa, dan pengarsipan dokumen."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tugas petugas meliputi pencatatan, pemeriksaan, dan pengarsipan dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pencatatan, pemeriksaan, dan pengarsipan merupakan nomina yang sejajar dalam perincian kegiatan. Bentuk memeriksa sebelumnya merupakan verba."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia bertugas menyiapkan ruangan, penyusunan jadwal, dan menghubungi peserta."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia bertugas menyiapkan ruangan, menyusun jadwal, dan menghubungi peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketiga kegiatan dinyatakan dengan verba aktif. Subjek panitia menjalankan seluruh kegiatan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Program ini bertujuan meningkatkan keterampilan, penguatan kerja sama, dan memperluas wawasan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Program ini bertujuan meningkatkan keterampilan, memperkuat kerja sama, dan memperluas wawasan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketiga unsur merupakan frasa verbal yang menyatakan tujuan program."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kesejajaran frasa dan struktur",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta diminta membawa kartu identitas, untuk mengisi formulir, dan datang tepat waktu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta diminta membawa kartu identitas, mengisi formulir, dan datang tepat waktu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tiga tindakan memiliki fungsi sejajar sebagai kegiatan yang diminta. Untuk pada unsur kedua tidak diperlukan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kegiatan itu bermanfaat bagi siswa, bagi guru, dan masyarakat dapat memperoleh manfaat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kegiatan itu bermanfaat bagi siswa, guru, dan masyarakat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Semua pihak yang menerima manfaat dinyatakan sebagai unsur nominal yang sejajar. Perubahan ke klausa pada unsur terakhir mengganggu konsistensi."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Bentuk aktif dan pasif",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menerima berkas, memeriksa kelengkapannya, dan kemudian disimpan di lemari."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menerima berkas, memeriksa kelengkapannya, dan kemudian menyimpannya di lemari."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek petugas merupakan pelaku ketiga kegiatan. Bentuk disimpan menyebabkan pergantian subjek yang tidak jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bentuk campuran yang dapat diterima",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menerima berkas, lalu berkas itu disimpan di lemari."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peralihan aktif ke pasif sah karena subjek klausa kedua dinyatakan dengan jelas. Jangan menganggap semua gabungan bentuk aktif dan pasif sebagai kesalahan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Ketegasan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Ketegasan adalah kemampuan kalimat menonjolkan informasi yang dipentingkan agar pembaca memahami fokus pesan. Ketegasan berkaitan dengan pilihan susunan, penanda fokus, pertentangan, dan pengulangan yang memiliki tujuan. Kalimat yang tegas tidak harus menggunakan huruf kapital atau kata-kata berlebihan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Penempatan unsur yang dipentingkan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Fokus pada waktu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pada hari Senin, pendaftaran dibuka kembali."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keterangan waktu ditempatkan di awal untuk mengarahkan perhatian pembaca pada jadwal."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Fokus pada dokumen",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen asli harus dibawa pada saat verifikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen asli menjadi subjek pasif sehingga perhatian diarahkan pada persyaratan dokumen."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Fokus pada pelaku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas verifikasi akan memeriksa dokumen asli."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas verifikasi menjadi fokus pembuka. Ketiga susunan dapat efektif jika sesuai dengan tujuan komunikasi."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Urutan gagasan",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Informasi dapat diatur berdasarkan urutan waktu, proses, tingkat kepentingan, atau hubungan logis. Urutan yang tidak sesuai dapat membingungkan meskipun setiap unsur benar secara tata bahasa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kurang tepat dalam petunjuk proses",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Simpan tanda terima, serahkan berkas, lalu isi formulir."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Isi formulir, serahkan berkas, lalu simpan tanda terima."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika tanda terima diperoleh setelah penyerahan berkas, susunan kedua lebih sesuai dengan tahapan proses. Perbaikan bergantung pada prosedur yang dimaksud."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Partikel dan pertentangan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Penegasan dengan partikel",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ketelitianlah yang menentukan keberhasilan pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Partikel -lah menonjolkan ketelitian sebagai fokus."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penegasan melalui pertentangan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Yang diperlukan bukan jumlah dokumen yang banyak, melainkan kelengkapan dokumen yang dipersyaratkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bukan ... melainkan menegaskan perbedaan antara banyaknya dokumen dan kelengkapannya."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Penegasan dengan pembatas",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Hanya pemohon yang terdaftar yang dapat mengikuti verifikasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Hanya membatasi pihak yang diizinkan. Kata tersebut tidak dapat dihapus apabila pembatasan merupakan informasi penting."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pengulangan yang fungsional dan berlebihan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Pengulangan fungsional",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kita perlu menjaga kebersihan ruang kerja, menjaga ketertiban pelayanan, dan menjaga keamanan dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pengulangan menjaga dapat memberikan penekanan retoris yang sejajar. Dalam laporan administratif yang ringkas, bentuk “Kita perlu menjaga kebersihan ruang kerja, ketertiban pelayanan, dan keamanan dokumen” juga tepat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pengulangan berlebihan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas harus wajib memeriksa seluruh berkas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas wajib memeriksa seluruh berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Harus dan wajib menyampaikan kewajiban yang sama tanpa kebutuhan penegasan yang jelas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Ketegasan dinilai berdasarkan tujuan pesan. Jangan memperbaiki kalimat yang sudah jelas hanya karena susunannya berbeda dari pola yang biasa digunakan.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kehematan",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kehematan adalah penggunaan unsur bahasa secukupnya untuk menyampaikan informasi tanpa pemborosan. Hemat tidak sama dengan menghapus sebanyak mungkin kata. Kalimat yang kehilangan batas waktu, jumlah, syarat, atau rujukan dapat menjadi kurang efektif meskipun lebih pendek."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pleonasme dan redundansi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Pleonasme merupakan penggunaan unsur yang berlebihan karena makna salah satu unsur telah terkandung dalam unsur lain. Redundansi merupakan pengulangan informasi yang tidak diperlukan dalam konteks. Keduanya dapat beririsan, tetapi tidak semua pengulangan bersifat salah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta masuk ke dalam ruangan melalui pintu utama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan yang lebih hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta memasuki ruangan melalui pintu utama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Memasuki telah menyatakan perpindahan menuju bagian dalam ruangan. Bentuk masuk ke dalam dapat tetap digunakan jika arah ke dalam perlu dikontraskan dengan arah lain."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia mengulang kembali penjelasan tersebut sekali lagi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia mengulang penjelasan tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Mengulang sudah menyatakan tindakan melakukan kembali. Jika jumlah pengulangan merupakan informasi penting, gunakan “Panitia mengulang penjelasan tersebut sekali lagi” tanpa kembali."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Harga biaya pendaftaran tercantum dalam pengumuman."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Biaya pendaftaran tercantum dalam pengumuman."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Harga tidak diperlukan dalam konteks penyebutan biaya."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Bentuk jamak ganda",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para peserta-peserta mengisi daftar hadir."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para peserta mengisi daftar hadir."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para sudah menandai kelompok orang. Pengulangan peserta tidak diperlukan untuk menyatakan jamak."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Banyak buku-buku baru tersedia di perpustakaan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Banyak buku baru tersedia di perpustakaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Banyak menyatakan jumlah lebih dari satu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Semua dokumen-dokumen telah diperiksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Semua dokumen telah diperiksa."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Semua menyatakan keseluruhan dokumen. Namun, tidak semua kata ulang menunjukkan jamak, misalnya hati-hati dan kupu-kupu. Bentuk tersebut tidak boleh dihapus pengulangannya secara mekanis."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pengulangan subjek",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kurang hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa berkas, kemudian petugas mencatat hasil pemeriksaan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Lebih hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memeriksa berkas, kemudian mencatat hasil pemeriksaan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kedua tindakan dilakukan subjek yang sama. Subjek kedua dapat dilesapkan tanpa menimbulkan ketidakjelasan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Pengulangan yang diperlukan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menyerahkan berkas kepada kepala bagian, kemudian kepala bagian menandatangani berkas tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek kedua tidak boleh dihapus jika penghilangan membuat pembaca mengira petugas yang menandatangani."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kata bersinonim dan kata penghubung",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Syarat tersebut harus wajib dipenuhi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Syarat tersebut wajib dipenuhi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Harus dan wajib bertumpang tindih dalam konteks kewajiban."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rapat ditunda agar supaya seluruh anggota dapat hadir."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rapat ditunda agar seluruh anggota dapat hadir."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Agar dan supaya sama-sama memperkenalkan tujuan; salah satunya cukup."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kurang hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun hujan deras, tetapi kegiatan tetap berlangsung."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun hujan deras, kegiatan tetap berlangsung."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Meskipun telah menyatakan hubungan konsesi. Alternatif lain ialah “Hujan turun deras, tetapi kegiatan tetap berlangsung.” Kedua pilihan memiliki struktur yang berbeda dan tetap mempertahankan makna."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Penghematan tanpa kehilangan informasi",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Seluruh peserta wajib membawa kartu identitas asli pada hari pelaksanaan ujian."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan yang keliru",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta wajib membawa kartu identitas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Asli dan pada hari pelaksanaan ujian merupakan informasi yang membatasi persyaratan. Penghilangan keduanya mengubah pesan. Kata seluruh juga perlu dipertahankan apabila cakupan semua peserta harus dinyatakan secara eksplisit."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan yang mempertahankan informasi",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap peserta wajib membawa kartu identitas asli pada hari ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap mempertahankan cakupan individual seluruh peserta, sedangkan hari ujian memadatkan hari pelaksanaan ujian."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Uji kehematan: jika penghilangan kata mengubah siapa, apa, kapan, di mana, syarat, jumlah, atau tingkat kepastian, kata tersebut kemungkinan membawa informasi penting.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kecermatan",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kecermatan merupakan ketepatan pemilihan kata dan penyusunan unsur agar maksud tidak menimbulkan penafsiran yang tidak dikehendaki. Ambiguitas dapat muncul dari makna kata, struktur frasa, penempatan keterangan, atau rujukan yang tidak jelas."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ambiguitas leksikal",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 1",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas membawa berkas ke kantor cabang."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata cabang memiliki beberapa makna, tetapi kantor membatasi maknanya menjadi unit organisasi. Polisemi tidak selalu menimbulkan ambiguitas jika konteks cukup jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 2 – Kurang cermat tanpa konteks",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rina sedang mempelajari akar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata akar mempunyai dua penafsiran yang wajar tanpa konteks: bagian tumbuhan atau akar dalam matematika. Jika yang dimaksud adalah bagian tumbuhan, perbaikannya: “Rina sedang mempelajari struktur akar tumbuhan.” Jika yang dimaksud adalah matematika, perbaikannya: “Rina sedang mempelajari cara menghitung akar kuadrat.” Kedua perbaikan memberikan konteks yang membedakan makna kata, bukan sekadar memperinci satu makna yang sudah pasti."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh 3 – Ketepatan diksi",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas mengakomodasi laporan kerusakan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Mengakomodasi dapat berarti menampung atau memenuhi kebutuhan. Jika petugas hanya menerima laporan, kata menerima lebih langsung. Jika petugas menindaklanjutinya, nyatakan tindakan tersebut secara eksplisit."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ambiguitas struktural",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat ambigu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Polisi mengejar pencopet dengan sepeda motor."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Frasa dengan sepeda motor dapat dipahami sebagai alat yang digunakan polisi atau kendaraan yang digunakan pencopet."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Jika polisi menggunakan sepeda motor",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Polisi menggunakan sepeda motor untuk mengejar pencopet."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Jika pencopet menggunakan sepeda motor",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Polisi mengejar pencopet yang mengendarai sepeda motor."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kedua perbaikan menyatakan maksud berbeda. Tanpa konteks, tidak dapat dipastikan salah satunya merupakan satu-satunya perbaikan yang tepat."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat ambigu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ia membaca laporan pegawai baru."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Baru dapat menerangkan pegawai atau laporan, bergantung pada konteks."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan sesuai maksud",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ia membaca laporan yang dibuat oleh pegawai baru."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Ia membaca laporan terbaru yang disusun oleh pegawai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perubahan susunan memperjelas unsur yang diterangkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kepaduan",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kepaduan kalimat merupakan keterkaitan unsur secara gramatikal dan semantis sehingga pembaca dapat mengikuti pesan sebagai satu kesatuan. Kepaduan tidak berarti seluruh unsur harus berdampingan tanpa keterangan. Keterangan dapat ditempatkan di berbagai posisi selama hubungan utama tetap jelas."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ketepatan susunan unsur",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laporan itu saya akan periksa besok."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan dalam ragam formal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Laporan itu akan saya periksa besok."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam konstruksi pasif dengan pelaku pronomina, penanda aspek atau modalitas akan ditempatkan sebelum rangkaian saya periksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas tersebut telah oleh petugas diperiksa."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas tersebut telah diperiksa oleh petugas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Penempatan oleh petugas di antara telah dan diperiksa mengganggu susunan yang lazim dalam pernyataan netral."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak padu",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menyampaikan kepada warga mengenai bahwa pelayanan ditunda."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menyampaikan kepada warga bahwa pelayanan ditunda."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata mengenai tidak diperlukan sebelum klausa bahwa pelayanan ditunda."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Hubungan predikat dengan objek",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kurang tepat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim membahas mengenai hasil evaluasi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim membahas hasil evaluasi."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Membahas dapat langsung diikuti objek. Kata mengenai dapat digunakan dalam konstruksi berbeda, misalnya “Tim berdiskusi mengenai hasil evaluasi.”"
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memberikan penjelasan tentang tata cara pengajuan berkas."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tentang melengkapi nomina penjelasan, bukan memisahkan verba memberikan dari objeknya. Jangan menghapus semua kata depan setelah unsur yang berkaitan dengan tindakan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kelogisan",
+      "ikon": "roket",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kelogisan menuntut hubungan makna yang masuk akal berdasarkan maksud dan konteks. Suatu kalimat dapat memiliki subjek, predikat, dan objek yang jelas, tetapi tetap tidak tepat apabila tindakan dilekatkan pada pelaku yang salah atau hubungan sebab-akibat tidak dapat dipertanggungjawabkan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ketepatan pelaku dan sasaran",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis dalam konteks undangan berbicara",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Waktu dan tempat kami persilakan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bapak Ketua Panitia kami persilakan untuk menyampaikan sambutan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Yang dipersilakan berbicara adalah orang, bukan waktu dan tempat. Identitas orang harus disesuaikan dengan konteks acara."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kepada pemilik kendaraan yang kehilangan kunci dapat diambil di pos keamanan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemilik kendaraan yang kehilangan kunci dapat mengambil kuncinya di pos keamanan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Yang mengambil adalah pemilik, sedangkan yang diambil adalah kunci. Kalimat awal juga tidak memiliki subjek yang jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis apabila maksudnya meningkatkan mutu layanan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemerintah memperbaiki kualitas warga melalui pelayanan administrasi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pemerintah meningkatkan kualitas pelayanan administrasi bagi warga."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan sesuai jika kualitas pelayananlah yang ditingkatkan. Jangan mengubah sasaran tindakan tanpa mempertimbangkan konteks."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Hubungan sebab-akibat dan tujuan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Untuk menghemat waktu, peserta diwajibkan mengulang pengisian formulir yang sama tanpa alasan tambahan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dalam konteks yang tidak menjelaskan kebutuhan pengulangan, tindakan tersebut tidak mendukung tujuan penghematan waktu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan sesuai maksud",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Untuk menghemat waktu, peserta cukup mengisi formulir satu kali."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan ini mengubah prosedur sehingga hanya sah jika prosedur satu kali memang dimaksudkan. Penyunting tidak boleh mengubah fakta kebijakan untuk membuat kalimat tampak logis."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Hubungan yang perlu dibatasi",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setelah loket baru dibuka, jumlah pengunjung meningkat. Oleh sebab itu, loket baru pasti menjadi satu-satunya penyebab kenaikan tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Urutan waktu belum membuktikan sebab tunggal. Rumusan yang lebih tepat ialah “Pembukaan loket baru diikuti peningkatan jumlah pengunjung.” Hubungan kausal memerlukan bukti tambahan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kesesuaian perbandingan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jembatan A dan jembatan B masing-masing memiliki panjang 60 meter sehingga jembatan A lebih panjang 10 meter daripada jembatan B."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Lebih cermat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jembatan A dan jembatan B masing-masing memiliki panjang 60 meter sehingga panjang keduanya sama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika kedua jembatan masing-masing memiliki panjang 60 meter, selisih panjangnya adalah nol. Pernyataan bahwa jembatan A lebih panjang 10 meter bertentangan langsung dengan ukuran yang disebutkan. Perbaikan mempertahankan kedua ukuran asli dan menyatakan hubungan perbandingan yang logis."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak logis",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tarif pemeriksaan umum di Puskesmas Melati adalah Rp20.000, sedangkan di Puskesmas Anggrek Rp30.000. Oleh karena itu, tarif pemeriksaan di Puskesmas Melati lebih tinggi."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tarif pemeriksaan umum di Puskesmas Melati adalah Rp20.000, sedangkan di Puskesmas Anggrek Rp30.000. Oleh karena itu, tarif pemeriksaan di Puskesmas Melati lebih rendah."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Rp20.000 lebih kecil daripada Rp30.000. Simpulan bahwa tarif Melati lebih tinggi bertentangan dengan data yang dinyatakan, bukan sekadar akibat pelesapan unsur pembanding. Perbaikan mempertahankan kedua tarif dan membetulkan hubungan perbandingan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Kebakuan",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Bahasa baku dalam komunikasi resmi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Kebakuan berkaitan dengan kesesuaian bentuk kata, struktur, dan ejaan terhadap kaidah bahasa Indonesia yang berlaku. Ragam resmi menuntut penggunaan bentuk yang lazim diakui sebagai baku. Ragam percakapan dapat memakai bentuk yang berbeda tanpa berarti penuturnya tidak mampu berbahasa. Pemilihan ragam bergantung pada tujuan dan situasi."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kata baku dan tidak baku dalam kalimat",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta harus memperoleh ijin sebelum meninggalkan ruangan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Peserta harus memperoleh izin sebelum meninggalkan ruangan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Izin merupakan bentuk baku yang digunakan dalam konteks persetujuan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia sedang menyusun jadual kegiatan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia sedang menyusun jadwal kegiatan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jadwal merupakan bentuk baku."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas melakukan analisa terhadap kelengkapan dokumen."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Baku dan lebih hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas menganalisis kelengkapan dokumen."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Analisis merupakan bentuk nomina baku; menganalisis merupakan verba yang dapat langsung diikuti objek. Bentuk “Petugas melakukan analisis terhadap kelengkapan dokumen” juga dapat digunakan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Pembentukan kata",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas mempengaruhi keputusan peserta."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Petugas memengaruhi keputusan peserta."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk memengaruhi berasal dari pengaruh dengan pembentukan verba yang meluluhkan bunyi awal p pada bentuk tersebut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Tidak baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia mensukseskan kegiatan tersebut."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Baku",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Panitia menyukseskan kegiatan tersebut."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk menyukseskan mengikuti pembentukan kata dari sukses."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Bentuk yang tidak boleh digeneralisasi",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Tim mengkritik rancangan prosedur."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Mengkritik mempertahankan gugus konsonan kr. Peluluhan bunyi awal bukan aturan tanpa pengecualian. Pembahasan pembentukan kata secara terperinci berada pada Modul C."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Struktur formal dan ejaan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Ragam percakapan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkasnya udah diperiksa, tapi belum dikirim."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Ragam formal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Berkas tersebut sudah diperiksa, tetapi belum dikirim."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sudah dan tetapi sesuai untuk komunikasi formal. Berkas tersebut memperjelas rujukan apabila dokumen telah disebutkan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Kesalahan ejaan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen di periksa diloket utama."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dokumen diperiksa di loket utama."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Di- pada diperiksa merupakan imbuhan, sedangkan di pada di loket utama merupakan kata depan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Kebakuan tidak sama dengan keefektifan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Baku, tetapi kurang hemat",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap peserta wajib harus hadir tepat waktu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Efektif",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap peserta wajib hadir tepat waktu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kata wajib dan harus masing-masing baku, tetapi penggunaan keduanya secara berdampingan tidak diperlukan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebaliknya, kalimat percakapan dapat mudah dipahami dan sesuai dengan situasinya, tetapi tidak cocok untuk laporan atau surat resmi. Dalam soal yang menuntut ragam formal, periksa kebakuan bersamaan dengan ketepatan struktur dan makna. Daftar kata dan kaidah ejaan yang lebih lengkap dibahas pada Modul C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Perbaikan Kalimat",
+      "ikon": "globe",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Prinsip mempertahankan informasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Perbaikan kalimat bukan kegiatan mengganti kata sebanyak mungkin. Penyunting harus memahami isi, menemukan penyebab kesalahan, dan memilih perubahan yang paling tepat. Informasi tentang pelaku, tindakan, sasaran, waktu, tempat, syarat, jumlah, serta tingkat kepastian harus dipertahankan jika relevan dengan maksud."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Analisis kesalahan tunggal",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para petugas-petugas mengikuti pengarahan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kesalahan terdapat pada penanda jamak ganda. Tidak ada alasan untuk mengubah predikat mengikuti atau objek pengarahan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Para petugas mengikuti pengarahan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perubahan minimal telah menyelesaikan kesalahan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Analisis beberapa kesalahan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Bagi para peserta-peserta diwajibkan untuk membawa kartu identitas asli dan pengisian formulir sebelum ujian dimulai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Langkah 1 – Kesepadanan: bagi mengaburkan subjek. Langkah 2 – Kehematan: para dan peserta-peserta menyatakan jamak ganda. Langkah 3 – Keparalelan: membawa dan pengisian tidak sejajar. Langkah 4 – Pertahankan persyaratan kartu identitas asli dan pengisian formulir sebelum ujian."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Setiap peserta wajib membawa kartu identitas asli dan mengisi formulir sebelum ujian dimulai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek jelas, bentuk perincian sejajar, dan informasi persyaratan dipertahankan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Contoh lain",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena adanya gangguan sistem sehingga para pemohon-pemohon harus wajib menunggu di ruang tunggu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena dan sehingga mengakibatkan struktur tidak lengkap. Para pemohon-pemohon mengandung penanda jamak ganda. Harus wajib mengulang makna kewajiban."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Karena sistem mengalami gangguan, para pemohon wajib menunggu di ruang tunggu."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Sebab, akibat, pihak yang dikenai kewajiban, dan lokasi menunggu tetap dipertahankan. Pengulangan kata tunggu pada menunggu dan ruang tunggu bukan pemborosan karena ruang tunggu menyatakan tempat yang spesifik."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Mengevaluasi alternatif perbaikan",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Kalimat awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Polisi mengejar pencopet dengan sepeda motor."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika konteks menyatakan polisi menggunakan kendaraan tersebut, pilihan “Polisi menggunakan sepeda motor untuk mengejar pencopet” tepat. Jika konteks menyatakan pencopet menggunakan kendaraan tersebut, pilihan “Polisi mengejar pencopet yang mengendarai sepeda motor” tepat. Tanpa informasi tambahan, kalimat awal tidak menyediakan dasar untuk menentukan satu maksud secara pasti."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Evaluasi alternatif tidak hanya berdasarkan panjang atau kelancaran bunyi. Periksa apakah alternatif mempertahankan makna, benar secara struktur, serta menghilangkan masalah yang ditanyakan."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Perbaikan dalam konteks paragraf",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Paragraf awal",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kantor kecamatan menyediakan layanan pendaftaran daring. Bagi warga yang belum memiliki akun harus membuat akun terlebih dahulu. Petugas akan memberikan bantuan kepada warga yang membutuhkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat kedua bermasalah pada kesepadanan karena bagi mendahului unsur yang seharusnya menjadi subjek. Kalimat pertama dan ketiga sudah memberi konteks yang jelas dan tidak perlu diubah."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Paragraf hasil perbaikan",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kantor kecamatan menyediakan layanan pendaftaran daring. Warga yang belum memiliki akun harus membuat akun terlebih dahulu. Petugas akan memberikan bantuan kepada warga yang membutuhkan."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Perubahan dilakukan hanya pada bagian yang bermasalah. Kata terlebih dahulu tetap dipertahankan karena menunjukkan urutan prosedur sebelum pendaftaran."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Strategi menjawab soal kalimat efektif",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 1:** pahami instruksi. Pertanyaan tentang unsur kalimat berbeda dari pertanyaan tentang perbaikan kalimat. Jika diminta penyebab ketidakefektifan, cari prinsip yang dilanggar secara langsung."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 2:** identifikasi predikat utama dan subjek. Periksa objek, pelengkap, serta keterangan sesuai kebutuhan predikat."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 3:** periksa kesejajaran perincian dan hubungan antarklausa. Cari konjungsi yang berlebihan atau tidak sesuai."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 4:** periksa kehematan, ketegasan, ketepatan diksi, rujukan, dan logika. Jangan menghapus informasi penting."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 5:** periksa bentuk kata dan ejaan dalam ragam resmi. Bandingkan setiap alternatif dengan maksud kalimat awal."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Langkah 6:** pilih perbaikan yang mengatasi masalah tanpa memperkenalkan kesalahan baru. Apabila beberapa alternatif sama-sama tepat dan konteks tidak membedakannya, persoalan terletak pada ketunggalan jawaban, bukan pada kemampuan peserta."
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Miskonsepsi yang perlu dihindari",
+          "blok": [
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: kalimat efektif harus pendek.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kalimat panjang dapat efektif apabila seluruh informasi diperlukan dan hubungan unsur jelas. Kalimat pendek dapat tidak efektif apabila ambigu atau tidak lengkap."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: subjek selalu pelaku.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Subjek kalimat pasif dapat menjadi sasaran tindakan, sedangkan subjek kalimat keadaan merupakan hal yang diterangkan."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: setiap kalimat harus memuat lima unsur.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebutuhan unsur ditentukan oleh predikat dan jenis kalimat. Kalimat S–P dapat lengkap."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: semua pengulangan harus dihapus.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Pengulangan dapat memperjelas rujukan, menunjukkan penegasan, atau mempertahankan makna tertentu."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: bentuk aktif dan pasif tidak boleh digunakan bersama.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Keduanya dapat muncul dalam satu kalimat jika struktur setiap klausa dan pergantian subjek jelas."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Miskonsepsi: kata yang baku selalu menghasilkan kalimat efektif.",
+              "tingkat": 2
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Kebakuan kata tidak menjamin kehematan, kepaduan, kelogisan, dan ketepatan makna."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "judul": "Yang Perlu Diingat",
+    "ringkasan": [
+      {
+        "judul": "Landasan awal: apa yang dimaksud dengan kalimat efektif?",
+        "teks": ""
+      },
+      {
+        "judul": "Unsur Kalimat",
+        "teks": ""
+      },
+      {
+        "judul": "Struktur Kalimat",
+        "teks": ""
+      },
+      {
+        "judul": "Kesepadanan",
+        "teks": ""
+      },
+      {
+        "judul": "Keparalelan",
+        "teks": ""
+      },
+      {
+        "judul": "Ketegasan",
+        "teks": ""
+      },
+      {
+        "judul": "Kehematan",
+        "teks": ""
+      },
+      {
+        "judul": "Kecermatan",
+        "teks": ""
+      },
+      {
+        "judul": "Kepaduan",
+        "teks": ""
+      },
+      {
+        "judul": "Kelogisan",
+        "teks": ""
+      },
+      {
+        "judul": "Kebakuan",
+        "teks": ""
+      },
+      {
+        "judul": "Perbaikan Kalimat",
+        "teks": ""
+      }
+    ],
+    "pesan": "Unsur kalimat menunjukkan fungsi gramatikal, sedangkan pola kalimat menunjukkan susunan hubungan fungsi tersebut. Subjek dan predikat membentuk hubungan inti pada klausa biasa. Objek dapat diuji melalui perubahan pasif; pelengkap melengkapi predikat dengan hubungan yang berbeda; keterangan menambahkan informasi keadaan atau situasi. Kesepadanan menjaga kejelasan kerangka kalimat. Keparalelan menjaga kesejajaran unsur. Ketegasan menonjolkan fokus. Kehematan mengurangi pemborosan. Kecermatan mencegah penafsiran yang tidak dikehendaki. Kepaduan menjaga hubungan antarunsur. Kelogisan menjaga kewajaran hubungan makna. Kebakuan menjaga kesesuaian dengan ragam resmi. **Perbaikan yang baik menyelesaikan masalah kebahasaan tanpa menghilangkan, mengubah, atau menambahkan fakta yang tidak didukung oleh konteks.**"
+  }
+}

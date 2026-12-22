@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ekstrak_gdoc as E  # noqa: E402
+import periksa_soal as PS  # noqa: E402
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZOOM = 2.0  # piksel per pt saat memotong gambar
@@ -313,6 +314,20 @@ def susun(entri, dok, folder):
             "materi": materi, "penutup": {"judul": "Yang Perlu Diingat", "ringkasan": [], "pesan": ""}}
 
 
+def pertahankan_pembahasan(naskah, path):
+    """PDF kadang hanya memuat kunci, atau soalnya saja. Pembahasan yang sudah ditambahkan di naskah lama (disetujui tim akademik)
+    dipakai lagi bila judulnya sama dan kuncinya tidak bertentangan, supaya tidak hilang saat ekstraksi diulang."""
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        lama = {s["judul"]: s for sb in json.load(f)["materi"] for s in sb["slide"] if s["tipe"] == "contoh_soal"}
+    kosong = PS.tanpa_pembahasan(naskah)
+    for s in (s for sb in naskah["materi"] for s in sb["slide"]):
+        asal = lama.get(s.get("judul"))
+        if s["tipe"] == "contoh_soal" and s["judul"] in kosong and asal and s["kunci"] in ("", asal["kunci"]):
+            s["kunci"], s["pembahasan"] = asal["kunci"], asal["pembahasan"]
+
+
 def main(argv=None):
     import pymupdf
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -328,6 +343,7 @@ def main(argv=None):
         if m["kelompok"] != "Figural" or (a.id and m["id"] not in a.id):
             continue
         naskah = susun(m, pymupdf.open(os.path.join(a.pdf, m["doc_id"] + ".pdf")), folder)
+        pertahankan_pembahasan(naskah, os.path.join(folder, m["naskah"]))
         with open(os.path.join(folder, m["naskah"]), "w", encoding="utf-8") as f:
             json.dump(naskah, f, ensure_ascii=False, indent=2)
             f.write("\n")

@@ -87,8 +87,25 @@ def _simpan_sesi(sid: str) -> None:
         _tulis_simpanan({k: v for k, v in data.items() if now - v.get("waktu", 0) < UMUR_SESI})
 
 
+def _sid_terakhir() -> str:
+    """Sesi tersimpan terbaru yang masih berlaku, untuk browser yang belum punya cookie materi_lokal.
+
+    Server hanya mendengarkan 127.0.0.1, jadi browser mana pun di komputer ini (termasuk pane yang dibuka ulang
+    atau browser lain) memakai login Markaz yang sama tanpa login ulang. "Keluar dari Markaz" menghapus semuanya.
+    """
+    now = time.time()
+    hidup = {**{k: v["waktu"] for k, v in _baca_simpanan().items()}, **{k: v["waktu"] for k, v in _sesi.items()}}
+    hidup = {k: w for k, w in hidup.items() if now - w < UMUR_SESI}
+    return max(hidup, key=hidup.get) if hidup else ""
+
+
 def _klien() -> KlienMarkaz | None:
     sid = session.get("sid", "")
+    if not (sid in _sesi or sid in _baca_simpanan()):
+        sid = _sid_terakhir()
+        if sid:
+            session.permanent = True
+            session["sid"] = sid
     s = _sesi.get(sid)
     if not s and sid:   # server baru dinyalakan: pulihkan dari cookie yang tersimpan
         d = _baca_simpanan().get(sid)
@@ -162,9 +179,11 @@ def login():
 
 @app.post("/api/logout")
 def logout():
-    sid = session.pop("sid", "")
-    _sesi.pop(sid, None)
-    _simpan_sesi(sid)
+    # Semua sesi tersimpan dihapus: kalau tidak, browser berikutnya langsung memakai sesi lain (lihat _sid_terakhir).
+    session.pop("sid", "")
+    _sesi.clear()
+    with _kunci_berkas:
+        _tulis_simpanan({})
     return jsonify(ok=True)
 
 
@@ -256,10 +275,11 @@ def _baris(it, c, info) -> dict:
     d = c.get("deck")
     return {"id": it.id, "nomor": it.nomor, "nama": it.nama, "chapter": it.chapter,
             "tipe": TIPE_ITEM.get(it.tipe, "?"), "summary": it.tipe == 3, "pdf_markaz": it.pdf, **info,
+            "dibuat": it.dibuat, "diubah": it.diubah,
             "status": c["status"], "catatan": c["catatan"],
             "deck": d and {"id": d["id"], "nama": d["nama"], "berkas": os.path.basename(d["pdf"]),
                            "ukuran": d["ukuran"], "ada": os.path.exists(d["pdf"]), "url": _url_lokal(d["pdf"]),
-                           "sembunyi": d["sembunyi"]}}
+                           "sembunyi": d["sembunyi"], "tanpa_pembahasan": d["tanpa_pembahasan"]}}
 
 
 def _periksa(st, k: KlienMarkaz, platform: str, course_id: int):
@@ -269,9 +289,16 @@ def _periksa(st, k: KlienMarkaz, platform: str, course_id: int):
     for it in comp.items:
         k.muat_item(comp, it)
         st["maju"] += 1
-    peta = CK.cocokkan(comp.items, CK.muat_deck(platform))
+    deck = CK.muat_deck(platform)
+    peta = CK.cocokkan(comp.items, deck)
     return {"judul": comp.judul, "platform": platform, "course": course_id,
-            "baris": [_baris(it, peta[it.id], _info_markaz(k, comp, it, peta[it.id]["deck"])) for it in comp.items]}
+            "baris": [_baris(it, peta[it.id], _info_markaz(k, comp, it, peta[it.id]["deck"])) for it in comp.items],
+            # Deck situs di kelompok course ini yang belum punya item bernama sama (item lupa dibuat, atau namanya beda)
+            "belum_ada_item": [{"id": d["id"], "bab": d["bab"], "judul": d["judul"], "kelompok": d["kelompok"],
+                                "jenis": d["jenis"], "berkas": os.path.basename(d["pdf"]), "ukuran": d["ukuran"],
+                                "url": _url_lokal(d["pdf"]), "tanpa_pembahasan": d["tanpa_pembahasan"],
+                                "di_mapping": d["di_mapping"]}
+                               for d in CK.belum_ada_item(peta, deck)]}
 
 
 def _unggah(st, k: KlienMarkaz, platform: str, course_id: int, ids: list[int], timpa: bool):
@@ -284,7 +311,7 @@ def _unggah(st, k: KlienMarkaz, platform: str, course_id: int, ids: list[int], t
         c = peta[it.id]
         baris = {"id": it.id, "nama": f"{it.chapter} › {it.nomor}. {it.nama}"}
         try:
-            if c["status"] != "cocok":
+            if c["status"] not in ("cocok", "mirip"):
                 raise GagalMarkaz(c["catatan"])
             k.muat_item(comp, it)
             if it.tipe != 3:

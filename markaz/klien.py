@@ -11,6 +11,7 @@ Klien ini membaca HTML Markaz, jadi bisa rusak bila tampilan Composer diubah.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -51,6 +52,15 @@ def pesan_galat(e: Exception) -> str:
     return str(e)
 
 
+def _tanggal(s) -> str | None:
+    """"22 Dec 2026 13:49" (WIB, dari Markaz) -> "2026-12-22". Tidak memakai strptime karena nama bulannya ikut bahasa sistem."""
+    m = re.match(r"(\d{1,2}) ([A-Za-z]{3})[a-z]* (\d{4})", str(s or ""))
+    bulan = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+    if not m or m[2].lower() not in bulan:
+        return None
+    return f"{m[3]}-{bulan.index(m[2].lower()) + 1:02d}-{int(m[1]):02d}"
+
+
 @dataclass
 class Item:
     id: int
@@ -60,6 +70,8 @@ class Item:
     chapter: str
     tipe: int | None = None
     pdf: str | None = None      # file_content dari Markaz (None = belum ada PDF)
+    dibuat: str | None = None   # tanggal WIB item dibuat / terakhir diubah, "2026-12-22"
+    diubah: str | None = None
 
 
 @dataclass
@@ -239,6 +251,7 @@ class KlienMarkaz:
         if ed.get("id") != it.id:
             raise GagalMarkaz(f"Item {it.id} gagal dibuka")
         it.tipe, it.pdf = ed.get("type"), ed.get("file_content")
+        it.dibuat, it.diubah = _tanggal(ed.get("created_at")), _tanggal(ed.get("updated_at"))
         return ed
 
     def unggah_pdf(self, c: Composer, it: Item, path: str, ulang: int = 1) -> str:
@@ -259,7 +272,7 @@ class KlienMarkaz:
         ukuran = os.path.getsize(path)
         if ukuran > BATAS_PDF:
             raise GagalMarkaz(f"PDF lebih dari 5 MB ({ukuran / 1e6:.1f} MB)")
-        self.muat_item(c, it)
+        lama = self.muat_item(c, it).get("file_content")
         if it.tipe != 3:
             raise GagalMarkaz(f"Item bukan Summary (tipe {TIPE_ITEM.get(it.tipe, it.tipe)})")
         info = [{"name": os.path.basename(path), "size": ukuran, "type": "application/pdf"}]
@@ -301,7 +314,15 @@ class KlienMarkaz:
         ed = self.muat_item(c, it)
         if not ed.get("file_content"):
             raise GagalMarkaz("Sudah disimpan, tetapi PDF belum tercatat di item")
+        # Saat menimpa, PDF lama yang masih terpasang bukan berarti berhasil
+        if ed["file_content"] == lama and not self._isi_sama(c, lama, path):
+            raise GagalMarkaz("Sudah disimpan, tetapi PDF baru belum tercatat di item (masih PDF lama)")
         return ed["file_content"]
+
+    def _isi_sama(self, c: Composer, pdf: str, path: str) -> bool:
+        url = pdf if pdf.startswith("http") else f"{c.storage}/{pdf}"
+        with open(path, "rb") as f:
+            return self.info_berkas(url).get("md5") == hashlib.md5(f.read()).hexdigest()
 
     def info_berkas(self, url: str) -> dict:
         """Ukuran, tanggal, dan MD5 (ETag Google Cloud Storage) PDF yang sudah ada di Markaz."""

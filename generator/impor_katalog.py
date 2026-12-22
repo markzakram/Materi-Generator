@@ -23,6 +23,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ekstrak_gdoc as E  # noqa: E402
+import periksa_soal as PS  # noqa: E402
 import pisah_bab as PB  # noqa: E402
 import rapikan_skd as RS  # noqa: E402
 import rapikan_utbk as R  # noqa: E402
@@ -126,7 +127,8 @@ def main(argv=None):
             tanpa_kunci = [x["judul"] for x in slide if x["tipe"] == "contoh_soal" and x["opsi"] and not x["kunci"]]
             print(f"{entri['id']}: {isi['meta']['judul']} — {len(slide)} slide isi, "
                   f"{sum(x['tipe'] == 'contoh_soal' for x in slide)} contoh soal"
-                  + (f"  TANPA KUNCI: {', '.join(tanpa_kunci)}" if tanpa_kunci else ""))
+                  + (f"  TANPA KUNCI: {', '.join(tanpa_kunci)}" if tanpa_kunci else "")
+                  + (f"  TANPA PEMBAHASAN: {', '.join(PS.tanpa_pembahasan(isi))}" if PS.tanpa_pembahasan(isi) else ""))
     if hilang:
         print("Belum diunduh:", "; ".join(hilang))
 

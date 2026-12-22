@@ -651,7 +651,9 @@ class Pembangun:
                 if not (kunci and b["jenis"] == "kunci" and re.fullmatch(rf"kunci(?: jawaban)?\s*:?\s*{kunci}\.?", D.polos(b["teks"]), re.I))]
         if kunci and opsi.get(kunci):
             blok.insert(0, {"jenis": "kunci", "teks": f"**{'Poin tertinggi' if sl.get('nilai') else 'Kunci'} {kunci}.** {opsi[kunci]}"})
-        if blok:
+        # Pembahasan yang hanya berisi kunci tetap punya slide: kuncinya tampil di pil 'Jawaban X'.
+        ada_bahas = bool(blok or kunci)
+        if ada_bahas:
             tombol_bahas = D.tombol(s, D.KIRI, 10.36, "Lihat pembahasan ›")
 
         def kepala_bahas(lanjutan, _judul=None):
@@ -669,6 +671,9 @@ class Pembangun:
 
         if blok:
             self._tata_blok(kepala_bahas, blok, nama=f"Pembahasan {judul}")
+        elif ada_bahas:
+            kepala_bahas(False)
+        if ada_bahas:
             tombol_bahas.click_action.target_slide = bahas_slide[0]
 
     def _slide_materi(self, sub, sl):

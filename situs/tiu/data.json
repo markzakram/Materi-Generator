@@ -2,7 +2,7 @@
  "judul": "Materi SKD CPNS",
  "merek": "JadiASN · Materi SKD",
  "sumber_sheet": "https://docs.google.com/spreadsheets/d/15jTS2ZGdtgVIIvQgOSfffBFq1G2yjZdl4iHD4B877A4/edit#gid=442022191",
- "dibuat": "2026-12-17",
+ "dibuat": "2026-12-22",
  "palet": "jadiasn",
  "tema": [
   {
@@ -1504,24 +1504,25 @@
   },
   {
    "id": "fi-02-soal",
-   "kelompok": "Figural",
    "bab": "Contoh Soal Figural - Figural Analogi",
    "judul": "Contoh Soal Figural Analogi",
    "dokumen": "https://drive.google.com/file/d/1o_eLDIo1BLnkVewN2ir19ynwMwADATrJ/view",
    "jenis": "soal",
+   "rumpun": "TIU",
+   "kelompok": "Figural",
+   "topik": "",
    "tema": {
     "general": {
-     "slide": 12,
+     "slide": 14,
      "nama": "TIU - Contoh Soal Figural - Figural Analogi",
      "pptx": "unduh/general/tiu-fi02-contoh-soal.pptx",
      "pdf": "unduh/general/tiu-fi02-contoh-soal.pdf",
      "sampul": "sampul/general/tiu-fi02-contoh-soal.jpg",
-     "ukuran_pptx": 1069300,
-     "ukuran_pdf": 1761123
+     "ukuran_pptx": 1080316,
+     "ukuran_pdf": 1798390
     }
    },
-   "rumpun": "TIU",
-   "topik": ""
+   "diperbarui": "2026-12-22"
   },
   {
    "id": "fi-03",
@@ -1567,24 +1568,25 @@
   },
   {
    "id": "fi-04",
-   "kelompok": "Figural",
    "bab": "Figural - Figural Serial",
    "judul": "Figural Serial",
    "dokumen": "https://drive.google.com/file/d/1VtHImmtU8JJ2ajCPKAF0c9dSboR0fDP-/view",
    "jenis": "soal",
+   "rumpun": "TIU",
+   "kelompok": "Figural",
+   "topik": "",
    "tema": {
     "general": {
-     "slide": 14,
+     "slide": 15,
      "nama": "TIU - Figural - Figural Serial",
      "pptx": "unduh/general/tiu-fi04-figural-serial.pptx",
      "pdf": "unduh/general/tiu-fi04-figural-serial.pdf",
      "sampul": "sampul/general/tiu-fi04-figural-serial.jpg",
-     "ukuran_pptx": 1292360,
-     "ukuran_pdf": 1939876
+     "ukuran_pptx": 1300200,
+     "ukuran_pdf": 1955299
     }
    },
-   "rumpun": "TIU",
-   "topik": ""
+   "diperbarui": "2026-12-22"
   },
   {
    "id": "fi-05",
@@ -2196,9 +2198,9 @@
    }
   },
   {
-   "id": "twk-bi01-1",
-   "bab": "Ide Pokok",
-   "judul": "Ide Pokok",
+   "id": "twk-bi01",
+   "bab": "TWK Bahasa Indonesia - Pemahaman Bacaan",
+   "judul": "Pemahaman Bacaan",
    "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
    "jenis": "materi",
    "rumpun": "TWK",
@@ -2206,126 +2208,15 @@
    "topik": "",
    "tema": {
     "general": {
-     "slide": 12,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Ide Pokok",
-     "pptx": "unduh/general/twk-bi01-01-ide-pokok.pptx",
-     "pdf": "unduh/general/twk-bi01-01-ide-pokok.pdf",
-     "sampul": "sampul/general/twk-bi01-01-ide-pokok.jpg",
-     "ukuran_pptx": 884926,
-     "ukuran_pdf": 1373305
+     "slide": 44,
+     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan",
+     "pptx": "unduh/general/twk-bi01-pemahaman-bacaan.pptx",
+     "pdf": "unduh/general/twk-bi01-pemahaman-bacaan.pdf",
+     "sampul": "sampul/general/twk-bi01-pemahaman-bacaan.jpg",
+     "ukuran_pptx": 996023,
+     "ukuran_pdf": 1726690
     }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi01-2",
-   "bab": "Kalimat Utama dan Kalimat Penjelas",
-   "judul": "Kalimat Utama dan Kalimat Penjelas",
-   "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 12,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Kalimat Utama dan Kalimat Penjelas",
-     "pptx": "unduh/general/twk-bi01-02-kalimat-utama-dan-kalimat-penjelas.pptx",
-     "pdf": "unduh/general/twk-bi01-02-kalimat-utama-dan-kalimat-penjelas.pdf",
-     "sampul": "sampul/general/twk-bi01-02-kalimat-utama-dan-kalimat-penjelas.jpg",
-     "ukuran_pptx": 884868,
-     "ukuran_pdf": 1356667
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi01-3",
-   "bab": "Jenis Paragraf",
-   "judul": "Jenis Paragraf",
-   "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 14,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Jenis Paragraf",
-     "pptx": "unduh/general/twk-bi01-03-jenis-paragraf.pptx",
-     "pdf": "unduh/general/twk-bi01-03-jenis-paragraf.pdf",
-     "sampul": "sampul/general/twk-bi01-03-jenis-paragraf.jpg",
-     "ukuran_pptx": 891798,
-     "ukuran_pdf": 1401367
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi01-4",
-   "bab": "Simpulan Paragraf",
-   "judul": "Simpulan Paragraf",
-   "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 13,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Simpulan Paragraf",
-     "pptx": "unduh/general/twk-bi01-04-simpulan-paragraf.pptx",
-     "pdf": "unduh/general/twk-bi01-04-simpulan-paragraf.pdf",
-     "sampul": "sampul/general/twk-bi01-04-simpulan-paragraf.jpg",
-     "ukuran_pptx": 888096,
-     "ukuran_pdf": 1367384
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi01-5",
-   "bab": "Makna Kata Sesuai Konteks",
-   "judul": "Makna Kata Sesuai Konteks",
-   "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 13,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Makna Kata Sesuai Konteks",
-     "pptx": "unduh/general/twk-bi01-05-makna-kata-sesuai-konteks.pptx",
-     "pdf": "unduh/general/twk-bi01-05-makna-kata-sesuai-konteks.pdf",
-     "sampul": "sampul/general/twk-bi01-05-makna-kata-sesuai-konteks.jpg",
-     "ukuran_pptx": 888075,
-     "ukuran_pdf": 1367905
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi01-6",
-   "bab": "Strategi Menjawab Soal",
-   "judul": "Strategi Menjawab Soal Pemahaman Bacaan",
-   "dokumen": "https://docs.google.com/document/d/1jE4Ha2wUrcl9TCzMnEmuVF-Pe-4jhZ4bFzphbwNGNIU/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 10,
-     "nama": "SKD - TWK Bahasa Indonesia - Pemahaman Bacaan - Strategi Menjawab Soal",
-     "pptx": "unduh/general/twk-bi01-06-strategi-menjawab-soal.pptx",
-     "pdf": "unduh/general/twk-bi01-06-strategi-menjawab-soal.pdf",
-     "sampul": "sampul/general/twk-bi01-06-strategi-menjawab-soal.jpg",
-     "ukuran_pptx": 877568,
-     "ukuran_pdf": 1333390
-    }
-   },
-   "sembunyi": true
+   }
   },
   {
    "id": "twk-bi02",
@@ -2346,13 +2237,12 @@
      "ukuran_pptx": 960530,
      "ukuran_pdf": 1632288
     }
-   },
-   "sembunyi": true
+   }
   },
   {
-   "id": "twk-bi03-1",
-   "bab": "Unsur Kalimat",
-   "judul": "Unsur Kalimat",
+   "id": "twk-bi03",
+   "bab": "TWK Bahasa Indonesia - Kalimat",
+   "judul": "Kalimat",
    "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
    "jenis": "materi",
    "rumpun": "TWK",
@@ -2360,236 +2250,15 @@
    "topik": "",
    "tema": {
     "general": {
-     "slide": 14,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Unsur Kalimat",
-     "pptx": "unduh/general/twk-bi03-01-unsur-kalimat.pptx",
-     "pdf": "unduh/general/twk-bi03-01-unsur-kalimat.pdf",
-     "sampul": "sampul/general/twk-bi03-01-unsur-kalimat.jpg",
-     "ukuran_pptx": 891393,
-     "ukuran_pdf": 1380271
+     "slide": 64,
+     "nama": "SKD - TWK Bahasa Indonesia - Kalimat",
+     "pptx": "unduh/general/twk-bi03-kalimat.pptx",
+     "pdf": "unduh/general/twk-bi03-kalimat.pdf",
+     "sampul": "sampul/general/twk-bi03-kalimat.jpg",
+     "ukuran_pptx": 1059441,
+     "ukuran_pdf": 1881768
     }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-2",
-   "bab": "Struktur Kalimat",
-   "judul": "Struktur Kalimat",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 14,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Struktur Kalimat",
-     "pptx": "unduh/general/twk-bi03-02-struktur-kalimat.pptx",
-     "pdf": "unduh/general/twk-bi03-02-struktur-kalimat.pdf",
-     "sampul": "sampul/general/twk-bi03-02-struktur-kalimat.jpg",
-     "ukuran_pptx": 890703,
-     "ukuran_pdf": 1376714
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-3",
-   "bab": "Kesepadanan",
-   "judul": "Kesepadanan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 10,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kesepadanan",
-     "pptx": "unduh/general/twk-bi03-03-kesepadanan.pptx",
-     "pdf": "unduh/general/twk-bi03-03-kesepadanan.pdf",
-     "sampul": "sampul/general/twk-bi03-03-kesepadanan.jpg",
-     "ukuran_pptx": 877912,
-     "ukuran_pdf": 1340486
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-4",
-   "bab": "Keparalelan",
-   "judul": "Keparalelan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 10,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Keparalelan",
-     "pptx": "unduh/general/twk-bi03-04-keparalelan.pptx",
-     "pdf": "unduh/general/twk-bi03-04-keparalelan.pdf",
-     "sampul": "sampul/general/twk-bi03-04-keparalelan.jpg",
-     "ukuran_pptx": 877459,
-     "ukuran_pdf": 1337244
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-5",
-   "bab": "Ketegasan",
-   "judul": "Ketegasan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 10,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Ketegasan",
-     "pptx": "unduh/general/twk-bi03-05-ketegasan.pptx",
-     "pdf": "unduh/general/twk-bi03-05-ketegasan.pdf",
-     "sampul": "sampul/general/twk-bi03-05-ketegasan.jpg",
-     "ukuran_pptx": 877841,
-     "ukuran_pdf": 1339549
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-6",
-   "bab": "Kehematan",
-   "judul": "Kehematan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 13,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kehematan",
-     "pptx": "unduh/general/twk-bi03-06-kehematan.pptx",
-     "pdf": "unduh/general/twk-bi03-06-kehematan.pdf",
-     "sampul": "sampul/general/twk-bi03-06-kehematan.jpg",
-     "ukuran_pptx": 887731,
-     "ukuran_pdf": 1370235
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-7",
-   "bab": "Kecermatan",
-   "judul": "Kecermatan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 9,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kecermatan",
-     "pptx": "unduh/general/twk-bi03-07-kecermatan.pptx",
-     "pdf": "unduh/general/twk-bi03-07-kecermatan.pdf",
-     "sampul": "sampul/general/twk-bi03-07-kecermatan.jpg",
-     "ukuran_pptx": 874290,
-     "ukuran_pdf": 1328781
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-8",
-   "bab": "Kepaduan",
-   "judul": "Kepaduan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 9,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kepaduan",
-     "pptx": "unduh/general/twk-bi03-08-kepaduan.pptx",
-     "pdf": "unduh/general/twk-bi03-08-kepaduan.pdf",
-     "sampul": "sampul/general/twk-bi03-08-kepaduan.jpg",
-     "ukuran_pptx": 873981,
-     "ukuran_pdf": 1325847
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-9",
-   "bab": "Kelogisan",
-   "judul": "Kelogisan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 11,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kelogisan",
-     "pptx": "unduh/general/twk-bi03-09-kelogisan.pptx",
-     "pdf": "unduh/general/twk-bi03-09-kelogisan.pdf",
-     "sampul": "sampul/general/twk-bi03-09-kelogisan.jpg",
-     "ukuran_pptx": 881028,
-     "ukuran_pdf": 1347884
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-10",
-   "bab": "Kebakuan",
-   "judul": "Kebakuan",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 11,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Kebakuan",
-     "pptx": "unduh/general/twk-bi03-10-kebakuan.pptx",
-     "pdf": "unduh/general/twk-bi03-10-kebakuan.pdf",
-     "sampul": "sampul/general/twk-bi03-10-kebakuan.jpg",
-     "ukuran_pptx": 880897,
-     "ukuran_pdf": 1348225
-    }
-   },
-   "sembunyi": true
-  },
-  {
-   "id": "twk-bi03-11",
-   "bab": "Perbaikan Kalimat",
-   "judul": "Perbaikan Kalimat",
-   "dokumen": "https://docs.google.com/document/d/1TA-pRaN2ER2kV4ZGYQ-HbP08x7Jar3Csspm7xvhuROc/edit",
-   "jenis": "materi",
-   "rumpun": "TWK",
-   "kelompok": "Bahasa Indonesia",
-   "topik": "",
-   "tema": {
-    "general": {
-     "slide": 12,
-     "nama": "SKD - TWK Bahasa Indonesia - Kalimat - Perbaikan Kalimat",
-     "pptx": "unduh/general/twk-bi03-11-perbaikan-kalimat.pptx",
-     "pdf": "unduh/general/twk-bi03-11-perbaikan-kalimat.pdf",
-     "sampul": "sampul/general/twk-bi03-11-perbaikan-kalimat.jpg",
-     "ukuran_pptx": 885235,
-     "ukuran_pdf": 1362326
-    }
-   },
-   "sembunyi": true
+   }
   },
   {
    "id": "twk-bi04",
@@ -2610,8 +2279,7 @@
      "ukuran_pptx": 936932,
      "ukuran_pdf": 1536924
     }
-   },
-   "sembunyi": true
+   }
   },
   {
    "id": "twk-bi05",
@@ -2632,8 +2300,7 @@
      "ukuran_pptx": 1108266,
      "ukuran_pdf": 2053916
     }
-   },
-   "sembunyi": true
+   }
   },
   {
    "id": "twk-bi06",
@@ -2654,8 +2321,7 @@
      "ukuran_pptx": 869535,
      "ukuran_pdf": 1501218
     }
-   },
-   "sembunyi": true
+   }
   },
   {
    "id": "tkp-pp01",

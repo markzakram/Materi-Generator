@@ -187,8 +187,59 @@
           "tipe": "contoh_soal",
           "judul": "Contoh 5",
           "opsi": {},
-          "kunci": "",
-          "pembahasan": [],
+          "kunci": "C",
+          "pembahasan": [
+            {
+              "jenis": "kunci",
+              "teks": "**Kunci jawaban: C**"
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Dari gambar pertama ke gambar kedua ada dua perubahan:"
+            },
+            {
+              "jenis": "poin",
+              "butir": [
+                "**Warna atau isi berganti:** putih menjadi garis-garis, hitam menjadi putih, dan garis-garis menjadi hitam.",
+                "**Urutan tumpukan dibalik:** bentuk yang tadinya paling belakang menjadi paling depan, dan sebaliknya."
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jika diterapkan pada gambar ketiga:"
+            },
+            {
+              "jenis": "poin",
+              "butir": [
+                "Bentuk lengkung di kiri (putih, paling belakang) menjadi garis-garis dan paling depan.",
+                "Bentuk besar di tengah (garis-garis) menjadi hitam dan tetap di tengah.",
+                "Bentuk palang (hitam, paling depan) menjadi putih dan paling belakang."
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar yang sesuai adalah **C**."
+            },
+            {
+              "jenis": "subjudul",
+              "teks": "Alasan opsi lain salah"
+            },
+            {
+              "jenis": "poin",
+              "butir": [
+                "**A:** warnanya salah; bentuk besar menjadi putih dan palang tetap hitam.",
+                "**B:** urutan tumpukan belum dibalik; bentuk lengkung masih di belakang dan palang masih di depan.",
+                "**D:** bentuk lengkung sudah di depan, tetapi palang masih di depan.",
+                "**E:** palang sudah di belakang, tetapi bentuk lengkung juga masih di belakang."
+              ]
+            },
+            {
+              "jenis": "catatan",
+              "catatan": "tips",
+              "judul": "Cara cepat",
+              "teks": "Cek warnanya dulu, A gugur. Lalu cari opsi dengan bentuk lengkung di depan dan palang di belakang. Hanya C yang memenuhi."
+            }
+          ],
           "soal": [
             {
               "jenis": "paragraf",
