@@ -55,36 +55,247 @@
   },
   "materi": [
     {
-      "subbab": "Metode Pengerjaan",
-      "ikon": "strategi",
+      "subbab": "Pengertian",
+      "ikon": "checklist",
       "slide": [
         {
           "tipe": "blok",
-          "judul": "Metode Pengerjaan",
+          "judul": "Pengertian",
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Menentukan gambar yang berbeda dari gambar yang disajikan"
+              "teks": "Soal figural ketidaksamaan meminta peserta **menentukan gambar yang berbeda dari gambar yang disajikan**. Empat gambar mengikuti aturan yang sama, dan satu gambar melanggarnya."
             },
             {
-              "jenis": "subjudul",
-              "teks": "Metode Putar-Putar"
+              "jenis": "paragraf",
+              "teks": "Ada dua metode pengerjaan: **Metode Putar-Putar** dan **Metode Find the Difference**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Langkah Pengerjaan",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "langkah",
+          "judul": "Langkah Pengerjaan",
+          "langkah": [
+            {
+              "judul": "Amati kelima gambar sekilas",
+              "isi": "Apakah bentuknya sama dan hanya arahnya yang berbeda?"
+            },
+            {
+              "judul": "Pilih metodenya",
+              "isi": "Jika bentuknya sama, gunakan Putar-Putar. Jika bentuk atau susunannya berbeda, gunakan Find the Difference."
+            },
+            {
+              "judul": "Cari aturan yang berlaku pada empat gambar",
+              "isi": "Mulailah dari dua atau tiga gambar, lalu uji ke gambar lainnya."
+            },
+            {
+              "judul": "Pilih gambar yang melanggar aturan itu",
+              "isi": "Jika lebih dari satu gambar melanggar, aturannya belum tepat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Metode Putar-Putar",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Metode Putar-Putar",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gunakan satu gambar sebagai acuan, lalu putar gambar itu di dalam pikiran. Gambar lain yang sama akan cocok setelah diputar. Gambar yang berbeda tidak pernah cocok, misalnya karena merupakan **hasil pencerminan** atau karena letak unsurnya tertukar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Ilustrasi:** gambar mana yang berbeda?"
             },
             {
               "jenis": "gambar",
               "file": "media/tiu_fi03_figural_ketidaksamaan/gambar-01.png",
-              "lebar": 9.71,
-              "tinggi": 1.71
+              "lebar": 11.5,
+              "tinggi": 2.55
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Metode Putar-Putar",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Lihat dari lingkaran ke arah ujung tiang, lalu periksa bendera berada di sisi mana."
             },
             {
-              "jenis": "subjudul",
-              "teks": "Metode Find the Difference"
+              "jenis": "tabel",
+              "kolom": [
+                "Gambar",
+                "Dibandingkan dengan gambar A",
+                "Sisi bendera"
+              ],
+              "baris": [
+                [
+                  "A",
+                  "Acuan",
+                  "Kanan"
+                ],
+                [
+                  "B",
+                  "Diputar 90° searah jarum jam",
+                  "Kanan"
+                ],
+                [
+                  "C",
+                  "Diputar 180°",
+                  "Kanan"
+                ],
+                [
+                  "**D**",
+                  "**Dicerminkan, lalu diputar**",
+                  "**Kiri**"
+                ],
+                [
+                  "E",
+                  "Diputar 45° searah jarum jam",
+                  "Kanan"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jadi, gambar yang berbeda adalah **D**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Metode Find the Difference",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Metode Find the Difference",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bandingkan unsur di setiap gambar satu per satu, misalnya jumlah, letak, dan warnanya. Cari hubungan yang sama pada empat gambar."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "**Ilustrasi:** gambar mana yang berbeda?"
             },
             {
               "jenis": "gambar",
               "file": "media/tiu_fi03_figural_ketidaksamaan/gambar-02.png",
-              "lebar": 9.42,
-              "tinggi": 2.09
+              "lebar": 11.5,
+              "tinggi": 2.55
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Metode Find the Difference",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Bentuk bangunnya berbeda-beda, jadi bandingkan jumlah sisi dengan jumlah titiknya."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Yang dihitung",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "baris": [
+                [
+                  "Jumlah sisi",
+                  "4",
+                  "3",
+                  "6",
+                  "**5**",
+                  "5"
+                ],
+                [
+                  "Jumlah titik",
+                  "4",
+                  "3",
+                  "6",
+                  "**4**",
+                  "5"
+                ],
+                [
+                  "Sama?",
+                  "Ya",
+                  "Ya",
+                  "Ya",
+                  "**Tidak**",
+                  "Ya"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jadi, gambar yang berbeda adalah **D**, karena jumlah titiknya tidak sama dengan jumlah sisinya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Pembeda yang Sering Muncul",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pembeda yang Sering Muncul",
+          "blok": [
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Pembeda",
+                "Yang diperiksa",
+                "Contoh di deck Contoh Soal"
+              ],
+              "baris": [
+                [
+                  "**Pencerminan**",
+                  "Apakah gambar tetap tidak cocok setelah diputar?",
+                  "Contoh 1: satu gambar merupakan hasil pencerminan"
+                ],
+                [
+                  "**Letak unsur tertukar**",
+                  "Apakah setiap unsur menempel di bagian yang sama?",
+                  "Contoh 2: letak lingkaran dan panah tertukar di satu gambar"
+                ],
+                [
+                  "**Di dalam atau di luar**",
+                  "Apakah unsur berada di daerah yang sama?",
+                  "Contoh 3: titik berada di dalam atau di luar segitiga"
+                ],
+                [
+                  "**Perbandingan jumlah**",
+                  "Apakah jumlah dua unsur selalu sama?",
+                  "Contoh 4: jumlah bintang dibandingkan dengan jumlah lingkaran"
+                ],
+                [
+                  "**Jumlah lapisan**",
+                  "Berapa bentuk yang bertumpuk?",
+                  "Contoh 5: jumlah lapisan hitam dan putih di setiap gambar"
+                ]
+              ]
             }
           ]
         }
@@ -93,7 +304,20 @@
   ],
   "penutup": {
     "judul": "Yang Perlu Diingat",
-    "ringkasan": [],
+    "ringkasan": [
+      {
+        "judul": "Cari yang melanggar aturan",
+        "teks": "Yang dicari adalah satu gambar yang melanggar aturan, bukan gambar yang tampak paling unik."
+      },
+      {
+        "judul": "Putaran dan pencerminan",
+        "teks": "Gambar hasil putaran tetap dianggap sama, sedangkan hasil pencerminan umumnya berbeda."
+      },
+      {
+        "judul": "Jika Putar-Putar tidak berhasil",
+        "teks": "Lanjutkan dengan menghitung unsurnya."
+      }
+    ],
     "pesan": ""
   }
 }

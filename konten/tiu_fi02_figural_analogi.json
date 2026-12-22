@@ -55,22 +55,176 @@
   },
   "materi": [
     {
-      "subbab": "Metode Pengerjaan",
-      "ikon": "strategi",
+      "subbab": "Pengertian",
+      "ikon": "checklist",
       "slide": [
         {
           "tipe": "blok",
-          "judul": "Metode Pengerjaan",
+          "judul": "Pengertian",
           "blok": [
             {
               "jenis": "paragraf",
-              "teks": "Mengidentifikasi perubahan dari Gambar A ke Gambar B, lalu menerapkan pola yang sama dari Gambar C ke Gambar D."
+              "teks": "Soal figural analogi menyajikan dua pasang gambar yang memiliki hubungan serupa. Cara mengerjakannya adalah **mengidentifikasi perubahan dari Gambar A ke Gambar B, lalu menerapkan pola yang sama dari Gambar C ke Gambar D**."
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar yang dicari umumnya Gambar D, tetapi dapat juga Gambar C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Langkah Pengerjaan",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "langkah",
+          "judul": "Langkah Pengerjaan",
+          "langkah": [
+            {
+              "judul": "Pisahkan unsur di Gambar A",
+              "isi": "Kenali setiap bentuk, termasuk warna dan letaknya."
+            },
+            {
+              "judul": "Bandingkan Gambar A dengan Gambar B",
+              "isi": "Catat semua perubahannya, bukan hanya yang paling mencolok."
+            },
+            {
+              "judul": "Terapkan satu perubahan ke Gambar C",
+              "isi": "Lalu coret opsi yang tidak sesuai."
+            },
+            {
+              "judul": "Ulangi untuk perubahan berikutnya",
+              "isi": "Lanjutkan sampai tersisa satu opsi."
+            },
+            {
+              "judul": "Periksa kembali",
+              "isi": "Hubungan C ke D harus sama dengan hubungan A ke B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Perubahan yang Sering Muncul",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Perubahan yang Sering Muncul",
+          "blok": [
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Perubahan",
+                "Yang diperiksa",
+                "Contoh di deck Contoh Soal"
+              ],
+              "baris": [
+                [
+                  "**Warna**",
+                  "Apakah hitam, putih, atau arsir saling berganti?",
+                  "Contoh 2: hitam menjadi putih dan putih menjadi hitam"
+                ],
+                [
+                  "**Arah**",
+                  "Apakah gambar diputar atau dicerminkan?",
+                  "Contoh 2: dicerminkan; Contoh 3: diputar 180°"
+                ],
+                [
+                  "**Letak**",
+                  "Apakah unsur berpindah, masuk ke dalam, atau bertukar urutan tumpukan?",
+                  "Contoh 4: bagian pinggir masuk ke bagian utama; Contoh 5: urutan tumpukan dibalik"
+                ],
+                [
+                  "**Bentuk dan ukuran**",
+                  "Apakah ada bagian yang hilang, mengecil, atau membesar?",
+                  "Contoh 1: seperempat bagian kiri bawah hilang; Contoh 4: bagian atas mengecil"
+                ],
+                [
+                  "**Jumlah**",
+                  "Apakah ada unsur yang bertambah atau berkurang?",
+                  "Contoh 3: muncul satu unsur baru dengan warna berlawanan"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Ilustrasi",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Ilustrasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar apa yang tepat untuk mengisi Gambar D?"
             },
             {
               "jenis": "gambar",
               "file": "media/tiu_fi02_figural_analogi/gambar-01.png",
-              "lebar": 14.28,
-              "tinggi": 3.71
+              "lebar": 9.6,
+              "tinggi": 2.41
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/tiu_fi02_figural_analogi/gambar-02.png",
+              "lebar": 10.4,
+              "tinggi": 2.31
+            }
+          ]
+        },
+        {
+          "tipe": "blok",
+          "judul": "Ilustrasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Dari Gambar A ke Gambar B ada dua perubahan: warnanya bertukar, dan seluruh gambar diputar 90° searah jarum jam."
+            },
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Yang diperiksa",
+                "A ke B",
+                "Diterapkan ke C",
+                "Opsi yang gugur"
+              ],
+              "baris": [
+                [
+                  "Warna",
+                  "Segitiga putih menjadi hitam, titik hitam menjadi putih",
+                  "Panah menjadi hitam, persegi kecil menjadi putih",
+                  "(1)"
+                ],
+                [
+                  "Arah bentuk besar",
+                  "Segitiga dari atas menjadi ke kanan",
+                  "Panah dari atas menjadi ke kanan",
+                  "(3) dan (5)"
+                ],
+                [
+                  "Letak bentuk kecil",
+                  "Dari kiri atas ke kanan atas",
+                  "Dari kanan bawah ke **kiri bawah**",
+                  "(4)"
+                ]
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "teks": "Jadi, jawabannya adalah opsi **(2)**: panah hitam ke kanan dengan persegi putih di kiri bawah."
+            },
+            {
+              "jenis": "gambar",
+              "file": "media/tiu_fi02_figural_analogi/gambar-03.png",
+              "lebar": 2.2,
+              "tinggi": 2.2
             }
           ]
         }
@@ -79,7 +233,20 @@
   ],
   "penutup": {
     "judul": "Yang Perlu Diingat",
-    "ringkasan": [],
+    "ringkasan": [
+      {
+        "judul": "Lebih dari satu perubahan",
+        "teks": "Satu soal biasanya memuat beberapa perubahan. Opsi pengecoh sering hanya memenuhi salah satunya."
+      },
+      {
+        "judul": "Semua unsur ikut berputar",
+        "teks": "Jika gambar diputar, unsur kecil di sudut juga ikut berputar."
+      },
+      {
+        "judul": "Gambar C yang kosong",
+        "teks": "Balik perubahannya: mulai dari Gambar D, lalu kerjakan mundur."
+      }
+    ],
     "pesan": ""
   }
 }

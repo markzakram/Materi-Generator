@@ -6,6 +6,7 @@ dibiarkan kosong dan slidenya dilewati (meta.lewati_kosong).
 
     python generator/ekstrak_figural.py --pdf folder_pdf [--keluar konten] [--id fi-01]
 
+Entri "disunting": true dilewati: naskahnya sudah dilengkapi dari draf yang disetujui, lebih lengkap dari PDF-nya.
 folder_pdf berisi <doc_id>.pdf sesuai konten/katalog.json (entri kelompok "Figural"). Butuh PyMuPDF.
 """
 from __future__ import annotations
@@ -340,7 +341,7 @@ def main(argv=None):
     with open(a.katalog, encoding="utf-8") as f:
         katalog = json.load(f)
     for m in katalog["materi"]:
-        if m["kelompok"] != "Figural" or not m.get("doc_id") or (a.id and m["id"] not in a.id):
+        if m["kelompok"] != "Figural" or not m.get("doc_id") or m.get("disunting") or (a.id and m["id"] not in a.id):
             continue
         naskah = susun(m, pymupdf.open(os.path.join(a.pdf, m["doc_id"] + ".pdf")), folder)
         pertahankan_pembahasan(naskah, os.path.join(folder, m["naskah"]))
