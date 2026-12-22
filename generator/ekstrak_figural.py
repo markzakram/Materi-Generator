@@ -27,10 +27,10 @@ BIRU = (42, 70, 139)  # panel biru halaman transformasi
 # (id entri, halaman) -> potongan gambar yang tidak bisa dihitung otomatis: daftar kotak pt
 POTONG = {
     ("fi-02", 2): [(70, 268, 1400, 636)],
-    ("fi-05", 7): [(88, 240, 790, 806)],
+    ("fi-05-soal", 7): [(88, 240, 790, 806)],
 }
-TEKS_DI_GAMBAR = {("fi-05", 7)}  # teksnya sudah ikut di dalam potongan gambar (tidak ditulis ulang)
-KOREKSI = {"Pencermninan": "Pencerminan"}
+TEKS_DI_GAMBAR = {("fi-05-soal", 7)}  # teksnya sudah ikut di dalam potongan gambar (tidak ditulis ulang)
+KOREKSI = {"Pencermninan": "Pencerminan", "tidak ketahui polanya": "tidak diketahui polanya", "kiri atas hitam.": "kiri atas."}
 
 
 def baris_teks(hal):
@@ -144,7 +144,7 @@ class Pengambil:
             if kunci:
                 isi = [b for b in baris if not re.match(r"^Kunci jawaban", b[5], re.I)]
                 blok = [{"jenis": "kunci", "teks": f"**Kunci jawaban: {kunci.group(1).upper()}**"}]
-                if (self.kode, no) == ("fi-05", 5):
+                if (self.kode, no) == ("fi-05-soal", 5):
                     blok += self.matriks_berwarna(self.dok[no - 1], isi)
                 else:
                     blok += ([] if (self.kode, no) in TEKS_DI_GAMBAR else blok_teks(isi)) + self.gambar_halaman(no)
@@ -295,7 +295,7 @@ def susun(entri, dok, folder):
     soal = entri["id"].endswith("-soal")
     if entri["id"] == "fi-01":
         materi = a.transformasi()
-    elif soal or entri["id"] in ("fi-04", "fi-05"):
+    elif soal:
         materi = []
         for kelompok, s in a.soal():
             if not materi or materi[-1]["subbab"] != kelompok:
@@ -340,7 +340,7 @@ def main(argv=None):
     with open(a.katalog, encoding="utf-8") as f:
         katalog = json.load(f)
     for m in katalog["materi"]:
-        if m["kelompok"] != "Figural" or (a.id and m["id"] not in a.id):
+        if m["kelompok"] != "Figural" or not m.get("doc_id") or (a.id and m["id"] not in a.id):
             continue
         naskah = susun(m, pymupdf.open(os.path.join(a.pdf, m["doc_id"] + ".pdf")), folder)
         pertahankan_pembahasan(naskah, os.path.join(folder, m["naskah"]))

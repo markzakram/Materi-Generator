@@ -66,12 +66,12 @@ def main(argv=None):
             perbaikan = json.load(f)["dokumen"]
     # Entri "bagian": "soal" = baris 'Contoh Soal' di sheet yang soalnya ditulis di dokumen materi (doc_id sama).
     # Entri dengan "sumber" adalah satu Bab dari dokumen di katalog["sumber"] yang mencakup beberapa Bab (pisah_bab.py).
-    pasangan = {m["doc_id"]: m for m in katalog["materi"] if m.get("bagian") == "soal" and not m.get("sumber")}
+    pasangan = {m["doc_id"]: m for m in katalog["materi"] if m.get("bagian") == "soal" and m.get("doc_id") and not m.get("sumber")}
     per_bab = {}
     for m in katalog["materi"]:
         if m.get("sumber"):
             per_bab.setdefault(m["sumber"], []).append(m)
-    tugas = [(m, pasangan.get(m["doc_id"]), None) for m in katalog["materi"] if not m.get("sumber")]
+    tugas = [(m, pasangan.get(m.get("doc_id")), None) for m in katalog["materi"] if not m.get("sumber")]
     tugas += [(s, None, per_bab.get(s["id"], [])) for s in katalog.get("sumber", [])]
     for m, soal, bab in tugas:
         # "kerangka" di entri: dokumen TWK/TKP (rapikan_skd.py); dokumen soalnya terpisah dari materi

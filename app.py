@@ -361,13 +361,18 @@ def api_katalog():
         draf, stat = _muat(nilai[2 * i]), _muat(nilai[2 * i + 1])
         naskah = draf["naskah"] if draf and isinstance(draf.get("naskah"), dict) else \
             _baca_json(os.path.join(KONTEN, m["naskah"]))
-        daftar.append(dict(m, url=m.get("url") or f"https://docs.google.com/document/d/{m['doc_id']}/edit",
+        daftar.append(dict(m, url=url_sumber(m),
                            ringkas=ringkas_naskah(naskah),
                            draf={"diubah": draf.get("diubah"), "oleh": draf.get("oleh")} if draf else None,
                            status=stat or {"status": "belum"}))
     return jsonify({"judul": kat.get("judul"), "sumber_sheet": kat.get("sumber_sheet"), "materi": daftar,
                     "status_label": STATUS, "bisa_simpan": SIMPAN.bisa_tulis, "penyimpanan": SIMPAN.jenis,
                     "galat_penyimpanan": galat})
+
+
+def url_sumber(m):
+    """Tautan dokumen sumber; None untuk materi yang dokumennya belum ada di Drive."""
+    return m.get("url") or (f"https://docs.google.com/document/d/{m['doc_id']}/edit" if m.get("doc_id") else None)
 
 
 @app.get("/api/materi/<id_materi>")
@@ -378,7 +383,7 @@ def api_materi(id_materi):
         _, stat = ambil_data(id_materi)
     except penyimpanan.PenyimpananGagal as e:
         return _galat(str(e), 502)
-    return jsonify({"katalog": dict(m, url=m.get("url") or f"https://docs.google.com/document/d/{m['doc_id']}/edit"),
+    return jsonify({"katalog": dict(m, url=url_sumber(m)),
                     "naskah": naskah, "draf": {"diubah": draf["diubah"], "oleh": draf.get("oleh")} if draf else None,
                     "status": stat or {"status": "belum"}, "status_label": STATUS,
                     "bisa_simpan": SIMPAN.bisa_tulis})

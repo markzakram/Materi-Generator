@@ -3,7 +3,6 @@
     "judul": "Figural Matriks",
     "subtes": "Tes Intelegensia Umum",
     "nama_file": "TIU - Figural - Figural Matriks",
-    "sumber": "https://drive.google.com/file/d/1dYGzHv3qvcWk-QBvZrF53txr5YvTJZiA/view",
     "id_katalog": "fi-05",
     "lewati_kosong": true
   },
@@ -55,153 +54,177 @@
   },
   "materi": [
     {
-      "subbab": "Contoh Soal",
+      "subbab": "Pengertian",
       "ikon": "checklist",
       "slide": [
         {
-          "tipe": "contoh_soal",
-          "judul": "Contoh 1",
-          "opsi": {},
-          "kunci": "B",
-          "pembahasan": [
+          "tipe": "blok",
+          "judul": "Pengertian",
+          "blok": [
             {
-              "jenis": "kunci",
-              "teks": "**Kunci jawaban: B**"
+              "jenis": "paragraf",
+              "teks": "Soal figural matriks menyajikan gambar dalam susunan 3 baris dan 3 kolom (**Matriks 3x3**). Satu kotak dikosongkan, dan tugas peserta adalah menentukan gambar yang tepat untuk mengisinya."
             },
             {
               "jenis": "paragraf",
-              "teks": "Setiap baris dan kolom memiliki bangun datar bintang, lingkaran besar, lingkaran kecil, segitiga, dan persegi panjang. Masing-masing bangun datar bergesar searah jarum jam. Bangun datar yang berwarna hitam pada masing-masing kotak mengikuti pola berikut:"
-            },
-            {
-              "jenis": "paragraf",
-              "teks": "Lingkaran kecil → Segitiga → Persegi panjang → Bintang → Lingkaran besar"
+              "teks": "Berbeda dengan figural serial yang polanya berjalan satu arah, pola matriks dapat berlaku **per baris, per kolom, atau berurutan melewati semua kotak**."
             }
-          ],
-          "soal": [
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Langkah Pengerjaan",
+      "ikon": "strategi",
+      "slide": [
+        {
+          "tipe": "langkah",
+          "judul": "Langkah Pengerjaan",
+          "langkah": [
+            {
+              "judul": "Mulai dari baris yang lengkap",
+              "isi": "Bandingkan kotak pertama, kedua, dan ketiga di baris itu."
+            },
+            {
+              "judul": "Amati satu unsur saja",
+              "isi": "Misalnya bentuk, warna, atau jumlahnya."
+            },
+            {
+              "judul": "Uji pola di baris lengkap lainnya",
+              "isi": "Jika tidak cocok, periksa per kolom, lalu secara berurutan dari kiri atas ke kanan bawah."
+            },
+            {
+              "judul": "Terapkan pada kotak kosong",
+              "isi": "Gunakan pola itu pada baris atau kolom yang memuat kotak kosong, lalu coret opsi yang tidak sesuai."
+            },
+            {
+              "judul": "Ulangi untuk unsur berikutnya",
+              "isi": "Lanjutkan sampai tersisa satu opsi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Pola yang Sering Muncul",
+      "ikon": "grafik",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Pola yang Sering Muncul",
+          "blok": [
+            {
+              "jenis": "tabel",
+              "kolom": [
+                "Pola",
+                "Ciri",
+                "Contoh"
+              ],
+              "baris": [
+                [
+                  "**Kelengkapan**",
+                  "Setiap baris memuat jenis unsur yang sama, masing-masing satu kali, dengan urutan berbeda.",
+                  "Contoh Soal 2: setiap baris memuat segitiga, lingkaran, dan persegi, serta warna putih, abu-abu, dan hitam"
+                ],
+                [
+                  "**Penggabungan**",
+                  "Gambar pertama ditambah gambar kedua menghasilkan gambar ketiga. Bentuk kebalikannya adalah pengurangan.",
+                  "Contoh Soal 3: kotak 1 + kotak 2 = kotak 3"
+                ],
+                [
+                  "**Berurutan**",
+                  "Perubahan berjalan dari kotak ke kotak dan berlanjut ke baris berikutnya.",
+                  "Contoh Soal 1: bangun yang berwarna hitam berganti dengan urutan tetap"
+                ],
+                [
+                  "**Bertahap**",
+                  "Unsur bertambah, berkurang, atau berputar dengan besar yang sama di setiap kotak.",
+                  "Ilustrasi berikutnya: jumlah bangun bertambah satu"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subbab": "Ilustrasi",
+      "ikon": "checklist",
+      "slide": [
+        {
+          "tipe": "blok",
+          "judul": "Ilustrasi",
+          "blok": [
+            {
+              "jenis": "paragraf",
+              "teks": "Gambar apa yang tepat untuk mengisi kotak kosong?"
+            },
             {
               "jenis": "gambar",
               "file": "media/tiu_fi05_figural_matriks/gambar-01.png",
-              "lebar": 8.7,
-              "tinggi": 6.56
-            }
-          ],
-          "label": "Kotak 3x3",
-          "label_bahas": "The Next Box"
-        },
-        {
-          "tipe": "contoh_soal",
-          "judul": "Contoh 2",
-          "opsi": {},
-          "kunci": "A",
-          "pembahasan": [
-            {
-              "jenis": "kunci",
-              "teks": "**Kunci jawaban: A**"
+              "lebar": 5.6,
+              "tinggi": 5.6
             },
             {
               "jenis": "paragraf",
-              "teks": "Perhatikan bagian bangun datar di tengah masing-masing kotak terlebih dahulu (yang dilingkari merah)."
+              "teks": "Periksa tiga unsur satu per satu: bentuk, jumlah, dan warna."
             },
             {
-              "jenis": "paragraf",
-              "teks": "Setiap baris memiliki aturan sebagai berikut:"
-            },
-            {
-              "jenis": "poin",
-              "butir": [
-                "Setiap baris gambar terdiri atas masing-masing 1 dari 3 macam, yaitu segitiga, lingkaran, dan persegi.",
-                "Setiap baris gambar terdiri atas masing-masing 1 dari 3 warna, yaitu putih, abu-abu, dan hitam."
+              "jenis": "tabel",
+              "kolom": [
+                "Unsur",
+                "Pola",
+                "Isi kotak kosong"
+              ],
+              "baris": [
+                [
+                  "Bentuk",
+                  "Setiap baris memuat segitiga, lingkaran, dan persegi. Baris ketiga baru memuat persegi dan segitiga.",
+                  "**Lingkaran**"
+                ],
+                [
+                  "Jumlah",
+                  "Dari kiri ke kanan bertambah satu: 1, 2, 3.",
+                  "**3**"
+                ],
+                [
+                  "Warna",
+                  "Dalam satu baris warnanya sama: putih, abu-abu, lalu hitam di baris ketiga.",
+                  "**Hitam**"
+                ]
               ]
             },
             {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-03.png",
-              "lebar": 2.91,
-              "tinggi": 2.83
-            },
-            {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-04.png",
-              "lebar": 4.64,
-              "tinggi": 1.19
-            },
-            {
               "jenis": "paragraf",
-              "teks": "Maka pilihan yang memungkinkan setelah eliminasi opsi adalah A dan B."
+              "teks": "Jadi, kotak kosong berisi **tiga lingkaran hitam**. Kolom ketiga menguatkan jawaban ini: kolom itu sudah memuat persegi dan segitiga, dan setiap kotaknya berisi 3 bangun."
             },
-            {
-              "jenis": "paragraf",
-              "teks": "Sekarang perhatikan bagian bangun datar di kiri atas masing-masing kotak (yang dilingkari merah). Setiap baris memiliki aturan yang sama seperti sebelumnya yaitu:"
-            },
-            {
-              "jenis": "poin",
-              "butir": [
-                "Setiap baris gambar terdiri atas masing-masing 1 dari 3 macam, yaitu segitiga, lingkaran, dan persegi.",
-                "Setiap baris gambar terdiri atas masing-masing 1 dari 3 warna, yaitu putih, abu-abu, dan hitam."
-              ]
-            },
-            {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-05.png",
-              "lebar": 2.96,
-              "tinggi": 2.94
-            },
-            {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-06.png",
-              "lebar": 4.63,
-              "tinggi": 1.18
-            },
-            {
-              "jenis": "paragraf",
-              "teks": "Sehingga jika dikombinasikan adalah segitiga hitam di bagian tengah kotak dan lingkaran hitam di bagian kiri atas hitam. Opsi yang memiliki kombinasi ini adalah opsi A"
-            }
-          ],
-          "soal": [
             {
               "jenis": "gambar",
               "file": "media/tiu_fi05_figural_matriks/gambar-02.png",
-              "lebar": 7.97,
-              "tinggi": 6.04
+              "lebar": 2.4,
+              "tinggi": 2.4
             }
-          ],
-          "label": "Kotak 3x3",
-          "label_bahas": "Kotak 3x3"
-        },
-        {
-          "tipe": "contoh_soal",
-          "judul": "Contoh 3",
-          "opsi": {},
-          "kunci": "D",
-          "pembahasan": [
-            {
-              "jenis": "kunci",
-              "teks": "**Kunci jawaban: D**"
-            },
-            {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-08.png",
-              "lebar": 7.37,
-              "tinggi": 6.03
-            }
-          ],
-          "soal": [
-            {
-              "jenis": "gambar",
-              "file": "media/tiu_fi05_figural_matriks/gambar-07.png",
-              "lebar": 8.92,
-              "tinggi": 6.72
-            }
-          ],
-          "label": "Kotak 3x3",
-          "label_bahas": "The Next Box"
+          ]
         }
       ]
     }
   ],
   "penutup": {
     "judul": "Yang Perlu Diingat",
-    "ringkasan": [],
+    "ringkasan": [
+      {
+        "judul": "Pola tiap unsur dapat berbeda",
+        "teks": "Bentuk dapat mengikuti kelengkapan, sedangkan jumlahnya bertahap."
+      },
+      {
+        "judul": "Periksa kembali lewat kolom",
+        "teks": "Gunakan kolom untuk memeriksa jawaban yang diperoleh dari baris, jika pola kolomnya terlihat."
+      },
+      {
+        "judul": "Kotak ketiga paling ramai",
+        "teks": "Coba pola penggabungan lebih dahulu."
+      }
+    ],
     "pesan": ""
   }
 }
